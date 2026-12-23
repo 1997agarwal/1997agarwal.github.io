@@ -21,6 +21,7 @@ import StartupPage from './pages/StartupPage';
 import StartupsPage from './pages/StartupsPage';
 import VenturesPage from './pages/VenturesPage';
 import OpenSourcePage from './pages/OpenSourcePage';
+import HackathonsPage from './pages/HackathonsPage';
 import CaseStudiesPage from './pages/CaseStudiesPage';
 import NotFound from './pages/NotFound';
 
@@ -126,6 +127,7 @@ export default function App() {
             <Route path="/ventures/:projectId" element={<ProjectRedirect base="/ventures" items={COMMERCIAL_VENTURES} />} />
             <Route path="/open-source" element={<OpenSourcePage />} />
             <Route path="/open-source/:projectId" element={<ProjectRedirect base="/open-source" items={OPEN_SOURCE_TOOLS} />} />
+            <Route path="/hackathons" element={<HackathonsPage />} />
             <Route path="/case-studies" element={<CaseStudiesPage />} />
             <Route path="*" element={<NotFound />} />
           </Routes>

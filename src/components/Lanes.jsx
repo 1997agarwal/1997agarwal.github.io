@@ -6,6 +6,7 @@ import {
   FIXIT_FOUNDER_SPOTLIGHT,
   COMMERCIAL_VENTURES,
   OPEN_SOURCE_TOOLS,
+  HACKATHON_PROJECTS,
 } from '../data/portfolioData';
 
 // Every project is listed, as compact rows. The lists read straight from the data, so a new
@@ -36,13 +37,20 @@ export default function Lanes() {
     line: t.tagline,
     to: `/open-source/${t.id}`,
   }));
+  const hackathonRows = HACKATHON_PROJECTS.map((p) => ({
+    key: p.id,
+    title: p.name,
+    meta: `${p.category} · Team Build`,
+    line: p.tagline,
+    to: '/hackathons',
+  }));
 
   return (
     <section aria-labelledby="lanes-heading" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24">
       <div className="text-center max-w-2xl mx-auto mb-16">
         <p className="text-xs font-mono uppercase tracking-widest text-brand-cyan mb-3">What I've built</p>
         <h2 id="lanes-heading" className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
-          Four arenas, one builder.
+          Five arenas, one builder.
         </h2>
       </div>
 
@@ -113,6 +121,26 @@ export default function Lanes() {
         accent="text-emerald-600 dark:text-emerald-400"
       >
         <Rows rows={ossRows} hover="group-hover:text-emerald-600 dark:group-hover:text-emerald-400" />
+      </Arena>
+
+      {/* 5. Hackathons & team projects */}
+      <Arena
+        id="hackathons"
+        number="05"
+        eyebrow="Hackathons & team projects"
+        title={
+          HACKATHON_PROJECTS.length === 1
+            ? '1 team hackathon build, shipped in the open'
+            : `${HACKATHON_PROJECTS.length} team hackathon builds`
+        }
+        desc="Joint projects co-built with collaborators under hackathon constraints, linked straight to the shared repository with full credit."
+        cta={{
+          to: '/hackathons',
+          label: HACKATHON_PROJECTS.length === 1 ? 'Explore team build' : `All ${HACKATHON_PROJECTS.length} team builds`,
+        }}
+        accent="text-violet-600 dark:text-violet-400"
+      >
+        <Rows rows={hackathonRows} hover="group-hover:text-violet-600 dark:group-hover:text-violet-400" />
       </Arena>
     </section>
   );

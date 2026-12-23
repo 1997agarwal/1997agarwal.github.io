@@ -30,6 +30,11 @@ const pages = [
     title: 'Open-Source Projects',
     desc: `${OPEN_SOURCE_TOOLS.length} MIT-licensed open-source projects: agentic dev tools, LLM cost control and playful AI experiments.`,
   },
+  {
+    path: '/hackathons',
+    title: 'Hackathons & Team Projects',
+    desc: 'Joint hackathon builds and team collaborations, linked straight to their shared repositories with full collaborator credit.',
+  },
   { path: '/case-studies', title: 'Case Studies & PRDs', desc: 'Product documents: market research, analytics, MVP specs and unit economics.' },
   ...COMMERCIAL_VENTURES.map((v) => ({ path: `/ventures/${v.id}`, title: v.name, desc: v.tagline })),
   ...OPEN_SOURCE_TOOLS.map((t) => ({ path: `/open-source/${t.id}`, title: t.name, desc: t.tagline })),
