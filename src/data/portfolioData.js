@@ -31,7 +31,7 @@ export const QUICK_VIEW = {
     { value: '40K+', label: 'online sellers supported at Shiprocket' },
     { value: '50→30%', label: 'checkout drop-off after my redesign at Frendy' }
   ],
-  building: 'Founder of Trippy (Consumer AI solo-travel network, active beta) & FixIT (B2B SaaS feedback-to-fix platform, active beta) · 6 commercial platforms · 6 open-source AI tools, including SpecForge (PRDs), ContextPrism (FinOps), and ReverseUI (UI Decompiler)',
+  building: 'Founder of Trippy (Consumer AI) & FixIT (B2B SaaS), active beta · 6 commercial platforms · 6 open-source AI tools (SpecForge, ContextPrism, ReverseUI) · Team hackathon: Owlditor (Stripe Billing verifier, Dec 2026)',
   topAwards: [
     'Tekion Recognition Award (2025)',
     'Tally All Star Award (H2, Mar 2024)',

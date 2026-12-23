@@ -10,6 +10,7 @@ import {
   certifications,
   TRIPPY_FOUNDER_SPOTLIGHT,
   FIXIT_FOUNDER_SPOTLIGHT,
+  HACKATHON_PROJECTS,
 } from '../data/portfolioData';
 
 const stripProtocol = (url) => (url ? url.replace(/^https?:\/\//, '').replace(/\/$/, '') : '');
@@ -287,6 +288,17 @@ export default function ResumeModal({ isOpen, onClose, initialTab = 'quick' }) {
                     <div className="text-slate-700 leading-snug space-y-1 mt-1">
                       <div>• <strong>Trippy</strong> ({stripProtocol(TRIPPY_FOUNDER_SPOTLIGHT.liveUrl)}): {TRIPPY_FOUNDER_SPOTLIGHT.resumeSummary}</div>
                       <div>• <strong>FixIT</strong> ({stripProtocol(FIXIT_FOUNDER_SPOTLIGHT.liveUrl)}): {FIXIT_FOUNDER_SPOTLIGHT.resumeSummary}</div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <span className="font-bold text-slate-950">Hackathons &amp; Team Builds</span>:
+                    <div className="text-slate-700 leading-snug space-y-1 mt-1">
+                      {HACKATHON_PROJECTS.map((h) => (
+                        <div key={h.id}>
+                          • <strong>{h.name}</strong> ({h.event} · {stripProtocol(h.repoUrl)}): Co-built with {h.collaborators.join(', ')}. {h.tagline}.
+                        </div>
+                      ))}
                     </div>
                   </div>
 
