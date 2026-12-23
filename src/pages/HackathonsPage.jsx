@@ -42,9 +42,15 @@ export default function HackathonsPage() {
               <p className="text-base font-semibold text-violet-600 dark:text-violet-400 mb-2">{p.tagline}</p>
               <p className="text-xs font-mono text-slate-600 dark:text-slate-400 mb-6">{p.role}</p>
 
-              <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed mb-7 max-w-3xl">
+              <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed mb-4 max-w-3xl">
                 {p.description}
               </p>
+
+              {p.contribution && (
+                <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 bg-violet-500/5 border border-violet-500/20 rounded-2xl px-4 py-3 mb-6 max-w-3xl">
+                  <span className="font-semibold text-violet-700 dark:text-violet-300">My contributions:</span> {p.contribution}
+                </p>
+              )}
 
               <ul className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-7">
                 {p.highlights.map((h) => (
@@ -68,14 +74,26 @@ export default function HackathonsPage() {
                     </span>
                   ))}
                 </div>
-                <a
-                  href={p.repoUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full glass text-sm font-semibold text-slate-900 dark:text-white hover:text-violet-600 dark:hover:text-violet-400 transition-colors whitespace-nowrap"
-                >
-                  View shared repo (ydvabhee/Owlditor) <span aria-hidden="true">↗</span>
-                </a>
+                <div className="flex flex-wrap items-center gap-2.5">
+                  {p.prUrl && (
+                    <a
+                      href={p.prUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-violet-500/30 bg-violet-500/10 text-sm font-semibold text-violet-700 dark:text-violet-300 hover:bg-violet-500/20 transition-colors whitespace-nowrap"
+                    >
+                      View merged PR #1 <span aria-hidden="true">↗</span>
+                    </a>
+                  )}
+                  <a
+                    href={p.repoUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full glass text-sm font-semibold text-slate-900 dark:text-white hover:text-violet-600 dark:hover:text-violet-400 transition-colors whitespace-nowrap"
+                  >
+                    View shared repo (ydvabhee/Owlditor) <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
               </div>
             </article>
           ))}
