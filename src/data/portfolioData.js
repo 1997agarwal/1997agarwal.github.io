@@ -381,6 +381,26 @@ export const OPEN_SOURCE_TOOLS = [
   }
 ];
 
+export const HACKATHON_PROJECTS = [
+  {
+    id: 'owlditor',
+    name: 'Owlditor',
+    tagline: 'No clause, no charge — contract-to-Stripe billing verification & clause-linked buyer portal',
+    category: 'B2B FinTech & RevOps',
+    event: 'Stripe "Make it Count" Hackathon · Dec 2026',
+    role: 'Team Build · Co-built with Abhishek Yadav',
+    collaborators: ['Abhishek Yadav'],
+    repoUrl: 'https://github.com/ydvabhee/Owlditor',
+    description: 'Reads signed B2B SaaS PDF order forms with verbatim clause quote checks, compiles terms deterministically into Stripe Billing (Meters, Subscription Schedules, prepaid Credit Grants), verifies 6 usage scenarios across Stripe Test Clocks behind a Notary Gate, and exposes a clause-linked Buyer Pre-Invoice Portal (/portal/[id]) with live Stripe Credit Note issuance. Also includes the initial Operate Loop endpoints for idempotent usage ingest and failed-renewal exception tracking.',
+    stack: ['Next.js 16', 'React 19', 'TypeScript', 'Stripe SDK 23', 'Drizzle ORM', 'SQLite / PostgreSQL', 'unpdf'],
+    highlights: [
+      'Notary Gate across 6 Stripe Test Clock scenarios',
+      'Buyer Pre-Invoice Portal (/portal/[id]) with live Credit Notes',
+      'Idempotent usage ingest & failed-renewal exception queue'
+    ]
+  }
+];
+
 export const CASE_STUDIES_ARCHIVE = [
   {
     category: 'Market & User Research',
