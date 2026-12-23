@@ -46,12 +46,6 @@ export default function HackathonsPage() {
                 {p.description}
               </p>
 
-              {p.contribution && (
-                <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 bg-violet-500/5 border border-violet-500/20 rounded-2xl px-4 py-3 mb-6 max-w-3xl">
-                  <span className="font-semibold text-violet-700 dark:text-violet-300">My contributions:</span> {p.contribution}
-                </p>
-              )}
-
               <ul className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-7">
                 {p.highlights.map((h) => (
                   <li
@@ -75,14 +69,14 @@ export default function HackathonsPage() {
                   ))}
                 </div>
                 <div className="flex flex-wrap items-center gap-2.5">
-                  {p.prUrl && (
+                  {p.deckUrl && (
                     <a
-                      href={p.prUrl}
+                      href={p.deckUrl}
                       target="_blank"
                       rel="noreferrer"
                       className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-violet-500/30 bg-violet-500/10 text-sm font-semibold text-violet-700 dark:text-violet-300 hover:bg-violet-500/20 transition-colors whitespace-nowrap"
                     >
-                      View merged PR #1 <span aria-hidden="true">↗</span>
+                      Product &amp; Demo Deck (PDF) <span aria-hidden="true">↗</span>
                     </a>
                   )}
                   <a

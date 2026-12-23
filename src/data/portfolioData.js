@@ -391,8 +391,7 @@ export const HACKATHON_PROJECTS = [
     role: 'Team Build · Co-built with Abhishek Yadav',
     collaborators: ['Abhishek Yadav'],
     repoUrl: 'https://github.com/ydvabhee/Owlditor',
-    prUrl: 'https://github.com/ydvabhee/Owlditor/pull/1',
-    contribution: 'Authored the Operate Loop foundation in PR #1 — idempotent usage ingest (POST /api/usage), failed-renewal exception queue (POST /api/watch, GET /api/exceptions), dual SQLite/PostgreSQL schema updates, and unit tests.',
+    deckUrl: '/Owlditor-Product-Deck.pdf',
     description: 'Reads signed B2B SaaS PDF order forms with verbatim clause quote checks, compiles terms deterministically into Stripe Billing (Meters, Subscription Schedules, prepaid Credit Grants), verifies 6 usage scenarios across Stripe Test Clocks behind a Notary Gate, and exposes a clause-linked Buyer Pre-Invoice Portal (/portal/[id]) with live Stripe Credit Note issuance. Also includes the initial Operate Loop endpoints for idempotent usage ingest and failed-renewal exception tracking.',
     stack: ['Next.js 16', 'React 19', 'TypeScript', 'Stripe SDK 23', 'Drizzle ORM', 'SQLite / PostgreSQL', 'unpdf'],
     highlights: [
