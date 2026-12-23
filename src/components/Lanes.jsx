@@ -128,11 +128,7 @@ export default function Lanes() {
         id="hackathons"
         number="05"
         eyebrow="Hackathons & team projects"
-        title={
-          HACKATHON_PROJECTS.length === 1
-            ? '1 team hackathon build, shipped in the open'
-            : `${HACKATHON_PROJECTS.length} team hackathon builds`
-        }
+        title="Built in teams, shipped fast"
         desc="Joint projects co-built with collaborators under hackathon constraints, linked straight to the shared repository with full credit."
         cta={{
           to: '/hackathons',

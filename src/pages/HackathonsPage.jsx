@@ -18,9 +18,7 @@ export default function HackathonsPage() {
             Hackathons &amp; team projects
           </p>
           <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.05] mb-5">
-            {HACKATHON_PROJECTS.length === 1
-              ? 'One team build, shipped in the open.'
-              : `${HACKATHON_PROJECTS.length} team builds, shipped in the open.`}
+            Built in teams, shipped fast.
           </h1>
           <p className="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
             Joint projects built with collaborators under tight hackathon deadlines — linked directly to the shared repository with transparent attribution.
