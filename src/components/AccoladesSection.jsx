@@ -30,7 +30,7 @@ export default function AccoladesSection() {
                   <div className="text-sm font-bold text-slate-900 dark:text-white group-hover:text-amber-500 dark:group-hover:text-amber-300 transition-colors">
                     {acc.title}
                   </div>
-                  <div className="text-xs text-brand-cyan mt-0.5 font-medium">{acc.issuer}</div>
+                  <div className="text-xs text-cyan-700 dark:text-brand-cyan mt-0.5 font-medium">{acc.issuer}</div>
                   <div className="text-xs text-slate-600 dark:text-slate-400 mt-1 leading-relaxed">{acc.detail}</div>
                 </div>
                 <span className="shrink-0 text-xs font-mono px-2.5 py-1 rounded bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20 whitespace-nowrap">
@@ -47,7 +47,7 @@ export default function AccoladesSection() {
           {/* Education */}
           <div className="bg-surface-card border border-surface-border rounded-2xl p-6 shadow-sm">
             <h3 className="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2 mb-4">
-              <svg className="w-5 h-5 text-brand-cyan" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <svg className="w-5 h-5 text-cyan-700 dark:text-brand-cyan" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path d="M12 14l9-5-9-5-9 5 9 5z" />
                 <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
               </svg>
@@ -60,7 +60,7 @@ export default function AccoladesSection() {
                     <h4 className="text-sm font-bold text-slate-900 dark:text-white leading-snug">{edu.degree}</h4>
                     <span className="text-[11px] font-mono text-slate-600 dark:text-slate-400 shrink-0">{edu.period}</span>
                   </div>
-                  <div className="text-xs text-brand-cyan font-mono mt-0.5">{edu.institution}</div>
+                  <div className="text-xs text-cyan-700 dark:text-brand-cyan font-mono mt-0.5">{edu.institution}</div>
                   {edu.desc && <p className="text-xs text-slate-600 dark:text-slate-400 mt-1.5 leading-relaxed">{edu.desc}</p>}
                 </div>
               ))}

@@ -9,6 +9,7 @@ export default function CaseStudiesPage() {
     <div className="pt-28 md:pt-36">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <BackLink />
+        <h1 className="sr-only">Case Studies, PRDs and Business Models</h1>
       </div>
       <CaseStudiesArchive />
     </div>

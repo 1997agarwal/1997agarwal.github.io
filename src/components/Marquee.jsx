@@ -20,7 +20,7 @@ export default function Marquee() {
         {[...ITEMS, ...ITEMS].map((name, i) => (
           <span key={i} className="flex items-center gap-10 text-sm font-mono font-semibold text-slate-600 dark:text-slate-400">
             <span>{name}</span>
-            <span className="text-brand-cyan">✦</span>
+            <span className="text-cyan-700 dark:text-brand-cyan">✦</span>
           </span>
         ))}
       </div>

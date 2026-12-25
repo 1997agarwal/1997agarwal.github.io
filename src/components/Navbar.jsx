@@ -61,8 +61,8 @@ export default function Navbar({ onOpenContact, onOpenResume }) {
   const linkClass = (link, mobile) => {
     const active = isActive(pathname, link.match);
     if (mobile) {
-      return `block text-sm font-medium hover:text-brand-cyan py-3 border-b border-black/5 dark:border-white/5 ${
-        active ? 'text-brand-cyan font-semibold' : 'text-slate-700 dark:text-slate-200'
+      return `block text-sm font-medium hover:text-cyan-700 dark:hover:text-brand-cyan py-3 border-b border-black/5 dark:border-white/5 ${
+        active ? 'text-cyan-700 dark:text-brand-cyan font-semibold' : 'text-slate-700 dark:text-slate-200'
       }`;
     }
     return `text-xs lg:text-sm font-medium px-3 py-1 rounded-full transition-all ${
@@ -90,7 +90,7 @@ export default function Navbar({ onOpenContact, onOpenResume }) {
             />
           </div>
           <div>
-            <span className="text-slate-900 dark:text-white font-bold text-base tracking-tight block group-hover:text-brand-cyan transition-colors">
+            <span className="text-slate-900 dark:text-white font-bold text-base tracking-tight block group-hover:text-cyan-700 dark:group-hover:text-brand-cyan transition-colors">
               {personalInfo.name}
             </span>
             <span className="text-xs text-slate-600 dark:text-slate-400 block font-mono">
@@ -113,10 +113,10 @@ export default function Navbar({ onOpenContact, onOpenResume }) {
           ))}
           <button
             onClick={onOpenResume}
-            className="text-xs lg:text-sm font-semibold text-brand-cyan hover:text-cyan-400 px-3 py-1 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-all flex items-center gap-1"
+            className="text-xs lg:text-sm font-semibold text-cyan-700 dark:text-brand-cyan hover:text-cyan-700 dark:hover:text-cyan-400 px-3 py-1 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-all flex items-center gap-1"
           >
             <span>Resume</span>
-            <span className="text-xs px-1.5 py-0.2 rounded bg-brand-cyan/20 border border-brand-cyan/40">PDF</span>
+            <span className="text-xs px-1.5 py-px rounded bg-brand-cyan/20 border border-brand-cyan/40 text-cyan-800 dark:text-brand-cyan">PDF</span>
           </button>
         </div>
 
@@ -203,7 +203,7 @@ export default function Navbar({ onOpenContact, onOpenResume }) {
           ))}
           <button
             onClick={() => { setMobileMenuOpen(false); onOpenResume(); }}
-            className="block w-full text-left text-sm font-medium text-brand-cyan py-2 border-b border-black/5 dark:border-white/5"
+            className="block w-full text-left text-sm font-medium text-cyan-700 dark:text-brand-cyan py-2 border-b border-black/5 dark:border-white/5"
           >
             View Resume (PDF)
           </button>

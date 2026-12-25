@@ -19,7 +19,7 @@ export default function GoDeeper() {
 
   return (
     <section aria-labelledby="credentials-heading" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <p className="text-xs font-mono uppercase tracking-widest text-brand-cyan mb-3">Credentials</p>
+      <p className="text-xs font-mono uppercase tracking-widest text-cyan-700 dark:text-brand-cyan mb-3">Credentials</p>
       <h2 id="credentials-heading" className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-10 max-w-2xl">
         Credentials and recognition.
       </h2>
@@ -80,7 +80,7 @@ export default function GoDeeper() {
               </li>
             ))}
           </ul>
-          <Link to="/about" className="inline-block mt-5 text-xs font-semibold text-brand-cyan hover:underline">All awards →</Link>
+          <Link to="/about" className="inline-block mt-5 text-xs font-semibold text-cyan-700 dark:text-brand-cyan hover:underline">All awards →</Link>
         </div>
 
         <div className="glass rounded-3xl p-7">
@@ -122,7 +122,7 @@ export default function GoDeeper() {
           <div className="text-2xl font-extrabold text-slate-900 dark:text-white">{caseStudies.length} documents</div>
           <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">Market research, product analytics, MVP specs and unit economics.</p>
         </div>
-        <span className="text-sm font-semibold text-brand-cyan group-hover:translate-x-1 transition-transform">Browse case studies →</span>
+        <span className="text-sm font-semibold text-cyan-700 dark:text-brand-cyan group-hover:translate-x-1 transition-transform">Browse case studies →</span>
       </Link>
     </section>
   );

@@ -27,7 +27,7 @@ export default function About() {
               />
               <div>
                 <h1 className="text-slate-900 dark:text-white font-bold text-2xl">{personalInfo.name}</h1>
-                <p className="text-xs text-brand-cyan font-mono font-medium">{personalInfo.location}</p>
+                <p className="text-xs text-cyan-700 dark:text-brand-cyan font-mono font-medium">{personalInfo.location}</p>
                 <p className="text-xs text-slate-600 dark:text-slate-400">{personalInfo.education}</p>
               </div>
             </div>
@@ -47,7 +47,7 @@ export default function About() {
               </div>
               <div className="p-2.5 rounded-lg bg-surface-dark/80 border border-surface-border/60">
                 <div className="text-slate-600 dark:text-slate-400 font-mono uppercase tracking-wider">Focus</div>
-                <div className="text-brand-cyan font-semibold mt-1">Product, AI & Building</div>
+                <div className="text-cyan-700 dark:text-brand-cyan font-semibold mt-1">Product, AI & Building</div>
               </div>
               <div className="p-2.5 rounded-lg bg-surface-dark/80 border border-surface-border/60">
                 <div className="text-slate-600 dark:text-slate-400 font-mono uppercase tracking-wider">Alumni</div>
@@ -72,13 +72,13 @@ export default function About() {
               >
                 View resume
               </button>
-              <a href={personalInfo.links.linkedin} target="_blank" rel="noreferrer" className="text-xs font-mono text-slate-600 dark:text-slate-400 hover:text-brand-cyan">
+              <a href={personalInfo.links.linkedin} target="_blank" rel="noreferrer" className="text-xs font-mono text-slate-600 dark:text-slate-400 hover:text-cyan-700 dark:hover:text-brand-cyan">
                 LinkedIn ↗
               </a>
-              <a href={personalInfo.links.github} target="_blank" rel="noreferrer" className="text-xs font-mono text-slate-600 dark:text-slate-400 hover:text-brand-cyan">
+              <a href={personalInfo.links.github} target="_blank" rel="noreferrer" className="text-xs font-mono text-slate-600 dark:text-slate-400 hover:text-cyan-700 dark:hover:text-brand-cyan">
                 GitHub ↗
               </a>
-              <a href={personalInfo.links.medium} target="_blank" rel="noreferrer" className="text-xs font-mono text-slate-600 dark:text-slate-400 hover:text-brand-cyan">
+              <a href={personalInfo.links.medium} target="_blank" rel="noreferrer" className="text-xs font-mono text-slate-600 dark:text-slate-400 hover:text-cyan-700 dark:hover:text-brand-cyan">
                 Medium ↗
               </a>
             </div>
@@ -92,7 +92,7 @@ export default function About() {
             {QUICK_VIEW.stats.map((s) => (
               <div key={s.label} className="px-3 py-3 rounded-xl bg-surface-card border border-surface-border shadow-sm">
                 <dt className="sr-only">{s.label}</dt>
-                <dd className="text-xl font-extrabold text-brand-cyan font-mono leading-none">{s.value}</dd>
+                <dd className="text-xl font-extrabold text-cyan-700 dark:text-brand-cyan font-mono leading-none">{s.value}</dd>
                 <dd className="text-xs text-slate-600 dark:text-slate-400 mt-1.5 leading-snug">{s.label}</dd>
               </div>
             ))}
@@ -104,7 +104,7 @@ export default function About() {
         </div>
 
         <div className="mt-6 mb-6 text-sm text-slate-600 dark:text-slate-400">
-          Read the deeper product write-ups in <Link to="/case-studies" className="text-brand-cyan hover:underline">Case Studies, PRDs &amp; Business Models</Link>.
+          Read the deeper product write-ups in <Link to="/case-studies" className="text-cyan-700 dark:text-brand-cyan underline underline-offset-4 hover:no-underline">Case Studies, PRDs &amp; Business Models</Link>.
         </div>
       </div>
 

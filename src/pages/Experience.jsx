@@ -9,6 +9,7 @@ export default function Experience() {
     <div className="pt-28 md:pt-36">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <BackLink />
+        <h1 className="sr-only">Experience</h1>
       </div>
       <ExperienceSection />
     </div>

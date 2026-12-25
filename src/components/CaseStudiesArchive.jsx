@@ -52,12 +52,12 @@ export default function CaseStudiesArchive() {
             >
               <div>
                 <div className="flex items-center justify-between text-xs font-mono text-slate-600 dark:text-slate-400 mb-3">
-                  <span className="px-2 py-0.5 rounded bg-surface-dark border border-surface-border text-brand-cyan font-medium">
+                  <span className="px-2 py-0.5 rounded bg-surface-dark border border-surface-border text-cyan-700 dark:text-brand-cyan font-medium">
                     {study.category}
                   </span>
                 </div>
 
-                <h4 className="text-xl font-bold text-slate-900 dark:text-white group-hover:text-brand-cyan transition-colors mb-2">
+                <h4 className="text-xl font-bold text-slate-900 dark:text-white group-hover:text-cyan-700 dark:group-hover:text-brand-cyan transition-colors mb-2">
                   {study.title}
                 </h4>
                 <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
@@ -72,10 +72,10 @@ export default function CaseStudiesArchive() {
                     href={study.link}
                     target="_blank"
                     rel="noreferrer"
-                    className="w-full py-2 px-3 rounded-lg bg-surface-dark hover:bg-brand-cyan/20 border border-surface-border hover:border-brand-cyan/40 text-xs font-semibold text-slate-800 dark:text-slate-200 hover:text-brand-cyan dark:hover:text-white transition-all flex items-center justify-center gap-2"
+                    className="w-full py-2 px-3 rounded-lg bg-surface-dark hover:bg-brand-cyan/20 border border-surface-border hover:border-brand-cyan/40 text-xs font-semibold text-slate-800 dark:text-slate-200 hover:text-cyan-700 dark:hover:text-brand-cyan dark:hover:text-white transition-all flex items-center justify-center gap-2"
                   >
                     <span>View Artifact / Document</span>
-                    <svg className="w-3.5 h-3.5 text-brand-cyan" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <svg className="w-3.5 h-3.5 text-cyan-700 dark:text-brand-cyan" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                     </svg>
                   </a>

@@ -42,7 +42,7 @@ const CHANGE_CARD = [
 ];
 
 const UPLIFT = [
-  { label: 'On-time courier pickups (Shiprocket)', value: 12, display: '+12%', tone: 'text-brand-cyan', gradient: 'from-brand-cyan to-brand-blue' },
+  { label: 'On-time courier pickups (Shiprocket)', value: 12, display: '+12%', tone: 'text-cyan-700 dark:text-brand-cyan', gradient: 'from-brand-cyan to-brand-blue' },
   { label: 'Escalation resolution (Shiprocket)', value: 16, display: '+16%', tone: 'text-brand-blue', gradient: 'from-brand-blue to-indigo-500' },
   { label: 'First-order completion (Frendy)', value: 45, display: '+45%', tone: 'text-emerald-600 dark:text-emerald-400', gradient: 'from-emerald-400 to-teal-400' },
 ];
@@ -63,7 +63,7 @@ const PRICING = [
 
 // Test counts as listed in each project's stack in portfolioData.js.
 const TESTS = [
-  { label: 'Housy', value: 265, display: '265', tone: 'text-brand-cyan', gradient: 'from-brand-cyan to-brand-blue' },
+  { label: 'Housy', value: 265, display: '265', tone: 'text-cyan-700 dark:text-brand-cyan', gradient: 'from-brand-cyan to-brand-blue' },
   { label: 'FixIT', value: 76, display: '76', tone: 'text-cyan-600 dark:text-cyan-300', gradient: 'from-cyan-400 to-blue-400' },
   { label: 'ReverseUI', value: 24, display: '24', tone: 'text-emerald-600 dark:text-emerald-400', gradient: 'from-emerald-400 to-teal-400' },
 ];
@@ -90,7 +90,7 @@ export default function ChartsSection() {
 
   return (
     <section aria-labelledby="charts-heading" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <p className="text-xs font-mono uppercase tracking-widest text-brand-cyan mb-3">06 · The numbers</p>
+      <p className="text-xs font-mono uppercase tracking-widest text-cyan-700 dark:text-brand-cyan mb-3">06 · The numbers</p>
       <h2 id="charts-heading" className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-12 max-w-2xl">
         Outcomes, charted.
       </h2>

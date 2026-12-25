@@ -109,7 +109,7 @@ export default function ProjectScroller({ items, onRequest }) {
             <div className="text-xl font-extrabold text-slate-900 dark:text-white leading-tight">{current?.name}</div>
             {current?.demoUrl && (
               <div className="mt-3 text-xs font-semibold">
-                <a href={current.demoUrl} target="_blank" rel="noopener noreferrer" className="text-brand-cyan hover:underline">Launch live ↗</a>
+                <a href={current.demoUrl} target="_blank" rel="noopener noreferrer" className="text-cyan-700 dark:text-brand-cyan hover:underline">Launch live ↗</a>
               </div>
             )}
           </div>
@@ -170,7 +170,7 @@ export default function ProjectScroller({ items, onRequest }) {
                   <p className="text-slate-700 dark:text-slate-300 leading-relaxed">{it.problem}</p>
                 </div>
                 <div>
-                  <h3 className="text-[11px] font-mono uppercase tracking-wider text-brand-cyan font-bold mb-2">How it works</h3>
+                  <h3 className="text-[11px] font-mono uppercase tracking-wider text-cyan-700 dark:text-brand-cyan font-bold mb-2">How it works</h3>
                   <p className="text-slate-700 dark:text-slate-300 leading-relaxed">{it.solution}</p>
                 </div>
               </div>
@@ -219,7 +219,7 @@ export default function ProjectScroller({ items, onRequest }) {
                   </a>
                 )}
                 {onRequest && (
-                  <button onClick={() => onRequest(it.name)} className="px-3 py-2.5 text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-brand-cyan transition-colors">
+                  <button onClick={() => onRequest(it.name)} className="px-3 py-2.5 text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-cyan-700 dark:hover:text-brand-cyan transition-colors">
                     Request a walkthrough
                   </button>
                 )}

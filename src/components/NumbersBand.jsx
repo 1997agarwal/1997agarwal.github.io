@@ -16,7 +16,7 @@ export default function NumbersBand() {
           <div key={n.value} className="border-t border-surface-border pt-6">
             <dt className="sr-only">{n.label}</dt>
             <dd className="m-0">
-              <div className="text-4xl sm:text-5xl font-extrabold font-mono tracking-tight text-brand-cyan leading-none">{n.value}</div>
+              <div className="text-4xl sm:text-5xl font-extrabold font-mono tracking-tight text-cyan-700 dark:text-brand-cyan leading-none">{n.value}</div>
               <div className="mt-4 text-sm font-semibold text-slate-900 dark:text-white leading-snug">{n.label}</div>
               <div className="mt-1 text-xs text-slate-600 dark:text-slate-400 leading-snug">{n.sub}</div>
             </dd>

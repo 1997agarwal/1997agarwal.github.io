@@ -194,7 +194,7 @@ export default function StartupPage({ active }) {
       <div id="startup-tabs" className="sticky top-16 z-30 border-y border-surface-border bg-surface-dark/85 backdrop-blur-xl">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-3">
           <div className="hidden md:flex items-center gap-1 whitespace-nowrap text-xs font-mono text-slate-500 dark:text-slate-400">
-            <Link to="/startups" className="hover:text-brand-cyan">All startups</Link>
+            <Link to="/startups" className="hover:text-cyan-700 dark:hover:text-brand-cyan">All startups</Link>
           </div>
           <div role="tablist" aria-label={`${t.name} sections`} className="flex gap-1.5 overflow-x-auto py-3 scrollbar-none flex-grow">
             {tabs.map((tab) => {

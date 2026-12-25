@@ -51,7 +51,7 @@ export default function Hero() {
 
           <p className="text-lg text-slate-700 dark:text-slate-300 mb-4">
             I'm{' '}
-            <span key={roleIndex} className="animate-fadeUp inline-block font-bold text-brand-cyan">
+            <span key={roleIndex} className="animate-fadeUp inline-block font-bold text-cyan-700 dark:text-brand-cyan">
               {ROLES[roleIndex]}
             </span>
             {' '}working across enterprise fintech, AI and startups.
@@ -76,7 +76,7 @@ export default function Hero() {
             >
               View resume
             </button>
-            <Link to="/about" className="px-3 py-3.5 text-sm font-semibold text-slate-700 dark:text-slate-300 hover:text-brand-cyan transition-colors">
+            <Link to="/about" className="px-3 py-3.5 text-sm font-semibold text-slate-700 dark:text-slate-300 hover:text-cyan-700 dark:hover:text-brand-cyan transition-colors">
               About me →
             </Link>
           </div>

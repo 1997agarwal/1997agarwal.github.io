@@ -8,7 +8,7 @@ export default function MetricsRibbon() {
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
           {metrics.map((metric, idx) => (
             <div key={idx} className="flex flex-col items-center text-center p-3 rounded-lg hover:bg-surface-card/40 transition-colors">
-              <span className="text-3xl sm:text-4xl font-extrabold text-brand-cyan tracking-tight font-mono">
+              <span className="text-3xl sm:text-4xl font-extrabold text-cyan-700 dark:text-brand-cyan tracking-tight font-mono">
                 {metric.value}
               </span>
               <span className="text-xs font-semibold text-slate-800 dark:text-slate-200 mt-1 uppercase tracking-wider">

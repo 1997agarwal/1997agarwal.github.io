@@ -48,7 +48,7 @@ export default function Lanes() {
   return (
     <section aria-labelledby="lanes-heading" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24">
       <div className="text-center max-w-2xl mx-auto mb-16">
-        <p className="text-xs font-mono uppercase tracking-widest text-brand-cyan mb-3">What I've built</p>
+        <p className="text-xs font-mono uppercase tracking-widest text-cyan-700 dark:text-brand-cyan mb-3">What I've built</p>
         <h2 id="lanes-heading" className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
           Five arenas, one builder.
         </h2>
@@ -62,7 +62,7 @@ export default function Lanes() {
         title="Products I shipped inside growing companies"
         desc="Product roles from fintech to edtech to logistics, each with measurable outcomes."
         cta={{ to: '/experience', label: 'Full experience' }}
-        accent="text-brand-cyan"
+        accent="text-cyan-700 dark:text-brand-cyan"
       >
         <ol className="relative border-l border-surface-border ml-2 space-y-6">
           {CORPORATE_EXPERIENCE.map((c) => (
@@ -70,12 +70,12 @@ export default function Lanes() {
               <span className="absolute -left-[5px] top-2 w-2.5 h-2.5 rounded-full bg-brand-cyan" />
               <Link to="/experience" className="group block">
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4">
-                  <span className="text-base font-bold text-slate-900 dark:text-white group-hover:text-brand-cyan transition-colors">{c.company}</span>
+                  <span className="text-base font-bold text-slate-900 dark:text-white group-hover:text-cyan-700 dark:group-hover:text-brand-cyan transition-colors">{c.company}</span>
                   <span className="text-[11px] font-mono text-slate-600 dark:text-slate-400">{c.period}</span>
                 </div>
                 <div className="text-xs text-slate-600 dark:text-slate-400 mb-1">{c.role}</div>
                 <div className="flex items-baseline gap-2">
-                  <span className="text-lg font-extrabold font-mono text-brand-cyan">{kpi(c).value}</span>
+                  <span className="text-lg font-extrabold font-mono text-cyan-700 dark:text-brand-cyan">{kpi(c).value}</span>
                   <span className="text-xs text-slate-600 dark:text-slate-400">{kpi(c).label}</span>
                 </div>
               </Link>
@@ -159,7 +159,7 @@ function Rows({ rows, hover }) {
               <div className="text-[11px] font-mono text-slate-600 dark:text-slate-400 mt-0.5">{r.meta}</div>
             </div>
             <p className="flex-grow text-sm text-slate-600 dark:text-slate-400 leading-relaxed line-clamp-2">{r.line}</p>
-            <span className="hidden sm:inline text-brand-cyan transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
+            <span className="hidden sm:inline text-cyan-700 dark:text-brand-cyan transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
           </Link>
         </li>
       ))}
@@ -182,7 +182,7 @@ function Arena({ id, number, eyebrow, title, desc, cta, accent, children }) {
   return (
     <div id={id} className="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
       <div className="lg:col-span-5 lg:sticky lg:top-28">
-        <div className={`text-5xl font-black font-mono leading-none mb-4 opacity-30 ${accent}`}>{number}</div>
+        <div aria-hidden="true" className={`text-5xl font-black font-mono leading-none mb-4 opacity-30 ${accent}`}>{number}</div>
         <p className={`text-xs font-mono uppercase tracking-widest mb-3 ${accent}`}>{eyebrow}</p>
         <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight mb-4">{title}</h3>
         <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed">{desc}</p>
@@ -191,7 +191,7 @@ function Arena({ id, number, eyebrow, title, desc, cta, accent, children }) {
       <div className="lg:col-span-7">
         {children}
         <div className="mt-8">
-          <Link to={cta.to} className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full glass text-sm font-semibold text-slate-900 dark:text-white hover:text-brand-cyan transition-colors">
+          <Link to={cta.to} className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full glass text-sm font-semibold text-slate-900 dark:text-white hover:text-cyan-700 dark:hover:text-brand-cyan transition-colors">
             {cta.label} <span aria-hidden="true">→</span>
           </Link>
         </div>

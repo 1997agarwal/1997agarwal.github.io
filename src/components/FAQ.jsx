@@ -32,7 +32,7 @@ const QUESTIONS = [
 export default function FAQ() {
   return (
     <section aria-labelledby="faq-heading" className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-      <p className="text-xs font-mono uppercase tracking-widest text-brand-cyan mb-3">07 · Questions</p>
+      <p className="text-xs font-mono uppercase tracking-widest text-cyan-700 dark:text-brand-cyan mb-3">07 · Questions</p>
       <h2 id="faq-heading" className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-10">
         Questions recruiters ask
       </h2>
@@ -41,7 +41,7 @@ export default function FAQ() {
           <details key={item.q} className="group py-5">
             <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-base font-semibold text-slate-900 dark:text-white">
               {item.q}
-              <span aria-hidden="true" className="text-brand-cyan text-xl transition-transform group-open:rotate-45">+</span>
+              <span aria-hidden="true" className="text-cyan-700 dark:text-brand-cyan text-xl transition-transform group-open:rotate-45">+</span>
             </summary>
             <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">{item.a}</p>
           </details>

@@ -92,7 +92,7 @@ export default function ContactModal({ isOpen, onClose, defaultSubject = '' }) {
 
         {/* Modal Header */}
         <div className="mb-6">
-          <div className="text-xs font-mono text-brand-cyan uppercase tracking-wider mb-1">
+          <div className="text-xs font-mono text-cyan-700 dark:text-brand-cyan uppercase tracking-wider mb-1">
             Initiate Direct Discussion
           </div>
           <h3 className="text-2xl font-bold text-slate-900 dark:text-white">
@@ -178,7 +178,7 @@ export default function ContactModal({ isOpen, onClose, defaultSubject = '' }) {
               <button
                 type="button"
                 onClick={handleCopyEmail}
-                className="text-xs text-brand-cyan hover:underline font-mono"
+                className="text-xs text-cyan-700 dark:text-brand-cyan hover:underline font-mono"
               >
                 {copied ? 'Email copied ✓' : 'Copy my email'}
               </button>
@@ -200,7 +200,7 @@ export default function ContactModal({ isOpen, onClose, defaultSubject = '' }) {
             href={personalInfo.links.linkedin}
             target="_blank"
             rel="noreferrer"
-            className="hover:text-brand-cyan"
+            className="hover:text-cyan-700 dark:hover:text-brand-cyan"
           >
             LinkedIn Message ↗
           </a>

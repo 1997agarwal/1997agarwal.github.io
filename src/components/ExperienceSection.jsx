@@ -17,7 +17,7 @@ function RoleCard({ exp, defaultOpen }) {
         <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">
           <div>
             <h3 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white leading-snug">
-              {exp.role} <span className="text-brand-cyan">@ {exp.company}</span>
+              {exp.role} <span className="text-cyan-700 dark:text-brand-cyan">@ {exp.company}</span>
             </h3>
             <p className="text-xs font-mono text-slate-600 dark:text-slate-400 mt-1">{exp.businessUnit}</p>
           </div>
@@ -33,7 +33,7 @@ function RoleCard({ exp, defaultOpen }) {
           <dl className={`grid grid-cols-2 gap-2.5 mt-4 ${exp.impact.length === 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-4'}`}>
             {exp.impact.map((m) => (
               <div key={m.label} className="rounded-xl bg-surface-dark/80 border border-surface-border px-3 py-2.5 shadow-sm">
-                <dd className="text-lg sm:text-xl font-extrabold text-brand-cyan font-mono leading-none">{m.value}</dd>
+                <dd className="text-lg sm:text-xl font-extrabold text-cyan-700 dark:text-brand-cyan font-mono leading-none">{m.value}</dd>
                 <dt className="text-xs text-slate-600 dark:text-slate-400 mt-1.5 leading-tight">{m.label}</dt>
               </div>
             ))}
@@ -54,7 +54,7 @@ function RoleCard({ exp, defaultOpen }) {
           type="button"
           onClick={() => setOpen((o) => !o)}
           aria-expanded={open}
-          className="mt-5 text-xs font-mono font-semibold text-brand-cyan hover:text-cyan-400 flex items-center gap-1.5"
+          className="mt-5 text-xs font-mono font-semibold text-cyan-700 dark:text-brand-cyan hover:text-cyan-700 dark:hover:text-cyan-400 flex items-center gap-1.5"
         >
           <span>{open ? 'Hide details' : `Show ${exp.highlights.length} key deliverables`}</span>
           <span aria-hidden="true" className={`transition-transform ${open ? 'rotate-180' : ''}`}>⌄</span>
@@ -65,7 +65,7 @@ function RoleCard({ exp, defaultOpen }) {
             <ul className="space-y-3">
               {exp.highlights.map((bullet, idx) => (
                 <li key={idx} className="flex items-start gap-3 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-                  <span className="text-brand-cyan mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-cyan shrink-0" aria-hidden="true" />
+                  <span className="text-cyan-700 dark:text-brand-cyan mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-cyan shrink-0" aria-hidden="true" />
                   <span>{bullet}</span>
                 </li>
               ))}

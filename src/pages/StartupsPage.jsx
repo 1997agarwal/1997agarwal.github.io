@@ -17,7 +17,7 @@ export default function StartupsPage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <BackLink />
         <header className="mt-8 mb-12 max-w-2xl">
-          <p className="text-xs font-mono uppercase tracking-widest text-brand-cyan mb-3">Startups I founded</p>
+          <p className="text-xs font-mono uppercase tracking-widest text-cyan-700 dark:text-brand-cyan mb-3">Startups I founded</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight mb-4">
             Two products in early release, with beta rollout next.
           </h1>
@@ -34,7 +34,7 @@ export default function StartupsPage() {
               <h2 className="text-4xl font-black tracking-tight text-slate-900 dark:text-white mb-2">{s.name}</h2>
               <p className={`text-sm font-semibold mb-4 ${accent}`}>{s.tagline}</p>
               <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed flex-grow mb-6">{s.mission}</p>
-              <span className="text-sm font-semibold text-slate-900 dark:text-white group-hover:text-brand-cyan transition-colors">
+              <span className="text-sm font-semibold text-slate-900 dark:text-white group-hover:text-cyan-700 dark:group-hover:text-brand-cyan transition-colors">
                 Open {s.name} <span className="inline-block transition-transform group-hover:translate-x-1">→</span>
               </span>
             </Link>
