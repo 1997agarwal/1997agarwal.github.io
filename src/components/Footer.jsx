@@ -34,7 +34,7 @@ export default function Footer({ onOpenContact }) {
 
           {/* Socials & Copyright */}
           <div className="text-center md:text-right font-mono text-xs text-slate-600 dark:text-slate-400">
-            <div className="flex justify-center md:justify-end gap-4 mb-2">
+            <div className="flex flex-wrap justify-center md:justify-end gap-x-3 gap-y-1 mb-2">
               <a href={personalInfo.links.github} target="_blank" rel="noreferrer" className="hover:text-slate-900 dark:hover:text-white">
                 GitHub: 1997agarwal
               </a>

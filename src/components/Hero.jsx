@@ -83,7 +83,7 @@ export default function Hero() {
         </div>
 
         {/* Mixed highlights */}
-        <div className="lg:col-span-6 grid grid-cols-2 gap-4 auto-rows-min">
+        <div className="lg:col-span-6 grid grid-cols-2 gap-4 auto-rows-fr">
           {/* Stat (wide) */}
           <div className="col-span-2 animate-float glass rounded-2xl p-6" style={{ animationDelay: '0s' }}>
             <div className="flex items-end justify-between gap-4">
@@ -123,7 +123,7 @@ export default function Hero() {
           </div>
 
           {/* Live product */}
-          <Link to="/trippy" className="lift-card animate-float glass rounded-2xl p-5 group" style={{ animationDelay: '-12s' }}>
+          <Link to="/trippy" className="col-span-2 lift-card animate-float glass rounded-2xl p-5 group" style={{ animationDelay: '-12s' }}>
             <div className="flex items-center gap-2 mb-3">
               <span className="relative flex w-2 h-2">
                 <span className="absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75 animate-ping" />

@@ -37,7 +37,7 @@ export default function CareerTimeline({ roles }) {
           {years.map((y) => (
             <span
               key={y}
-              className="absolute -translate-x-1/2 text-[10px] font-mono text-slate-600 dark:text-slate-400"
+              className={`absolute -translate-x-1/2 text-[10px] font-mono text-slate-600 dark:text-slate-400 ${(y - START) % 2 ? 'hidden sm:block' : ''}`}
               style={{ left: `${pct(y)}%` }}
             >
               {y}
