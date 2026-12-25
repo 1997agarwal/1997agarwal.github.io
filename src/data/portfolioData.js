@@ -1,6 +1,10 @@
 // src/data/portfolioData.js
 // Single Source of Truth for Harshit Agarwal's Executive Portfolio
 
+// LinkedIn recommendations, quoted verbatim. Add entries here; the homepage section appears once this list is not empty.
+// Shape: { quote, name, title, company, relationship? }
+export const TESTIMONIALS = [];
+
 export const PERSONAL_INFO = {
   name: 'Harshit Agarwal',
   role: 'Product Manager · Founder · AI Builder',
@@ -12,7 +16,7 @@ export const PERSONAL_INFO = {
   github: 'https://github.com/1997agarwal',
   twitter: 'https://x.com/1997agarwal',
   medium: 'https://medium.com/@1997agarwal',
-  avatarUrl: '/avatar.png',
+  avatarUrl: '/avatar.webp',
   yearsExperience: '7+',
   usersScaled: 'Over 1M+',
   awardsCount: '7',

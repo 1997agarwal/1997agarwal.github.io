@@ -21,7 +21,7 @@ export default function About() {
           <div className="p-6 sm:p-8 rounded-2xl bg-surface-card border border-surface-border shadow-sm">
             <div className="flex items-center gap-4 mb-5">
               <img
-                src="/avatar.png"
+                src="/avatar.webp"
                 alt={personalInfo.name}
                 className="w-16 h-16 rounded-full ring-2 ring-brand-cyan/50 object-cover object-top flex-shrink-0"
               />

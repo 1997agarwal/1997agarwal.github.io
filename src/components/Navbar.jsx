@@ -84,7 +84,7 @@ export default function Navbar({ onOpenContact, onOpenResume }) {
         <Link to="/" className="flex items-center space-x-3 group">
           <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-cyan via-brand-blue to-brand-cyan p-[2px] transition-transform group-hover:scale-105 shadow-md shadow-cyan-500/20">
             <img
-              src="/avatar.png"
+              src="/avatar.webp"
               alt={personalInfo.name}
               className="w-full h-full rounded-[10px] object-cover object-top bg-white dark:bg-[#0B0F17]"
             />

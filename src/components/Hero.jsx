@@ -37,7 +37,7 @@ export default function Hero() {
 
           <div className="hidden sm:flex items-center justify-center gap-4 mb-7">
             <div className="p-[2px] rounded-full bg-gradient-to-tr from-brand-cyan to-brand-blue">
-              <img src="/avatar.png" alt={personalInfo.name} className="w-14 h-14 rounded-full object-cover object-top bg-surface-card" />
+              <img src="/avatar.webp" alt={personalInfo.name} className="w-14 h-14 rounded-full object-cover object-top bg-surface-card" />
             </div>
             <div className="text-left">
               <div className="text-lg font-bold text-slate-900 dark:text-white leading-tight">{personalInfo.name}</div>
