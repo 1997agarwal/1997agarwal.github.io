@@ -51,7 +51,7 @@ export default function ResumeModal({ isOpen, onClose, initialTab = 'quick' }) {
   };
 
   return (
-    <div role="dialog" aria-modal="true" aria-label="Resume" className="fixed inset-0 z-50 overflow-y-auto overflow-x-hidden bg-slate-950/90 backdrop-blur-md p-3 sm:p-6 print:p-0 print:bg-white print:static animate-fadeIn">
+    <div role="dialog" aria-modal="true" aria-label="Resume" data-lenis-prevent className="fixed inset-0 z-50 overflow-y-auto overflow-x-hidden bg-slate-950/90 backdrop-blur-md p-3 sm:p-6 print:p-0 print:bg-white print:static animate-fadeIn">
       
       {/* Centering / Max-width Wrapper */}
       <div className="max-w-4xl mx-auto flex flex-col items-center">

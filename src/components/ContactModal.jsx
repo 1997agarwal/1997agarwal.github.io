@@ -75,6 +75,7 @@ export default function ContactModal({ isOpen, onClose, defaultSubject = '' }) {
       role="dialog"
       aria-modal="true"
       aria-label="Contact Harshit Agarwal"
+      data-lenis-prevent
     >
       <div className="bg-surface-card border border-surface-border rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative">
 

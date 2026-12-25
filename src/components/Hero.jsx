@@ -95,40 +95,45 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Stat */}
-          <div className="animate-float glass rounded-2xl p-5" style={{ animationDelay: '-2s' }}>
-            <div className="text-3xl font-extrabold font-mono text-brand-blue leading-none">5</div>
-            <p className="text-xs text-slate-600 dark:text-slate-400 mt-3 leading-snug">dealerships live today on Tekion payments, 200+ go-live planned</p>
+          {/* Outcome metrics: measured results, each with its baseline and timeframe */}
+          {[
+            { value: '19→60%', label: 'platform adoption at Tally, 2021 – 2024', tone: 'text-brand-blue' },
+            { value: '5M+', label: 'concurrent proctored exams on the national assessment platform I re-architected', tone: 'text-brand-cyan' },
+            { value: '150K+', label: 'certified candidates connected to 1,500+ SMB employers via the Placement Portal I launched', tone: 'text-teal-600 dark:text-teal-400' },
+            { value: '50→30%', label: 'cart-to-payment drop-off at Frendy, 2019 – 2020', tone: 'text-emerald-600 dark:text-emerald-400' },
+          ].map((m, i) => (
+            <div key={m.value} className="animate-float glass rounded-2xl p-5" style={{ animationDelay: `-${i * 2}s` }}>
+              <div className={`text-3xl font-extrabold font-mono leading-none ${m.tone}`}>{m.value}</div>
+              <p className="text-xs text-slate-600 dark:text-slate-400 mt-3 leading-snug">{m.label}</p>
+            </div>
+          ))}
+
+          {/* Rollout status: current, not projected */}
+          <div className="animate-float glass rounded-2xl p-5" style={{ animationDelay: '-8s' }}>
+            <div className="text-[10px] font-mono uppercase tracking-wider text-violet-600 dark:text-violet-400 mb-3">Tekion rollout</div>
+            <div className="text-lg font-extrabold text-slate-900 dark:text-white leading-tight">5 dealerships live</div>
+            <p className="text-xs text-slate-600 dark:text-slate-400 mt-2">200+ go-live planned for the next month</p>
           </div>
 
           {/* Award */}
-          <div className="animate-float glass rounded-2xl p-5" style={{ animationDelay: '-4s' }}>
+          <div className="animate-float glass rounded-2xl p-5" style={{ animationDelay: '-10s' }}>
             <div className="text-[10px] font-mono uppercase tracking-wider text-amber-600 dark:text-amber-400 mb-3">Recognition</div>
             <div className="text-lg font-extrabold text-slate-900 dark:text-white leading-tight">Tekion Recognition Award</div>
             <p className="text-xs text-slate-600 dark:text-slate-400 mt-2">May 2025 · Payment portal delivery</p>
           </div>
 
           {/* Live product */}
-          <Link to="/trippy" className="lift-card animate-float glass rounded-2xl p-5 group" style={{ animationDelay: '-6s' }}>
+          <Link to="/trippy" className="lift-card animate-float glass rounded-2xl p-5 group" style={{ animationDelay: '-12s' }}>
             <div className="flex items-center gap-2 mb-3">
               <span className="relative flex w-2 h-2">
                 <span className="absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75 animate-ping" />
                 <span className="relative inline-flex rounded-full w-2 h-2 bg-teal-500" />
               </span>
-              <span className="text-[10px] font-mono uppercase tracking-wider text-teal-600 dark:text-teal-300">Live beta</span>
+              <span className="text-[10px] font-mono uppercase tracking-wider text-teal-600 dark:text-teal-300">Early release</span>
             </div>
             <div className="text-lg font-extrabold text-slate-900 dark:text-white">Trippy</div>
             <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">Consumer AI travel network I founded</p>
           </Link>
-
-          {/* Quote */}
-          <div className="animate-float glass rounded-2xl p-5" style={{ animationDelay: '-8s' }}>
-            <div className="text-2xl text-brand-cyan leading-none mb-2">“</div>
-            <p className="text-sm italic text-slate-700 dark:text-slate-300 leading-relaxed">
-              Going solo does not mean going alone.
-            </p>
-            <p className="text-[11px] font-mono text-slate-600 dark:text-slate-400 mt-2">Trippy's mission</p>
-          </div>
         </div>
       </div>
     </header>
