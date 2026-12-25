@@ -4,7 +4,7 @@ import ProgressPairs from './charts/ProgressPairs';
 import UpliftBars from './charts/UpliftBars';
 import CareerTimeline from './charts/CareerTimeline';
 import Donut from './charts/Donut';
-import { COMMERCIAL_VENTURES, OPEN_SOURCE_TOOLS, TRIPPY_FOUNDER_SPOTLIGHT, FIXIT_FOUNDER_SPOTLIGHT, CORPORATE_EXPERIENCE } from '../data/portfolioData';
+import { COMMERCIAL_VENTURES, OPEN_SOURCE_TOOLS, HACKATHON_PROJECTS, TRIPPY_FOUNDER_SPOTLIGHT, FIXIT_FOUNDER_SPOTLIGHT, CORPORATE_EXPERIENCE } from '../data/portfolioData';
 
 // Numbers from the resume data, drawn as charts. Values are taken directly from the
 // impact lines in portfolioData.js (Tally, Frendy, Shiprocket, Tekion).
@@ -81,6 +81,7 @@ const MIX = [
   { id: 'startups', label: 'Startups', value: 2, color: '#f59e0b' },
   { id: 'commercial', label: 'Commercial platforms', value: COMMERCIAL_VENTURES.length, color: '#3b82f6' },
   { id: 'open-source', label: 'Open-source tools', value: OPEN_SOURCE_TOOLS.length, color: '#10b981' },
+  { id: 'hackathons', label: 'Hackathon builds', value: HACKATHON_PROJECTS.length, color: '#ec4899' },
 ];
 
 export default function ChartsSection() {
@@ -144,6 +145,24 @@ export default function ChartsSection() {
 
 // Right-hand panel: the detail for the selected segment, shown as clickable project boxes.
 function ShippedDetail({ selected }) {
+  if (selected === 'hackathons') {
+    return (
+      <div>
+        <Heading label="Hackathon & team builds" count={HACKATHON_PROJECTS.length} color="text-pink-600 dark:text-pink-400" />
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          {HACKATHON_PROJECTS.map((p) => (
+            <Box
+              key={p.id}
+              to="/hackathons"
+              hover="group-hover:text-pink-600 dark:group-hover:text-pink-400"
+              name={p.name}
+            />
+          ))}
+        </div>
+      </div>
+    );
+  }
+
   if (selected === 'open-source') {
     return (
       <div>
