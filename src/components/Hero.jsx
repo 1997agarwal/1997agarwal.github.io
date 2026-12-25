@@ -17,7 +17,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <header className="relative overflow-hidden pt-28 pb-16 md:pt-40 md:pb-24">
+    <header className="relative overflow-hidden pt-24 pb-4 md:pt-32 md:pb-6">
       {/* Ambient background */}
       <div className="absolute inset-0 hero-grid pointer-events-none" />
       <div className="aurora-blob -top-32 -left-24 w-[34rem] h-[34rem] bg-brand-cyan/30" />
@@ -27,7 +27,7 @@ export default function Hero() {
       <div className="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Who I am */}
         <div className="lg:col-span-6 text-center">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass text-xs font-medium text-slate-700 dark:text-slate-300 mb-7">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass text-xs font-medium text-slate-700 dark:text-slate-300 mb-5">
             <span className="relative flex w-2 h-2">
               <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping" />
               <span className="relative inline-flex rounded-full w-2 h-2 bg-emerald-500" />
@@ -35,7 +35,7 @@ export default function Hero() {
             Open to senior PM or co-founder roles
           </div>
 
-          <div className="hidden sm:flex items-center gap-3 mb-7 justify-center ">
+          <div className="hidden sm:flex items-center gap-3 mb-5 justify-center">
             <div className="p-[2px] rounded-full bg-gradient-to-tr from-brand-cyan to-brand-blue">
               <img src="/avatar.png" alt={personalInfo.name} className="w-12 h-12 rounded-full object-cover object-top bg-surface-card" />
             </div>
@@ -45,7 +45,7 @@ export default function Hero() {
             </div>
           </div>
 
-          <h1 className="text-5xl sm:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-6 leading-[1.05]">
+          <h1 className="text-5xl sm:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-4 leading-[1.05]">
             I build products that <span className="text-gradient">people actually use</span>.
           </h1>
 
@@ -57,12 +57,12 @@ export default function Hero() {
             {' '}working across enterprise fintech, AI and startups.
           </p>
 
-          <p className="text-base text-slate-600 dark:text-slate-400 max-w-xl mx-auto leading-relaxed">
-            Seven years taking ideas from zero to live: payments for car dealerships at Tekion, a learning platform
-            for 500K+ students at Tally, and two startups of my own.
+          <p className="text-base text-slate-600 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">
+            Seven years taking ideas from zero to live: payments at Tekion, a learning platform for 500K+ students at Tally,
+            and two startups of my own.
           </p>
 
-          <div className="flex flex-wrap items-center justify-center  gap-3 mt-9">
+          <div className="flex flex-wrap items-center justify-center gap-3 mt-6">
             <button
               onClick={() => openContact()}
               className="group px-6 py-3.5 rounded-xl bg-brand-cyan hover:bg-cyan-400 text-slate-950 font-semibold text-sm transition-all shadow-xl shadow-cyan-500/25 hover:shadow-cyan-500/40 flex items-center gap-2"

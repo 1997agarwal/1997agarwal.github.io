@@ -20,7 +20,7 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <Block><NumbersBand /></Block>
+      <div className="pt-10 md:pt-12 pb-10"><NumbersBand /></div>
       <Marquee />
       <Block><Lanes /></Block>
       <Block><ChartsSection /></Block>
