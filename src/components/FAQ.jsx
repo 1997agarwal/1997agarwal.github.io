@@ -32,9 +32,9 @@ const QUESTIONS = [
 export default function FAQ() {
   return (
     <section aria-labelledby="faq-heading" className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-      <p className="text-xs font-mono uppercase tracking-widest text-cyan-700 dark:text-brand-cyan mb-3">07 · Questions</p>
+      <p className="text-xs font-mono uppercase tracking-widest text-cyan-700 dark:text-brand-cyan mb-3">FAQ</p>
       <h2 id="faq-heading" className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-10">
-        Questions recruiters ask
+        Frequently asked questions
       </h2>
       <div className="divide-y divide-surface-border border-y border-surface-border">
         {QUESTIONS.map((item) => (
