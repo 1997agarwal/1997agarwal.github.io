@@ -24,9 +24,9 @@ export default function Hero() {
       <div className="aurora-blob top-10 right-0 w-[28rem] h-[28rem] bg-brand-blue/25" style={{ animationDelay: '-6s' }} />
       <div className="aurora-blob bottom-0 left-1/3 w-[24rem] h-[24rem] bg-brand-purple/20" style={{ animationDelay: '-11s' }} />
 
-      <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-14 items-stretch">
+      <div className="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Who I am */}
-        <div className="lg:col-span-6 text-center lg:text-left lg:flex lg:flex-col lg:justify-center lg:items-start">
+        <div className="lg:col-span-6 text-center">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass text-xs font-medium text-slate-700 dark:text-slate-300 mb-7">
             <span className="relative flex w-2 h-2">
               <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping" />
@@ -35,7 +35,7 @@ export default function Hero() {
             Open to senior PM or co-founder roles
           </div>
 
-          <div className="hidden sm:flex items-center gap-3 mb-7 justify-center lg:justify-start">
+          <div className="hidden sm:flex items-center gap-3 mb-7 justify-center ">
             <div className="p-[2px] rounded-full bg-gradient-to-tr from-brand-cyan to-brand-blue">
               <img src="/avatar.png" alt={personalInfo.name} className="w-12 h-12 rounded-full object-cover object-top bg-surface-card" />
             </div>
@@ -57,12 +57,12 @@ export default function Hero() {
             {' '}working across enterprise fintech, AI and startups.
           </p>
 
-          <p className="text-base text-slate-600 dark:text-slate-400 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+          <p className="text-base text-slate-600 dark:text-slate-400 max-w-xl mx-auto leading-relaxed">
             Seven years taking ideas from zero to live: payments for car dealerships at Tekion, a learning platform
             for 500K+ students at Tally, and two startups of my own.
           </p>
 
-          <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3 mt-9">
+          <div className="flex flex-wrap items-center justify-center  gap-3 mt-9">
             <button
               onClick={() => openContact()}
               className="group px-6 py-3.5 rounded-xl bg-brand-cyan hover:bg-cyan-400 text-slate-950 font-semibold text-sm transition-all shadow-xl shadow-cyan-500/25 hover:shadow-cyan-500/40 flex items-center gap-2"
@@ -82,47 +82,6 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Mixed highlights */}
-        <div className="lg:col-span-6 grid grid-cols-2 gap-4 auto-rows-fr">
-          {/* Stat (wide) */}
-          <div className="col-span-2 glass rounded-2xl p-6" style={{ animationDelay: '0s' }}>
-            <div className="flex items-end justify-between gap-4">
-              <div>
-                <div className="text-5xl font-extrabold font-mono text-brand-cyan leading-none">$1.5–2M</div>
-                <p className="text-sm text-slate-600 dark:text-slate-400 mt-3">projected yearly revenue from the Tekion payments product I lead</p>
-              </div>
-              <span className="text-[10px] font-mono uppercase tracking-wider text-emerald-600 dark:text-emerald-400 whitespace-nowrap">● Projected</span>
-            </div>
-          </div>
-
-          {/* Outcome metrics: measured results, each with its baseline and timeframe */}
-          {[
-            { value: '19→60%', label: 'platform adoption at Tally, 2021 – 2024', tone: 'text-brand-blue' },
-            { value: '5M+', label: 'concurrent proctored exams on the national assessment platform I re-architected', tone: 'text-brand-cyan' },
-            { value: '150K+', label: 'certified candidates connected to 1,500+ SMB employers via the Placement Portal I launched', tone: 'text-teal-600 dark:text-teal-400' },
-            { value: '50→30%', label: 'cart-to-payment drop-off at Frendy, 2019 – 2020', tone: 'text-emerald-600 dark:text-emerald-400' },
-          ].map((m, i) => (
-            <div key={m.value} className="glass rounded-2xl p-5" style={{ animationDelay: `-${i * 2}s` }}>
-              <div className={`text-3xl font-extrabold font-mono leading-none ${m.tone}`}>{m.value}</div>
-              <p className="text-xs text-slate-600 dark:text-slate-400 mt-3 leading-snug">{m.label}</p>
-            </div>
-          ))}
-
-          {/* Rollout status: current, not projected */}
-          <div className="glass rounded-2xl p-5" style={{ animationDelay: '-8s' }}>
-            <div className="text-[10px] font-mono uppercase tracking-wider text-violet-600 dark:text-violet-400 mb-3">Tekion rollout</div>
-            <div className="text-lg font-extrabold text-slate-900 dark:text-white leading-tight">5 dealerships live</div>
-            <p className="text-xs text-slate-600 dark:text-slate-400 mt-2">200+ go-live planned for the next month</p>
-          </div>
-
-          {/* Award */}
-          <div className="glass rounded-2xl p-5" style={{ animationDelay: '-10s' }}>
-            <div className="text-[10px] font-mono uppercase tracking-wider text-amber-600 dark:text-amber-400 mb-3">Recognition</div>
-            <div className="text-lg font-extrabold text-slate-900 dark:text-white leading-tight">Tekion Recognition Award</div>
-            <p className="text-xs text-slate-600 dark:text-slate-400 mt-2">May 2025 · Payment portal delivery</p>
-          </div>
-
-        </div>
       </div>
     </header>
   );

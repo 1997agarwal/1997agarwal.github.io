@@ -5,6 +5,8 @@ import Lanes from '../components/Lanes';
 import ChartsSection from '../components/ChartsSection';
 import GoDeeper from '../components/GoDeeper';
 import ClosingCTA from '../components/ClosingCTA';
+import NumbersBand from '../components/NumbersBand';
+import FAQ from '../components/FAQ';
 import { usePageMeta } from '../components/PageMeta';
 
 // Every block gets the same top spacing, so the gap between any two blocks is identical.
@@ -18,10 +20,12 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <Block><NumbersBand /></Block>
       <Marquee />
       <Block><Lanes /></Block>
       <Block><ChartsSection /></Block>
       <Block><GoDeeper /></Block>
+      <Block><FAQ /></Block>
       <Block><ClosingCTA /></Block>
       <div className="pb-24 md:pb-28" />
     </>

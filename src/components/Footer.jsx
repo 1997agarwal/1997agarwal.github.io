@@ -2,6 +2,25 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { personalInfo } from '../data/portfolioData';
 
+// Copies the email address and confirms it, so visitors don't need to open a mail app.
+function CopyEmail() {
+  const [copied, setCopied] = React.useState(false);
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(personalInfo.email);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      setCopied(false);
+    }
+  };
+  return (
+    <button onClick={copy} className="text-brand-cyan hover:underline">
+      {copied ? 'Email copied ✓' : 'Copy email'}
+    </button>
+  );
+}
+
 export default function Footer({ onOpenContact }) {
   return (
     <footer className="border-t border-surface-border bg-surface-dark/80 py-12 text-xs text-slate-600 dark:text-slate-400">
@@ -30,6 +49,7 @@ export default function Footer({ onOpenContact }) {
             <Link to="/case-studies" className="hover:text-brand-cyan transition-colors">Case Studies</Link>
             <Link to="/about" className="hover:text-brand-cyan transition-colors">About</Link>
             <button onClick={onOpenContact} className="text-brand-cyan hover:underline">Contact</button>
+            <CopyEmail />
           </div>
 
           {/* Socials & Copyright */}

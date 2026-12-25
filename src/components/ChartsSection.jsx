@@ -90,7 +90,7 @@ export default function ChartsSection() {
 
   return (
     <section aria-labelledby="charts-heading" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <p className="text-xs font-mono uppercase tracking-widest text-brand-cyan mb-3">The numbers</p>
+      <p className="text-xs font-mono uppercase tracking-widest text-brand-cyan mb-3">06 · The numbers</p>
       <h2 id="charts-heading" className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-12 max-w-2xl">
         Outcomes, charted.
       </h2>
