@@ -27,7 +27,7 @@ export default function Hero() {
       <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Who I am */}
         <div className="lg:col-span-6 text-center">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass text-xs font-medium text-slate-700 dark:text-slate-300 mb-5">
+          <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass text-sm font-medium text-slate-700 dark:text-slate-300 mb-6">
             <span className="relative flex w-2 h-2">
               <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping" />
               <span className="relative inline-flex rounded-full w-2 h-2 bg-emerald-500" />
@@ -35,13 +35,13 @@ export default function Hero() {
             Open to senior PM or co-founder roles
           </div>
 
-          <div className="hidden sm:flex items-center gap-3 mb-5 justify-center">
+          <div className="hidden sm:flex items-center justify-center gap-4 mb-7">
             <div className="p-[2px] rounded-full bg-gradient-to-tr from-brand-cyan to-brand-blue">
-              <img src="/avatar.png" alt={personalInfo.name} className="w-12 h-12 rounded-full object-cover object-top bg-surface-card" />
+              <img src="/avatar.png" alt={personalInfo.name} className="w-14 h-14 rounded-full object-cover object-top bg-surface-card" />
             </div>
             <div className="text-left">
-              <div className="text-sm font-semibold text-slate-900 dark:text-white">{personalInfo.name}</div>
-              <div className="text-xs font-mono text-slate-600 dark:text-slate-400">{personalInfo.status}</div>
+              <div className="text-lg font-bold text-slate-900 dark:text-white leading-tight">{personalInfo.name}</div>
+              <div className="text-sm font-medium text-slate-600 dark:text-slate-400 mt-0.5">{personalInfo.status}</div>
             </div>
           </div>
 
