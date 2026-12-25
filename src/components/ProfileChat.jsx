@@ -9,11 +9,11 @@ export default function ProfileChat() {
   const [open, setOpen] = useState(false);
   const [teaser, setTeaser] = useState(false);
 
-  // One-time teaser after a short delay. Dismissal is remembered per browser; storage is optional.
+  // One-time teaser after a short delay. Dismissal lasts for this browser tab session, so the teaser returns on the next visit.
   useEffect(() => {
     let seen = false;
     try {
-      seen = localStorage.getItem('profile-chat-teaser-seen') === '1';
+      seen = sessionStorage.getItem('profile-chat-teaser-seen') === '1';
     } catch {
       seen = false;
     }
@@ -25,7 +25,7 @@ export default function ProfileChat() {
   const dismissTeaser = () => {
     setTeaser(false);
     try {
-      localStorage.setItem('profile-chat-teaser-seen', '1');
+      sessionStorage.setItem('profile-chat-teaser-seen', '1');
     } catch {
       /* storage unavailable: the teaser simply shows again next visit */
     }
