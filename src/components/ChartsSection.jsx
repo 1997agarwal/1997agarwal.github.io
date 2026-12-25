@@ -57,7 +57,7 @@ const TEKION_SUMMARY =
 // dealerships × $500 × 12. Dealership counts come from the launch (200+) and roadmap (1,000+) in the data.
 const PRICE_PER_MONTH = 500;
 const PRICING = [
-  { label: '200+ dealers at launch', value: (200 * PRICE_PER_MONTH * 12) / 1e6, display: '$1.2M / yr', tone: 'text-violet-600 dark:text-violet-400', gradient: 'from-violet-400 to-fuchsia-400' },
+  { label: '200+ dealers at go-live (target)', value: (200 * PRICE_PER_MONTH * 12) / 1e6, display: '$1.2M / yr', tone: 'text-violet-600 dark:text-violet-400', gradient: 'from-violet-400 to-fuchsia-400' },
   { label: '1,000+ dealerships (roadmap)', value: (1000 * PRICE_PER_MONTH * 12) / 1e6, display: '$6M / yr', tone: 'text-violet-600 dark:text-violet-400', gradient: 'from-violet-500 to-indigo-500' },
 ];
 

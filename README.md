@@ -1,6 +1,6 @@
 # Harshit Agarwal — Executive Portfolio
 
-> Senior Product Manager · AI · Builder
+> Product Manager · Founder · AI Builder
 
 Live Production Deployment: **[https://harshit.buzz](https://harshit.buzz)**  
 
@@ -35,7 +35,7 @@ The resume modal (`src/components/ResumeModal.jsx`) reads from the same file, so
 Skills chips and the resume headline are the only resume text kept inside the component.
 
 ## 📬 Contact Form (optional inbox delivery)
-By default the form opens the visitor's email app. To receive messages directly:
+By default the form posts to the built-in Google Apps Script endpoint (`src/services/leadService.js`). If a send fails, the visitor sees an error and the email address. To use your own endpoint (e.g. Formspree):
 1. Create a free form endpoint (e.g. [Formspree](https://formspree.io)) and copy its URL.
 2. In GitHub: **Settings → Secrets and variables → Actions → Variables → New repository variable**
    named `CONTACT_FORM_ENDPOINT` with that URL.

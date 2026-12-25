@@ -90,7 +90,7 @@ export default function Lanes() {
         number="02"
         eyebrow="Startups I founded"
         title="From idea to live beta, founder-led"
-        desc="A consumer AI travel network and a B2B feedback-to-fix platform. Both are in active beta."
+        desc="A consumer AI travel network and a B2B feedback-to-fix platform. Both are in early release, with beta rollout next."
         cta={{ to: '/startups', label: 'Explore both startups' }}
         accent="text-amber-600 dark:text-amber-300"
       >
@@ -103,7 +103,7 @@ export default function Lanes() {
         number="03"
         eyebrow="Commercial projects"
         title={`${COMMERCIAL_VENTURES.length} platforms built end to end`}
-        desc="Problem framing, architecture and shipped product for each platform. Private IP, with walkthroughs on request."
+        desc="Problem framing, architecture and working product for each platform. Private IP, with walkthroughs on request."
         cta={{ to: '/ventures', label: `All ${COMMERCIAL_VENTURES.length} platforms` }}
         accent="text-brand-blue"
       >

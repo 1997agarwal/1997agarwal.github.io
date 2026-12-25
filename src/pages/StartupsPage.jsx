@@ -11,7 +11,7 @@ const STARTUPS = [
 ];
 
 export default function StartupsPage() {
-  usePageMeta({ title: 'Startups', description: 'Trippy, a consumer AI travel network, and FixIT, a B2B feedback-to-fix platform. Both in active beta.' });
+  usePageMeta({ title: 'Startups', description: 'Trippy, a consumer AI travel network, and FixIT, a B2B feedback-to-fix platform. Both in early release, with beta rollout next.' });
   return (
     <div className="pt-28 md:pt-36 pb-24">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -19,7 +19,7 @@ export default function StartupsPage() {
         <header className="mt-8 mb-12 max-w-2xl">
           <p className="text-xs font-mono uppercase tracking-widest text-brand-cyan mb-3">Startups I founded</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight mb-4">
-            Two products, both in active beta.
+            Two products in early release, with beta rollout next.
           </h1>
           <p className="text-slate-600 dark:text-slate-400">A consumer AI travel network and a B2B feedback-to-fix platform.</p>
         </header>

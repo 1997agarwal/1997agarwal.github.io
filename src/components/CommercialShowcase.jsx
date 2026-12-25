@@ -7,7 +7,7 @@ import { usePageMeta } from './PageMeta';
 
 // Commercial projects: the shared project reader, fed with the commercial data.
 export default function CommercialShowcase() {
-  usePageMeta({ title: 'Commercial Projects', description: 'Six commercial platforms built end to end, from problem to shipped product.' });
+  usePageMeta({ title: 'Commercial Projects', description: 'Six commercial platforms built end to end, from problem definition to working product.' });
   const { openContact } = useSite();
   const items = useMemo(
     () =>

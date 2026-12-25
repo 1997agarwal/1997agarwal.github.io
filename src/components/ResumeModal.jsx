@@ -18,6 +18,7 @@ const featuredAwards = accolades.filter((a) => a.featured);
 
 const PDF_BY_TAB = {
   quick: { href: './Harshit-Agarwal-Resume-1-Page.pdf', label: 'Download 1-Page PDF' },
+  // Labels match the tabs above, so the download always names the view on screen.
   full: { href: './Harshit-Agarwal-Resume-Full.pdf', label: 'Download Full PDF' },
 };
 
@@ -57,20 +58,9 @@ export default function ResumeModal({ isOpen, onClose, initialTab = 'quick' }) {
         
         {/* Top Sticky Control Bar */}
         <div className="w-full mb-4 flex items-center justify-between bg-slate-900 border border-slate-700/80 px-4 sm:px-6 py-3 rounded-xl shadow-2xl print:hidden sticky top-3 z-50 backdrop-blur-lg">
-          {/* Left: Back to Portfolio Button */}
-          <button
-            onClick={onClose}
-            className="inline-flex items-center gap-2 text-xs font-semibold text-slate-300 hover:text-white bg-slate-800 hover:bg-slate-700 px-3.5 py-2 rounded-lg border border-slate-600/60 transition-all group cursor-pointer"
-          >
-            <svg className="w-4 h-4 text-brand-cyan group-hover:-translate-x-0.5 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-            </svg>
-            <span className="hidden sm:inline">Back</span>
-          </button>
-
-          {/* Center: view switcher */}
+          {/* Left: view switcher */}
           <div role="tablist" aria-label="Resume view" className="flex items-center p-1 rounded-lg bg-slate-800 border border-slate-700">
-            {[['quick', 'Quick View'], ['full', 'Full Resume']].map(([key, label]) => (
+            {[['quick', '1-Page Summary'], ['full', 'Full Resume']].map(([key, label]) => (
               <button
                 key={key}
                 role="tab"
@@ -136,7 +126,7 @@ export default function ResumeModal({ isOpen, onClose, initialTab = 'quick' }) {
                     HARSHIT AGARWAL
                   </h1>
                   <p className="text-sm sm:text-base font-bold text-indigo-700 mt-1">
-                    Senior Product Manager · AI · Builder — 7+ Years of Experience
+                    Product Manager · Founder · AI Builder — 7+ Years of Experience
                   </p>
                   <p className="text-xs text-slate-600 mt-1 max-w-xl italic">
                     "Built products for leading tech companies and early-stage consumer tech startups across AI, Automotive Retail, Ed-Tech, E-commerce, and Logistics."
@@ -166,7 +156,7 @@ export default function ResumeModal({ isOpen, onClose, initialTab = 'quick' }) {
                 Executive Profile
               </h2>
               <p className="text-xs text-slate-700 leading-normal text-justify">
-                Senior Product Manager with 7+ years of experience conceptualizing, scaling, and architecting 0-to-1 enterprise platforms, B2B SaaS, and consumer tech. Proven track record scaling platforms to 500,000+ active users, growing platform adoption from 19% to 60%, and compressing Days Sales Outstanding (DSO). Combines deep user research, market sizing, and master PRDs with modern AI-assisted product delivery and data-informed roadmap prioritization.
+                Product Manager and founder with 7+ years of experience conceptualizing, scaling, and architecting 0-to-1 enterprise platforms, B2B SaaS, and consumer tech. Proven track record scaling platforms to 500,000+ active users, growing platform adoption from 19% to 60%, and compressing Days Sales Outstanding (DSO). Combines deep user research, market sizing, and master PRDs with modern AI-assisted product delivery and data-informed roadmap prioritization.
               </p>
             </section>
 

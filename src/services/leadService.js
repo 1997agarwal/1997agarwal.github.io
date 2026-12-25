@@ -111,8 +111,8 @@ export async function submitLead({
     });
     return { ok: true, entry: savedEntry };
   } catch (err) {
-    console.warn('Remote form submission deferred to local cache:', err);
-    return { ok: true, entry: savedEntry, offline: true };
+    console.warn('Remote form submission failed; message saved on this device only:', err);
+    return { ok: false, entry: savedEntry, offline: true };
   } finally {
     clearTimeout(timer);
   }

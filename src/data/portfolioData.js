@@ -3,7 +3,7 @@
 
 export const PERSONAL_INFO = {
   name: 'Harshit Agarwal',
-  role: 'Senior Product Manager · AI · Builder',
+  role: 'Product Manager · Founder · AI Builder',
   tagline: '7+ years building enterprise fintech, SaaS & AI products. Product Manager @ Tekion Corp, former product lead @ Tally Education & Shiprocket, and founder of Trippy & FixIT.',
   location: 'Bengaluru, Karnataka, India • Global Remote',
   email: 'hello@harshit.buzz',
@@ -23,7 +23,7 @@ export const PERSONAL_INFO = {
 
 // Content for the 7-second recruiter Quick View in the resume modal
 export const QUICK_VIEW = {
-  headline: 'Senior Product Manager · AI · Builder · 7+ years',
+  headline: 'Product Manager · Founder · AI Builder · 7+ years',
   summary: '7+ years building software for businesses: payments and collections for car dealerships at Tekion, a learning platform for 500K+ students at Tally, and my startups Trippy (Consumer AI) & FixIT (B2B SaaS). I also build AI tools.',
   stats: [
     { value: '500K+', label: 'students on the learning platform I launched at Tally' },
@@ -31,7 +31,7 @@ export const QUICK_VIEW = {
     { value: '40K+', label: 'online sellers supported at Shiprocket' },
     { value: '50→30%', label: 'checkout drop-off after my redesign at Frendy' }
   ],
-  building: 'Founder of Trippy (Consumer AI) & FixIT (B2B SaaS), active beta · 6 commercial platforms · 6 open-source AI tools (SpecForge, ContextPrism, ReverseUI) · Team hackathon: Owlditor (Stripe Billing verifier, Dec 2026)',
+  building: 'Founder of Trippy (Consumer AI) & FixIT (B2B SaaS), early release, beta rollout next · 6 commercial platforms · 6 open-source AI tools (SpecForge, ContextPrism, ReverseUI) · Team hackathon: Owlditor (Stripe Billing verifier, Dec 2026)',
   topAwards: [
     'Tekion Recognition Award (2025)',
     'Tally All Star Award (H2, Mar 2024)',
@@ -51,8 +51,8 @@ export const TRIPPY_FOUNDER_SPOTLIGHT = {
   brandOrg: 'Nomad-Tribe',
   founderRole: 'Founder & Systems Architect',
   category: 'TravelTech AI & Social Network',
-  stage: 'ACTIVE BETA',
-  statusBadge: 'Active Beta · Pre-Incorporation',
+  stage: 'EARLY RELEASE',
+  statusBadge: 'Early Release · Beta Rollout Next',
   tagline: 'AI-Powered Solo Travel Network & Host Operating System',
   mission: 'Going solo does not mean going alone.',
   problem: 'Solo travelers face high emotional friction (loneliness, safety anxiety, and poor group chemistry), while community tour hosts, bike clubs, and hostels suffer from fragmented discovery, manual WhatsApp coordination, and high platform commissions.',
@@ -63,7 +63,7 @@ export const TRIPPY_FOUNDER_SPOTLIGHT = {
     { label: 'Zero-Commission Hosts', desc: 'Direct bookings, no platform fees' },
     { label: 'India-First Network', desc: 'Built for Indian routes, hostels and communities' }
   ],
-  resumeSummary: 'Conceptualized and architected Trippy, an AI-powered solo travel matching & tour host CRM platform. Formulated multi-attribute compatibility scoring, motorcycle live GPS telemetry, and hostel pre-arrival connect across decoupled production surfaces. Currently in active beta ahead of corporate entity incorporation and pre-seed fundraising.',
+  resumeSummary: 'Conceptualized and architected Trippy, an AI-powered solo travel matching & tour host CRM platform. Formulated multi-attribute compatibility scoring, motorcycle live GPS telemetry, and hostel pre-arrival connect across decoupled production surfaces. Currently in early release, with beta rollout next, ahead of corporate entity incorporation and pre-seed fundraising.',
   surfaces: [
     { name: 'Consumer Matchmaker', desc: 'Compatibility & vibe overlap scoring for solo travelers' },
     { name: 'Bike & Road Trip Hub', desc: 'Live GPS telemetry, waypoint logs & emergency SOS alerts' },
@@ -80,8 +80,8 @@ export const FIXIT_FOUNDER_SPOTLIGHT = {
   brandOrg: 'Technocrat-Tribe',
   founderRole: 'Founder & Systems Architect',
   category: 'B2B SaaS & Developer Reliability',
-  stage: 'ACTIVE BETA',
-  statusBadge: 'Active Beta · Pre-Seed / Incubating',
+  stage: 'EARLY RELEASE',
+  statusBadge: 'Early Release · Beta Rollout Next',
   tagline: 'Feedback-to-Fix B2B SaaS Platform & Bounty Escrow Engine',
   mission: 'Report it once. See it fixed. Get paid for the fix.',
   problem: 'Users hit bugs and UX friction daily, venting in public app store reviews, X/Twitter, and Reddit instead of reporting them. Product teams receive noisy, non-reproducible complaints without telemetry, causing customer churn and star rating collapse. Meanwhile, external engineers and solvers have no mechanism to submit fixes and get compensated.',
@@ -92,7 +92,7 @@ export const FIXIT_FOUNDER_SPOTLIGHT = {
     { label: 'Bounty Escrow Marketplace', desc: '75% solver / 10% reporter / 15% platform split' },
     { label: 'Double-Entry Balanced Ledger', desc: 'Prepaid company balance with strict escrow holds' }
   ],
-  resumeSummary: 'Conceptualized and architected FixIT, a three-sided feedback-to-fix B2B SaaS platform connecting companies, reporters, and external solvers. Formulated token-cosine auto-deduplication, triage command center with priority scoring and Linear/GitHub export, and double-entry balanced escrow ledger engine with 75/10/15 revenue split. Built with React 19, Tailwind CSS v4, Express 5, and node:sqlite (76 automated tests passing). Currently in active beta ahead of pre-seed fundraising.',
+  resumeSummary: 'Conceptualized and architected FixIT, a three-sided feedback-to-fix B2B SaaS platform connecting companies, reporters, and external solvers. Formulated token-cosine auto-deduplication, triage command center with priority scoring and Linear/GitHub export, and double-entry balanced escrow ledger engine with 75/10/15 revenue split. Built with React 19, Tailwind CSS v4, Express 5, and node:sqlite (76 automated tests passing). Currently in early release, with beta rollout next, ahead of pre-seed fundraising.',
   surfaces: [
     { name: 'Triage Command Center', desc: 'Ranked issue queue, status notes & Linear/GitHub sync' },
     { name: 'Reporter Feedback Portal', desc: 'Structured bug filing, auto-dedup & embeddable widget.js' },
@@ -113,17 +113,17 @@ export const CORPORATE_EXPERIENCE = [
     duration: 'Current',
     location: 'Bengaluru, India',
     businessUnit: 'FinTech & Dealer Financial Operations',
-    quickLine: 'B2B payments, dealer AR portals and collections workqueues; going live with 200+ dealers, projected $1.5–2M annual revenue.',
+    quickLine: 'B2B payments, dealer AR portals and collections workqueues; 5 dealerships live today, 200+ go-live planned, projected $1.5–2M annual revenue.',
     impact: [
       { value: '$1.5–2M', label: 'projected annual direct revenue' },
-      { value: '200+', label: 'dealers at go-live' }
+      { value: '200+', label: 'dealerships targeted at go-live (5 live today)' }
     ],
     bullets: [
       'Spearheading enterprise B2B Payments, Dealer AR Portals, and automated collection workqueues across automotive dealer networks.',
-      'Shipped electronic invoice clearance and self-serve Promise-to-Pay (PTP) workflows, directly compressing Days Sales Outstanding (DSO).',
+      'Built electronic invoice clearance and self-serve Promise-to-Pay (PTP) workflows, directly compressing Days Sales Outstanding (DSO).',
       'Engineered intelligent aging workqueues classifying overdue ledger accounts with automated dunning triggers and risk scoring models.',
       'Authored comprehensive PRDs, API schemas, and data contracts bridging front-office dealer workflows to enterprise accounting ledgers.',
-      'Projected to generate $1.5–2M in direct annual revenue, going live with 200+ dealers in the initial phase.',
+      'Projected to generate $1.5–2M in direct annual revenue, 5 dealerships live today, with 200+ go-live planned in the initial phase.',
       'Awarded the Tekion Recognition Award (May 2025) for high-velocity payment portal delivery and seamless production rollout.'
     ],
     awards: ['Tekion Recognition Award (May 2025)'],
@@ -324,6 +324,20 @@ export const OPEN_SOURCE_TOOLS = [
     resumeSummary: 'Enterprise token FinOps gateway with dual-language (TS & Python) AST compression, zero-cost semantic caching, and real-time ROI calculator cutting LLM inference costs by up to 90%.'
   },
   {
+    id: 'reverse-ui',
+    name: 'ReverseUI',
+    tagline: 'Zero-Server Web UI & Motion Decompiler (HTML/CSS to React + Tailwind)',
+    category: 'Frontend Decompiler & DevTools',
+    description: '100% client-side web application inspired by morluto/rea that deconstructs any web UI snippet, minified DOM structure, or CSS animation into clean, idiomatic React 18 + Tailwind CSS + Framer Motion components in under 5ms with zero server cost ($0/mo).',
+    starsUrl: 'https://img.shields.io/github/stars/1997agarwal/ReverseUI?style=social',
+    repoUrl: 'https://github.com/1997agarwal/ReverseUI',
+    demoUrl: 'https://harshit.buzz/ReverseUI/',
+    stack: ['React 18', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Vitest (24/24 Tests)', 'DOMParser'],
+    highlights: ['Zero Server Cost ($0/mo Forever)', '4-Stage REA Decompiler Pipeline', '1-Click Click-to-Pick Bookmarklet'],
+    license: 'MIT',
+    resumeSummary: 'Architected 100% browser-native web decompiler converting HTML/CSS snippets, minified DOMs, and cubic-bezier curves into clean React 18 + Tailwind + Framer Motion in <5ms; features 4-stage REA pipeline and browser bookmarklet.'
+  },
+  {
     id: 'tictac-court',
     name: 'TicTacCourt',
     tagline: 'AI-Native Tactical Strategy Arena & Autonomous Arbiter with Zero-Draw Guarantee',
@@ -365,20 +379,7 @@ export const OPEN_SOURCE_TOOLS = [
     license: 'MIT',
     resumeSummary: 'Engineered viral client-side tech roaster with dual-engine comedy matrix (300+ offline heuristics + BYOK AI Turbo), commit forensics, and high-res thermal receipt PNG generation.'
   },
-  {
-    id: 'reverse-ui',
-    name: 'ReverseUI',
-    tagline: 'Zero-Server Web UI & Motion Decompiler (HTML/CSS to React + Tailwind)',
-    category: 'Frontend Decompiler & DevTools',
-    description: '100% client-side web application inspired by morluto/rea that deconstructs any web UI snippet, minified DOM structure, or CSS animation into clean, idiomatic React 18 + Tailwind CSS + Framer Motion components in under 5ms with zero server cost ($0/mo).',
-    starsUrl: 'https://img.shields.io/github/stars/1997agarwal/ReverseUI?style=social',
-    repoUrl: 'https://github.com/1997agarwal/ReverseUI',
-    demoUrl: 'https://harshit.buzz/ReverseUI/',
-    stack: ['React 18', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Vitest (24/24 Tests)', 'DOMParser'],
-    highlights: ['Zero Server Cost ($0/mo Forever)', '4-Stage REA Decompiler Pipeline', '1-Click Click-to-Pick Bookmarklet'],
-    license: 'MIT',
-    resumeSummary: 'Architected 100% browser-native web decompiler converting HTML/CSS snippets, minified DOMs, and cubic-bezier curves into clean React 18 + Tailwind + Framer Motion in <5ms; features 4-stage REA pipeline and browser bookmarklet.'
-  }
+
 ];
 
 export const HACKATHON_PROJECTS = [

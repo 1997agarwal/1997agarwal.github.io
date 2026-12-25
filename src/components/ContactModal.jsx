@@ -2,10 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { personalInfo } from '../data/portfolioData';
 import { submitLead } from '../services/leadService';
 
-// Optional: set VITE_CONTACT_FORM_ENDPOINT (e.g. a Formspree URL) to send messages
-// straight to your inbox. Without it the form falls back to the visitor's email app.
-const FORM_ENDPOINT = import.meta.env.VITE_CONTACT_FORM_ENDPOINT;
-
 const buildSubject = (defaultSubject) =>
   defaultSubject ? `Technical Walkthrough Request: ${defaultSubject}` : '';
 
@@ -59,8 +55,8 @@ export default function ContactModal({ isOpen, onClose, defaultSubject = '' }) {
       setStatus('sent');
       setMessage('');
     } catch {
-      // Even if network drops, submitLead has preserved it in the vault!
-      setStatus('sent');
+      // Never show success unless the remote submission went through.
+      setStatus('error');
     }
   };
 

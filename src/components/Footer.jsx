@@ -14,10 +14,10 @@ export default function Footer({ onOpenContact }) {
               Harshit Agarwal
             </div>
             <p className="text-slate-600 dark:text-slate-400 max-w-sm">
-              Senior Product Manager · AI · Builder. Founder of Trippy & FixIT.
+              Product Manager · Founder · AI Builder. Building Trippy & FixIT.
             </p>
             <p className="text-slate-700 dark:text-slate-300 max-w-sm sm:max-w-none sm:whitespace-nowrap mt-2">
-              <span className="font-semibold text-emerald-600 dark:text-emerald-400">Open to roles:</span> Senior PM, VP Product, or co-founder.
+              <span className="font-semibold text-emerald-600 dark:text-emerald-400">Open to roles:</span> Senior PM or co-founder.
             </p>
           </div>
 
@@ -41,6 +41,10 @@ export default function Footer({ onOpenContact }) {
               <span>•</span>
               <a href={personalInfo.links.linkedin} target="_blank" rel="noreferrer" className="hover:text-slate-900 dark:hover:text-white">
                 LinkedIn: 1997agarwal
+              </a>
+              <span>•</span>
+              <a href={personalInfo.links.medium} target="_blank" rel="noreferrer" className="hover:text-slate-900 dark:hover:text-white">
+                Medium: @1997agarwal
               </a>
             </div>
             <div>

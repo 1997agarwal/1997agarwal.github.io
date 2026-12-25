@@ -5,7 +5,7 @@ import { useLocation } from 'react-router-dom';
 // when each page mounts. Link previews from crawlers that do not run JavaScript still get the
 // homepage defaults from index.html.
 const SITE = 'https://harshit.buzz';
-const DEFAULT_TITLE = 'Harshit Agarwal — Senior Product Manager';
+const DEFAULT_TITLE = 'Harshit Agarwal — Product Manager · Founder';
 const DEFAULT_DESCRIPTION =
   'Harshit Agarwal builds B2B fintech, AI tools and startups, from zero to live. Experience, products, open source and credentials.';
 const SHARE_IMAGE = `${SITE}/og-image.png`;

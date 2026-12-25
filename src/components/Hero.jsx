@@ -32,7 +32,7 @@ export default function Hero() {
               <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping" />
               <span className="relative inline-flex rounded-full w-2 h-2 bg-emerald-500" />
             </span>
-            Open to senior PM, VP Product, or co-founder roles
+            Open to senior PM or co-founder roles
           </div>
 
           <div className="hidden sm:flex items-center gap-3 mb-7 justify-center lg:justify-start">
@@ -97,8 +97,8 @@ export default function Hero() {
 
           {/* Stat */}
           <div className="animate-float glass rounded-2xl p-5" style={{ animationDelay: '-2s' }}>
-            <div className="text-3xl font-extrabold font-mono text-brand-blue leading-none">200+</div>
-            <p className="text-xs text-slate-600 dark:text-slate-400 mt-3 leading-snug">dealers live at the Tekion payments go-live</p>
+            <div className="text-3xl font-extrabold font-mono text-brand-blue leading-none">5</div>
+            <p className="text-xs text-slate-600 dark:text-slate-400 mt-3 leading-snug">dealerships live today on Tekion payments, 200+ go-live planned</p>
           </div>
 
           {/* Award */}

@@ -13,7 +13,7 @@ import {
 const SITE = 'https://harshit.buzz';
 const DIST = path.resolve('dist');
 const SHARE_IMAGE = `${SITE}/og-image.png`;
-const DEFAULT_TITLE = 'Harshit Agarwal — Senior Product Manager';
+const DEFAULT_TITLE = 'Harshit Agarwal — Product Manager · Founder';
 const DEFAULT_DESC =
   'Harshit Agarwal builds B2B fintech, AI tools and startups, from zero to live. Experience, products, open source and credentials.';
 
@@ -21,10 +21,10 @@ const pages = [
   { path: '/', title: null, desc: null },
   { path: '/about', title: 'About', desc: 'Profile, at-a-glance metrics, awards, education and certifications for Harshit Agarwal.' },
   { path: '/experience', title: 'Experience', desc: 'Product roles at Tekion, Tally, Shiprocket and Frendy, with outcomes and skills.' },
-  { path: '/startups', title: 'Startups', desc: 'Trippy, a consumer AI travel network, and FixIT, a B2B feedback-to-fix platform. Both in active beta.' },
+  { path: '/startups', title: 'Startups', desc: 'Trippy, a consumer AI travel network, and FixIT, a B2B feedback-to-fix platform. Both in early release, with beta rollout next.' },
   { path: '/trippy', title: TRIPPY_FOUNDER_SPOTLIGHT.name, desc: TRIPPY_FOUNDER_SPOTLIGHT.tagline },
   { path: '/fixit', title: FIXIT_FOUNDER_SPOTLIGHT.name, desc: FIXIT_FOUNDER_SPOTLIGHT.tagline },
-  { path: '/ventures', title: 'Commercial Projects', desc: 'Six commercial platforms built end to end, from problem to shipped product.' },
+  { path: '/ventures', title: 'Commercial Projects', desc: 'Six commercial platforms built end to end, from problem definition to working product.' },
   {
     path: '/open-source',
     title: 'Open-Source Projects',
