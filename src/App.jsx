@@ -10,6 +10,7 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import BackToTop from './components/BackToTop';
 import ContactModal from './components/ContactModal';
+const ProfileChat = lazy(() => import('./components/ProfileChat'));
 import ResumeModal from './components/ResumeModal';
 import ProjectRedirect from './components/ProjectRedirect';
 import { COMMERCIAL_VENTURES, OPEN_SOURCE_TOOLS } from './data/portfolioData';
@@ -138,6 +139,12 @@ export default function App() {
         <Footer onOpenContact={() => openContact()} />
 
         <BackToTop />
+
+        {!isContactOpen && !isResumeOpen && (
+          <Suspense fallback={null}>
+            <ProfileChat />
+          </Suspense>
+        )}
 
         <ContactModal
           isOpen={isContactOpen}
