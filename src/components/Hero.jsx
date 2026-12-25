@@ -24,9 +24,9 @@ export default function Hero() {
       <div className="aurora-blob top-10 right-0 w-[28rem] h-[28rem] bg-brand-blue/25" style={{ animationDelay: '-6s' }} />
       <div className="aurora-blob bottom-0 left-1/3 w-[24rem] h-[24rem] bg-brand-purple/20" style={{ animationDelay: '-11s' }} />
 
-      <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-14 items-center">
+      <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-14 items-stretch">
         {/* Who I am */}
-        <div className="lg:col-span-6 text-center lg:text-left">
+        <div className="lg:col-span-6 text-center lg:text-left lg:flex lg:flex-col lg:justify-center lg:items-start">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass text-xs font-medium text-slate-700 dark:text-slate-300 mb-7">
             <span className="relative flex w-2 h-2">
               <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping" />
@@ -85,7 +85,7 @@ export default function Hero() {
         {/* Mixed highlights */}
         <div className="lg:col-span-6 grid grid-cols-2 gap-4 auto-rows-fr">
           {/* Stat (wide) */}
-          <div className="col-span-2 animate-float glass rounded-2xl p-6" style={{ animationDelay: '0s' }}>
+          <div className="col-span-2 glass rounded-2xl p-6" style={{ animationDelay: '0s' }}>
             <div className="flex items-end justify-between gap-4">
               <div>
                 <div className="text-5xl font-extrabold font-mono text-brand-cyan leading-none">$1.5–2M</div>
@@ -102,38 +102,26 @@ export default function Hero() {
             { value: '150K+', label: 'certified candidates connected to 1,500+ SMB employers via the Placement Portal I launched', tone: 'text-teal-600 dark:text-teal-400' },
             { value: '50→30%', label: 'cart-to-payment drop-off at Frendy, 2019 – 2020', tone: 'text-emerald-600 dark:text-emerald-400' },
           ].map((m, i) => (
-            <div key={m.value} className="animate-float glass rounded-2xl p-5" style={{ animationDelay: `-${i * 2}s` }}>
+            <div key={m.value} className="glass rounded-2xl p-5" style={{ animationDelay: `-${i * 2}s` }}>
               <div className={`text-3xl font-extrabold font-mono leading-none ${m.tone}`}>{m.value}</div>
               <p className="text-xs text-slate-600 dark:text-slate-400 mt-3 leading-snug">{m.label}</p>
             </div>
           ))}
 
           {/* Rollout status: current, not projected */}
-          <div className="animate-float glass rounded-2xl p-5" style={{ animationDelay: '-8s' }}>
+          <div className="glass rounded-2xl p-5" style={{ animationDelay: '-8s' }}>
             <div className="text-[10px] font-mono uppercase tracking-wider text-violet-600 dark:text-violet-400 mb-3">Tekion rollout</div>
             <div className="text-lg font-extrabold text-slate-900 dark:text-white leading-tight">5 dealerships live</div>
             <p className="text-xs text-slate-600 dark:text-slate-400 mt-2">200+ go-live planned for the next month</p>
           </div>
 
           {/* Award */}
-          <div className="animate-float glass rounded-2xl p-5" style={{ animationDelay: '-10s' }}>
+          <div className="glass rounded-2xl p-5" style={{ animationDelay: '-10s' }}>
             <div className="text-[10px] font-mono uppercase tracking-wider text-amber-600 dark:text-amber-400 mb-3">Recognition</div>
             <div className="text-lg font-extrabold text-slate-900 dark:text-white leading-tight">Tekion Recognition Award</div>
             <p className="text-xs text-slate-600 dark:text-slate-400 mt-2">May 2025 · Payment portal delivery</p>
           </div>
 
-          {/* Live product */}
-          <Link to="/trippy" className="col-span-2 lift-card animate-float glass rounded-2xl p-5 group" style={{ animationDelay: '-12s' }}>
-            <div className="flex items-center gap-2 mb-3">
-              <span className="relative flex w-2 h-2">
-                <span className="absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75 animate-ping" />
-                <span className="relative inline-flex rounded-full w-2 h-2 bg-teal-500" />
-              </span>
-              <span className="text-[10px] font-mono uppercase tracking-wider text-teal-600 dark:text-teal-300">Early release</span>
-            </div>
-            <div className="text-lg font-extrabold text-slate-900 dark:text-white">Trippy</div>
-            <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">Consumer AI travel network I founded</p>
-          </Link>
         </div>
       </div>
     </header>
