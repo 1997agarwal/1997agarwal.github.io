@@ -56,10 +56,10 @@ export default function GoDeeper() {
         >
           <div>
             <div className="text-xs font-mono uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-2">LinkedIn</div>
-            <div className="text-3xl font-extrabold font-mono text-brand-blue">{linkedinFollowers}</div>
+            <div className="text-3xl font-extrabold font-mono text-blue-700 dark:text-brand-blue">{linkedinFollowers}</div>
             <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">followers</p>
           </div>
-          <span className="mt-6 text-sm font-semibold text-slate-900 dark:text-white group-hover:text-brand-blue transition-colors">
+          <span className="mt-6 text-sm font-semibold text-slate-900 dark:text-white group-hover:text-blue-700 dark:group-hover:text-brand-blue transition-colors">
             Connect on LinkedIn <span className="inline-block transition-transform group-hover:translate-x-1">↗</span>
           </span>
         </a>
@@ -70,7 +70,7 @@ export default function GoDeeper() {
         <div className="glass rounded-3xl p-7">
           <div className="flex items-baseline justify-between mb-5">
             <h3 className="text-sm font-bold text-slate-900 dark:text-white">Awards & honors</h3>
-            <span className="text-xs font-mono text-amber-600 dark:text-amber-400">{accolades.length} total</span>
+            <span className="text-xs font-mono text-amber-700 dark:text-amber-400">{accolades.length} total</span>
           </div>
           <ul className="space-y-4">
             {featuredAwards.map((a) => (
@@ -86,7 +86,7 @@ export default function GoDeeper() {
         <div className="glass rounded-3xl p-7">
           <div className="flex items-baseline justify-between mb-5">
             <h3 className="text-sm font-bold text-slate-900 dark:text-white">Education</h3>
-            <span className="text-xs font-mono text-brand-blue">{education.length} programs</span>
+            <span className="text-xs font-mono text-blue-700 dark:text-brand-blue">{education.length} programs</span>
           </div>
           <ul className="space-y-4">
             {education.map((e) => (
@@ -102,7 +102,7 @@ export default function GoDeeper() {
         <div className="glass rounded-3xl p-7">
           <div className="flex items-baseline justify-between mb-5">
             <h3 className="text-sm font-bold text-slate-900 dark:text-white">Certifications</h3>
-            <span className="text-xs font-mono text-emerald-600 dark:text-emerald-400">{certifications.length} total</span>
+            <span className="text-xs font-mono text-emerald-700 dark:text-emerald-400">{certifications.length} total</span>
           </div>
           <ul className="space-y-4">
             {certifications.map((c) => (

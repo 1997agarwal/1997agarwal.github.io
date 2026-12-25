@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback, Suspense, lazy } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import Lenis from 'lenis';
 import 'lenis/dist/lenis.css';
@@ -15,15 +15,15 @@ import ProjectRedirect from './components/ProjectRedirect';
 import { COMMERCIAL_VENTURES, OPEN_SOURCE_TOOLS } from './data/portfolioData';
 
 import Home from './pages/Home';
-import About from './pages/About';
-import Experience from './pages/Experience';
-import StartupPage from './pages/StartupPage';
-import StartupsPage from './pages/StartupsPage';
-import VenturesPage from './pages/VenturesPage';
-import OpenSourcePage from './pages/OpenSourcePage';
-import HackathonsPage from './pages/HackathonsPage';
-import CaseStudiesPage from './pages/CaseStudiesPage';
-import NotFound from './pages/NotFound';
+const About = lazy(() => import('./pages/About'));
+const Experience = lazy(() => import('./pages/Experience'));
+const StartupPage = lazy(() => import('./pages/StartupPage'));
+const StartupsPage = lazy(() => import('./pages/StartupsPage'));
+const VenturesPage = lazy(() => import('./pages/VenturesPage'));
+const OpenSourcePage = lazy(() => import('./pages/OpenSourcePage'));
+const HackathonsPage = lazy(() => import('./pages/HackathonsPage'));
+const CaseStudiesPage = lazy(() => import('./pages/CaseStudiesPage'));
+const NotFound = lazy(() => import('./pages/NotFound'));
 
 export default function App() {
   const [isContactOpen, setIsContactOpen] = useState(false);
@@ -116,6 +116,7 @@ export default function App() {
         />
 
         <main className="flex-grow relative z-10">
+          <Suspense fallback={null}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
@@ -131,6 +132,7 @@ export default function App() {
             <Route path="/case-studies" element={<CaseStudiesPage />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
+          </Suspense>
         </main>
 
         <Footer onOpenContact={() => openContact()} />

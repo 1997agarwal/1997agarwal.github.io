@@ -6,8 +6,8 @@ import { usePageMeta } from '../components/PageMeta';
 
 // Index for the two startups. The navigation links here so both products are visible.
 const STARTUPS = [
-  { s: TRIPPY_FOUNDER_SPOTLIGHT, to: '/trippy', accent: 'text-teal-600 dark:text-teal-300', ring: 'hover:border-teal-400/60' },
-  { s: FIXIT_FOUNDER_SPOTLIGHT, to: '/fixit', accent: 'text-cyan-600 dark:text-cyan-300', ring: 'hover:border-cyan-400/60' },
+  { s: TRIPPY_FOUNDER_SPOTLIGHT, to: '/trippy', accent: 'text-teal-700 dark:text-teal-300', ring: 'hover:border-teal-400/60' },
+  { s: FIXIT_FOUNDER_SPOTLIGHT, to: '/fixit', accent: 'text-cyan-700 dark:text-cyan-300', ring: 'hover:border-cyan-400/60' },
 ];
 
 export default function StartupsPage() {
@@ -28,7 +28,7 @@ export default function StartupsPage() {
           {STARTUPS.map(({ s, to, accent, ring }) => (
             <Link key={s.name} to={to} className={`lift-card group glass rounded-3xl p-8 flex flex-col border border-transparent ${ring}`}>
               <div className="flex items-center gap-2 mb-5">
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded border border-emerald-500/30 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">● {s.stage}</span>
+                <span className="text-[10px] font-mono px-2 py-0.5 rounded border border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-400">● {s.stage}</span>
                 <span className="text-[10px] font-mono text-slate-600 dark:text-slate-400">{s.category}</span>
               </div>
               <h2 className="text-4xl font-black tracking-tight text-slate-900 dark:text-white mb-2">{s.name}</h2>

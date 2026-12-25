@@ -94,7 +94,7 @@ export default function Navbar({ onOpenContact, onOpenResume }) {
               {personalInfo.name}
             </span>
             <span className="text-xs text-slate-600 dark:text-slate-400 block font-mono">
-              PM @ Tekion • Founder
+              Product Manager @ Tekion • Founder
             </span>
           </div>
         </Link>
@@ -193,7 +193,7 @@ export default function Navbar({ onOpenContact, onOpenResume }) {
         <div className="lg:hidden bg-[#F5F5F7]/95 dark:bg-[#0B0F17]/95 border-b border-black/10 dark:border-white/10 px-4 pt-3 pb-6 space-y-3 backdrop-blur-xl transition-colors">
           {MOBILE_GROUPS.map((group) => (
             <div key={group.label} className="pt-1">
-              <div className="text-[10px] font-mono uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-1">{group.label}</div>
+              <div className="text-[10px] font-mono uppercase tracking-widest text-slate-600 dark:text-slate-400 mb-1">{group.label}</div>
               {group.links.map((link) => (
                 <Link key={link.name} to={link.to} className={linkClass(link, true)}>
                   {link.name}

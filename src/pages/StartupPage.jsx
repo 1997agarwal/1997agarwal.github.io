@@ -13,7 +13,7 @@ const CONFIG = {
   trippy: {
     data: TRIPPY_FOUNDER_SPOTLIGHT,
     theme: {
-      text: 'text-teal-600 dark:text-teal-300',
+      text: 'text-teal-700 dark:text-teal-300',
       chip: 'bg-teal-500/10 text-teal-700 dark:text-teal-300 border-teal-500/30',
       glow: 'bg-teal-400/25',
       button: 'bg-gradient-to-r from-teal-400 to-brand-cyan hover:from-teal-300 hover:to-cyan-300',
@@ -57,7 +57,7 @@ const CONFIG = {
   fixit: {
     data: FIXIT_FOUNDER_SPOTLIGHT,
     theme: {
-      text: 'text-cyan-600 dark:text-cyan-300',
+      text: 'text-cyan-700 dark:text-cyan-300',
       chip: 'bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border-cyan-500/30',
       glow: 'bg-cyan-400/25',
       button: 'bg-gradient-to-r from-brand-cyan to-blue-500 hover:from-cyan-300 hover:to-blue-400',

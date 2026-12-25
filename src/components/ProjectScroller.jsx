@@ -4,17 +4,17 @@ import React, { useEffect, useState } from 'react';
 // the current project's name and actions. The right side is one continuous read.
 // Each project can be opened directly with a link such as /ventures#housy.
 const ACCENTS = [
-  { text: 'text-cyan-600 dark:text-cyan-300', bar: 'bg-cyan-400', btn: 'bg-cyan-400 hover:bg-cyan-300' },
+  { text: 'text-cyan-700 dark:text-cyan-300', bar: 'bg-cyan-400', btn: 'bg-cyan-400 hover:bg-cyan-300' },
   { text: 'text-blue-600 dark:text-blue-300', bar: 'bg-blue-500', btn: 'bg-blue-400 hover:bg-blue-300' },
   { text: 'text-violet-600 dark:text-violet-300', bar: 'bg-violet-500', btn: 'bg-violet-400 hover:bg-violet-300' },
-  { text: 'text-amber-600 dark:text-amber-300', bar: 'bg-amber-400', btn: 'bg-amber-400 hover:bg-amber-300' },
-  { text: 'text-emerald-600 dark:text-emerald-300', bar: 'bg-emerald-400', btn: 'bg-emerald-400 hover:bg-emerald-300' },
+  { text: 'text-amber-700 dark:text-amber-300', bar: 'bg-amber-400', btn: 'bg-amber-400 hover:bg-amber-300' },
+  { text: 'text-emerald-700 dark:text-emerald-300', bar: 'bg-emerald-400', btn: 'bg-emerald-400 hover:bg-emerald-300' },
   { text: 'text-rose-600 dark:text-rose-300', bar: 'bg-rose-400', btn: 'bg-rose-400 hover:bg-rose-300' },
 ];
 
 const STAGE_TONE = {
-  BETA: 'text-emerald-600 dark:text-emerald-400',
-  ALPHA: 'text-amber-600 dark:text-amber-400',
+  BETA: 'text-emerald-700 dark:text-emerald-400',
+  ALPHA: 'text-amber-700 dark:text-amber-400',
 };
 
 const sectionId = (id) => `project-${id}`;
@@ -132,7 +132,7 @@ export default function ProjectScroller({ items, onRequest }) {
                       <span className={`text-xs font-mono ${on ? a.text : ''}`}>{String(i + 1).padStart(2, '0')}</span>
                       <span className={`text-base ${on ? 'font-bold' : 'font-medium'}`}>{it.name}</span>
                     </span>
-                    <span className="block pl-7 text-[11px] font-mono text-slate-500 dark:text-slate-400 truncate">{it.category}</span>
+                    <span className="block pl-7 text-[11px] font-mono text-slate-600 dark:text-slate-400 truncate">{it.category}</span>
                   </button>
                 </li>
               );
@@ -224,7 +224,7 @@ export default function ProjectScroller({ items, onRequest }) {
                   </button>
                 )}
               </div>
-              {it.access && <p className="text-xs font-mono text-slate-500 dark:text-slate-400 mt-4">{it.access}</p>}
+              {it.access && <p className="text-xs font-mono text-slate-600 dark:text-slate-400 mt-4">{it.access}</p>}
             </article>
           );
         })}

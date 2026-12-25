@@ -15,7 +15,7 @@ const CHANGE_CARD = [
     to: 60,
     fromLabel: 'Before',
     toLabel: 'After',
-    toTone: 'text-brand-blue',
+    toTone: 'text-blue-700 dark:text-brand-blue',
     toGradient: 'from-brand-blue to-brand-cyan',
     note: '2021 → 2024',
   },
@@ -25,7 +25,7 @@ const CHANGE_CARD = [
     to: 30,
     fromLabel: 'Before',
     toLabel: 'After',
-    toTone: 'text-emerald-600 dark:text-emerald-400',
+    toTone: 'text-emerald-700 dark:text-emerald-400',
     toGradient: 'from-emerald-400 to-teal-400',
     note: 'lower is better',
   },
@@ -43,8 +43,8 @@ const CHANGE_CARD = [
 
 const UPLIFT = [
   { label: 'On-time courier pickups (Shiprocket)', value: 12, display: '+12%', tone: 'text-cyan-700 dark:text-brand-cyan', gradient: 'from-brand-cyan to-brand-blue' },
-  { label: 'Escalation resolution (Shiprocket)', value: 16, display: '+16%', tone: 'text-brand-blue', gradient: 'from-brand-blue to-indigo-500' },
-  { label: 'First-order completion (Frendy)', value: 45, display: '+45%', tone: 'text-emerald-600 dark:text-emerald-400', gradient: 'from-emerald-400 to-teal-400' },
+  { label: 'Escalation resolution (Shiprocket)', value: 16, display: '+16%', tone: 'text-blue-700 dark:text-brand-blue', gradient: 'from-brand-blue to-indigo-500' },
+  { label: 'First-order completion (Frendy)', value: 45, display: '+45%', tone: 'text-emerald-700 dark:text-emerald-400', gradient: 'from-emerald-400 to-teal-400' },
 ];
 
 // Tekion has no published before-and-after number, so this row is qualitative. It describes the
@@ -64,8 +64,8 @@ const PRICING = [
 // Test counts as listed in each project's stack in portfolioData.js.
 const TESTS = [
   { label: 'Housy', value: 265, display: '265', tone: 'text-cyan-700 dark:text-brand-cyan', gradient: 'from-brand-cyan to-brand-blue' },
-  { label: 'FixIT', value: 76, display: '76', tone: 'text-cyan-600 dark:text-cyan-300', gradient: 'from-cyan-400 to-blue-400' },
-  { label: 'ReverseUI', value: 24, display: '24', tone: 'text-emerald-600 dark:text-emerald-400', gradient: 'from-emerald-400 to-teal-400' },
+  { label: 'FixIT', value: 76, display: '76', tone: 'text-cyan-700 dark:text-cyan-300', gradient: 'from-cyan-400 to-blue-400' },
+  { label: 'ReverseUI', value: 24, display: '24', tone: 'text-emerald-700 dark:text-emerald-400', gradient: 'from-emerald-400 to-teal-400' },
 ];
 
 const CAREER = [
@@ -166,13 +166,13 @@ function ShippedDetail({ selected }) {
   if (selected === 'open-source') {
     return (
       <div>
-        <Heading label="Open-source projects" count={OPEN_SOURCE_TOOLS.length} color="text-emerald-600 dark:text-emerald-400" />
+        <Heading label="Open-source projects" count={OPEN_SOURCE_TOOLS.length} color="text-emerald-700 dark:text-emerald-400" />
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
           {OPEN_SOURCE_TOOLS.map((t) => (
             <Box
               key={t.id}
               to={`/open-source/${t.id}`}
-              hover="group-hover:text-emerald-600 dark:group-hover:text-emerald-400"
+              hover="group-hover:text-emerald-700 dark:group-hover:text-emerald-400"
               name={t.name}
             />
           ))}
@@ -197,7 +197,7 @@ function ShippedDetail({ selected }) {
   if (selected === 'startups') {
     return (
       <div>
-        <Heading label="Startups" count={2} color="text-amber-600 dark:text-amber-400" />
+        <Heading label="Startups" count={2} color="text-amber-700 dark:text-amber-400" />
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
           {[TRIPPY_FOUNDER_SPOTLIGHT, FIXIT_FOUNDER_SPOTLIGHT].map((s) => (
             <Box
@@ -205,7 +205,7 @@ function ShippedDetail({ selected }) {
               to={s.name === 'Trippy' ? '/trippy' : '/fixit'}
               hover="group-hover:text-amber-600 dark:group-hover:text-amber-400"
               name={s.name}
-              chipTone="text-emerald-600 dark:text-emerald-400"
+              chipTone="text-emerald-700 dark:text-emerald-400"
             />
           ))}
         </div>

@@ -92,7 +92,7 @@ export default function Lanes() {
         title="From idea to live beta, founder-led"
         desc="A consumer AI travel network and a B2B feedback-to-fix platform. Both are in early release, with beta rollout next."
         cta={{ to: '/startups', label: 'Explore both startups' }}
-        accent="text-amber-600 dark:text-amber-300"
+        accent="text-amber-700 dark:text-amber-300"
       >
         <Rows rows={startupRows} hover="group-hover:text-amber-600 dark:group-hover:text-amber-300" />
       </Arena>
@@ -105,9 +105,9 @@ export default function Lanes() {
         title={`${COMMERCIAL_VENTURES.length} platforms built end to end`}
         desc="Problem framing, architecture and working product for each platform. Private IP, with walkthroughs on request."
         cta={{ to: '/ventures', label: `All ${COMMERCIAL_VENTURES.length} platforms` }}
-        accent="text-brand-blue"
+        accent="text-blue-700 dark:text-brand-blue"
       >
-        <Rows rows={commercialRows} hover="group-hover:text-brand-blue" />
+        <Rows rows={commercialRows} hover="group-hover:text-blue-700 dark:group-hover:text-brand-blue" />
       </Arena>
 
       {/* 4. Open source */}
@@ -118,9 +118,9 @@ export default function Lanes() {
         title={`${OPEN_SOURCE_TOOLS.length} open-source projects, MIT licensed`}
         desc="Agentic dev tools, LLM cost control, and interactive AI experiments. Free to read, run and fork."
         cta={{ to: '/open-source', label: `All ${OPEN_SOURCE_TOOLS.length} projects` }}
-        accent="text-emerald-600 dark:text-emerald-400"
+        accent="text-emerald-700 dark:text-emerald-400"
       >
-        <Rows rows={ossRows} hover="group-hover:text-emerald-600 dark:group-hover:text-emerald-400" />
+        <Rows rows={ossRows} hover="group-hover:text-emerald-700 dark:group-hover:text-emerald-400" />
       </Arena>
 
       {/* 5. Hackathons & team projects */}
@@ -182,7 +182,7 @@ function Arena({ id, number, eyebrow, title, desc, cta, accent, children }) {
   return (
     <div id={id} className="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
       <div className="lg:col-span-5 lg:sticky lg:top-28">
-        <div aria-hidden="true" className={`text-5xl font-black font-mono leading-none mb-4 opacity-30 ${accent}`}>{number}</div>
+        <div aria-hidden="true" className={`text-5xl font-black font-mono leading-none mb-4 opacity-60 ${accent}`}>{number}</div>
         <p className={`text-xs font-mono uppercase tracking-widest mb-3 ${accent}`}>{eyebrow}</p>
         <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight mb-4">{title}</h3>
         <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed">{desc}</p>

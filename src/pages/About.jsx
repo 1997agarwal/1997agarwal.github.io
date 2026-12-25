@@ -43,7 +43,7 @@ export default function About() {
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs mb-5">
               <div className="p-2.5 rounded-lg bg-surface-dark/80 border border-surface-border/60">
                 <div className="text-slate-600 dark:text-slate-400 font-mono uppercase tracking-wider">Role</div>
-                <div className="text-slate-900 dark:text-white font-semibold mt-1">PM @ Tekion</div>
+                <div className="text-slate-900 dark:text-white font-semibold mt-1">Product Manager @ Tekion</div>
               </div>
               <div className="p-2.5 rounded-lg bg-surface-dark/80 border border-surface-border/60">
                 <div className="text-slate-600 dark:text-slate-400 font-mono uppercase tracking-wider">Focus</div>
