@@ -7,6 +7,34 @@ const GREETING =
 // Floating Q&A assistant. Answers are matched locally from chatKnowledge.js, so nothing leaves the browser.
 export default function ProfileChat() {
   const [open, setOpen] = useState(false);
+  const [teaser, setTeaser] = useState(false);
+
+  // One-time teaser after a short delay. Dismissal is remembered per browser; storage is optional.
+  useEffect(() => {
+    let seen = false;
+    try {
+      seen = localStorage.getItem('profile-chat-teaser-seen') === '1';
+    } catch {
+      seen = false;
+    }
+    if (seen) return undefined;
+    const id = setTimeout(() => setTeaser(true), 4000);
+    return () => clearTimeout(id);
+  }, []);
+
+  const dismissTeaser = () => {
+    setTeaser(false);
+    try {
+      localStorage.setItem('profile-chat-teaser-seen', '1');
+    } catch {
+      /* storage unavailable: the teaser simply shows again next visit */
+    }
+  };
+
+  const toggle = () => {
+    dismissTeaser();
+    setOpen((v) => !v);
+  };
   const [messages, setMessages] = useState([{ role: 'bot', text: GREETING }]);
   const [input, setInput] = useState('');
   const inputRef = useRef(null);
@@ -45,6 +73,15 @@ export default function ProfileChat() {
 
   return (
     <div className="print:hidden fixed bottom-5 right-4 sm:right-6 z-40 flex flex-col items-end gap-3">
+      {teaser && !open && (
+        <div className="max-w-[260px] glass rounded-2xl rounded-br-sm px-4 py-3 shadow-xl text-sm text-slate-800 dark:text-slate-200 flex items-start gap-3">
+          <span>Hi, I am a quick guide to Harshit’s work. Ask about experience, projects or awards.</span>
+          <button type="button" onClick={dismissTeaser} aria-label="Dismiss" className="text-slate-500 hover:text-slate-900 dark:hover:text-white leading-none">
+            ×
+          </button>
+        </div>
+      )}
+
       {open && (
         <div
           id="profile-chat"
@@ -122,12 +159,22 @@ export default function ProfileChat() {
 
       <button
         type="button"
-        onClick={() => setOpen((v) => !v)}
+        onClick={toggle}
         aria-expanded={open}
         aria-controls="profile-chat"
-        className="px-4 py-2.5 rounded-full bg-brand-cyan hover:bg-cyan-400 text-slate-950 text-sm font-bold shadow-xl shadow-cyan-500/25"
+        className="group flex items-center gap-2.5 pl-3.5 pr-4 py-3 rounded-full bg-brand-cyan hover:bg-cyan-400 text-slate-950 text-sm font-bold shadow-xl shadow-cyan-500/30 hover:-translate-y-0.5 transition-all"
       >
-        {open ? 'Close' : 'Ask about me'}
+        {open ? (
+          'Close'
+        ) : (
+          <>
+            <span className="relative flex w-2.5 h-2.5" aria-hidden="true">
+              <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping" />
+              <span className="relative inline-flex rounded-full w-2.5 h-2.5 bg-emerald-500" />
+            </span>
+            Ask me anything
+          </>
+        )}
       </button>
     </div>
   );
