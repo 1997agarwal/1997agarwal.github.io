@@ -6,7 +6,7 @@ function RoleCard({ exp, defaultOpen }) {
   const [open, setOpen] = useState(defaultOpen);
 
   return (
-    <li className="relative pl-9 sm:pl-12 pb-8 last:pb-0">
+    <li className="relative pl-9 sm:pl-12 pb-6 last:pb-0">
       {/* Timeline rail + dot */}
       <span className="absolute left-[11px] sm:left-[15px] top-3 bottom-0 w-px bg-gradient-to-b from-brand-cyan/50 to-surface-border" aria-hidden="true" />
       <span className="absolute left-0 sm:left-1 top-1.5 w-6 h-6 rounded-full bg-surface-dark border-2 border-brand-cyan flex items-center justify-center" aria-hidden="true">
@@ -86,7 +86,7 @@ function RoleCard({ exp, defaultOpen }) {
 
 export default function ExperienceSection() {
   return (
-    <section id="experience" className="py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="experience" className="py-8 md:py-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <SectionHeader
         eyebrow="Career Timeline"
         title="7+ Years Delivering Enterprise & Consumer Scale"

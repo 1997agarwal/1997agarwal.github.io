@@ -46,7 +46,7 @@ export default function Lanes() {
   }));
 
   return (
-    <section aria-labelledby="lanes-heading" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24">
+    <section aria-labelledby="lanes-heading" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 md:space-y-16">
       <div className="text-center max-w-2xl mx-auto mb-16">
         <p className="text-xs font-mono uppercase tracking-widest text-cyan-700 dark:text-brand-cyan mb-3">What I've built</p>
         <h2 id="lanes-heading" className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">

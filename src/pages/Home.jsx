@@ -13,7 +13,7 @@ import { usePageMeta } from '../components/PageMeta';
 
 // Every block gets the same top spacing, so the gap between any two blocks is identical.
 function Block({ children }) {
-  return <div className="pt-24 md:pt-28">{children}</div>;
+  return <div className="pt-16 md:pt-20">{children}</div>;
 }
 
 // Landing page, top to bottom: who I am, what I've built, the numbers, then credentials.
