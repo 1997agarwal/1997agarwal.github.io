@@ -90,7 +90,7 @@ export default function Lanes() {
         number="02"
         eyebrow="Startups I founded"
         title="From idea to live beta, founder-led"
-        desc="A consumer AI travel network and a B2B feedback-to-fix platform. Both are in early release, with beta rollout next."
+        desc="A consumer AI travel network and a B2B feedback-to-fix platform. Both are in beta."
         cta={{ to: '/startups', label: 'Explore both startups' }}
         accent="text-amber-700 dark:text-amber-300"
       >

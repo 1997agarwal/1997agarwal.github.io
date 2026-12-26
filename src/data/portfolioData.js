@@ -35,7 +35,7 @@ export const QUICK_VIEW = {
     { value: '40K+', label: 'online sellers supported at Shiprocket' },
     { value: '50→30%', label: 'checkout drop-off after my redesign at Frendy' }
   ],
-  building: 'Founder of Trippy (Consumer AI) & FixIT (B2B SaaS), early release, beta rollout next · 6 commercial platforms · 6 open-source AI tools (SpecForge, ContextPrism, ReverseUI) · Team hackathon: Owlditor (Stripe Billing verifier, Dec 2026)',
+  building: 'Founder of Trippy (Consumer AI) & FixIT (B2B SaaS), both in beta · 6 commercial platforms · 6 open-source AI tools (SpecForge, ContextPrism, ReverseUI) · Team hackathon: Owlditor (Stripe Billing verifier, Dec 2026)',
   topAwards: [
     'Tekion Recognition Award (2025)',
     'Tally All Star Award (H2, Mar 2024)',
@@ -67,7 +67,7 @@ export const TRIPPY_FOUNDER_SPOTLIGHT = {
     { label: 'Zero-Commission Hosts', desc: 'Direct bookings, no platform fees' },
     { label: 'India-First Network', desc: 'Built for Indian routes, hostels and communities' }
   ],
-  resumeSummary: 'Conceptualized and architected Trippy, an AI-powered solo travel matching & tour host CRM platform. Formulated multi-attribute compatibility scoring, motorcycle live GPS telemetry, and hostel pre-arrival connect across decoupled production surfaces. Currently in early release, with beta rollout next, ahead of corporate entity incorporation and pre-seed fundraising.',
+  resumeSummary: 'Conceptualized and architected Trippy, an AI-powered solo travel matching & tour host CRM platform. Formulated multi-attribute compatibility scoring, motorcycle live GPS telemetry, and hostel pre-arrival connect across decoupled production surfaces. Currently in beta, ahead of corporate entity incorporation and pre-seed fundraising.',
   surfaces: [
     { name: 'Consumer Matchmaker', desc: 'Compatibility & vibe overlap scoring for solo travelers' },
     { name: 'Bike & Road Trip Hub', desc: 'Live GPS telemetry, waypoint logs & emergency SOS alerts' },
@@ -96,7 +96,7 @@ export const FIXIT_FOUNDER_SPOTLIGHT = {
     { label: 'Bounty Escrow Marketplace', desc: '75% solver / 10% reporter / 15% platform split' },
     { label: 'Double-Entry Balanced Ledger', desc: 'Prepaid company balance with strict escrow holds' }
   ],
-  resumeSummary: 'Conceptualized and architected FixIT, a three-sided feedback-to-fix B2B SaaS platform connecting companies, reporters, and external solvers. Formulated token-cosine auto-deduplication, triage command center with priority scoring and Linear/GitHub export, and double-entry balanced escrow ledger engine with 75/10/15 revenue split. Built with React 19, Tailwind CSS v4, Express 5, and node:sqlite (76 automated tests passing). Currently in early release, with beta rollout next, ahead of pre-seed fundraising.',
+  resumeSummary: 'Conceptualized and architected FixIT, a three-sided feedback-to-fix B2B SaaS platform connecting companies, reporters, and external solvers. Formulated token-cosine auto-deduplication, triage command center with priority scoring and Linear/GitHub export, and double-entry balanced escrow ledger engine with 75/10/15 revenue split. Built with React 19, Tailwind CSS v4, Express 5, and node:sqlite (76 automated tests passing). Currently in beta, ahead of pre-seed fundraising.',
   surfaces: [
     { name: 'Triage Command Center', desc: 'Ranked issue queue, status notes & Linear/GitHub sync' },
     { name: 'Reporter Feedback Portal', desc: 'Structured bug filing, auto-dedup & embeddable widget.js' },

@@ -47,7 +47,7 @@ const CONFIG = {
     ],
     investors: {
       intro:
-        'Trippy is in early release and preparing for beta rollout. We are acquiring our dedicated custom domain and incorporating as an independent traveltech startup. Open to conversations with:',
+        'Trippy is in beta. We are acquiring our dedicated custom domain and incorporating as an independent traveltech startup. Open to conversations with:',
       points: [
         ['Angel Investors & Micro-VCs:', 'Exploring early pre-seed allocation and strategic growth partnerships.'],
         ['Prospective Co-founders & Early Team:', 'Looking for a technical co-founder / founding engineers (Full-Stack & React Native) and travel community leads.'],
@@ -99,7 +99,7 @@ const CONFIG = {
     ],
     investors: {
       intro:
-        'FixIT is in early release with early engineering and product teams, preparing for beta rollout. Formulating enterprise pilots and pre-seed syndicate allocation. Open to conversations with:',
+        'FixIT is in beta with early engineering and product teams. Formulating enterprise pilots and pre-seed syndicate allocation. Open to conversations with:',
       points: [
         ['Angel Investors & B2B SaaS VCs:', 'Exploring early pre-seed allocation and B2B SaaS GTM acceleration.'],
         ['Enterprise Design Partners & Solvers:', 'Engineering leaders looking to cut bug backlog debt and freelance technocrats seeking paid bounties.'],
