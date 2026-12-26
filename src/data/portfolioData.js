@@ -75,7 +75,7 @@ export const TRIPPY_FOUNDER_SPOTLIGHT = {
     { name: 'Partner Host CRM', desc: 'Itinerary builder, direct booking lead capture & zero platform fees' },
     { name: 'Trust & Safety Admin', desc: 'Role-based access, verified host stamps, and immutable event ledger' }
   ],
-  techStack: ['React 18 SPA', 'Node 22 Express', 'better-sqlite3 / PostgreSQL', 'Docker / Cloud Run', 'Vite Satellite'],
+  techStack: ['React 18 SPA', 'Node 22 Express', 'node:sqlite (PostgreSQL in progress)', 'Docker / Cloud Run', 'Vite Satellite'],
   liveUrl: 'https://nomad-tribe.github.io/trippy-website/'
 };
 
@@ -100,7 +100,7 @@ export const FIXIT_FOUNDER_SPOTLIGHT = {
   surfaces: [
     { name: 'Triage Command Center', desc: 'Ranked issue queue, status notes & Linear/GitHub sync' },
     { name: 'Reporter Feedback Portal', desc: 'Structured bug filing, auto-dedup & embeddable widget.js' },
-    { name: 'Solver Bounty Marketplace', desc: 'Claim bounties, submit patches & earn 75% escrow payouts' },
+    { name: 'Solver Bounty Marketplace', desc: 'Claim bounties, submit patches & earn a 75% share of escrowed bounties' },
     { name: 'Customer Support Desk', desc: 'Private customer conversations, overdue flags & reply templates' },
     { name: 'Fixit Ops & Ledger Console', desc: 'KYC identity reviews, double-entry ledger & dispute resolution' }
   ],
@@ -222,8 +222,8 @@ export const COMMERCIAL_VENTURES = [
     category: 'Venture OS',
     stage: 'BETA',
     problem: '0-to-1 building is fragmented across disconnected docs, chat prompts, and unverified AI agents, leaving founders with dead prototypes.',
-    solution: 'A unified operating system with a Product Hunt-style launchpad, Blueprint Studio, AI IdeaLab feasibility scorer, and automated 4-File Parity health auditor.',
-    stack: ['React 18', 'Vite', 'Node.js', 'Multi-Realm JWT', 'SQLite', 'AntiGravity Agentic SDK'],
+    solution: 'A unified operating system with a Product Hunt-style launchpad, Blueprint Studio, rule-based IdeaLab feasibility scorer, and automated 4-File Parity health auditor.',
+    stack: ['React 18', 'Vite', 'Node.js', 'Multi-Realm JWT', 'JSON file store', 'AntiGravity Agentic SDK'],
     access: 'Private Commercial IP',
     demoUrl: 'https://builder-tribe.github.io/StartupOS-Website',
     resumeBlurb: 'universal founder incubator with interactive studio',
@@ -251,7 +251,7 @@ export const COMMERCIAL_VENTURES = [
     stage: 'BETA',
     problem: 'B2B enterprises have millions trapped in overdue receivables; rigid payment terms cause high Days Sales Outstanding (DSO) and expensive working capital credit lines.',
     solution: 'Dynamic delinquency discounting engine calculating real-time APR discounts for immediate payment, paired with risk-scored collector workqueues and buyer self-serve portals.',
-    stack: ['React 19', 'Express 5', 'better-sqlite3', 'Node.js', 'Financial Discount Math'],
+    stack: ['React 18', 'Express 4', 'node:sqlite', 'Node.js', 'Financial Discount Math'],
     access: 'Private Commercial IP',
     demoUrl: 'https://business-tribe.github.io/BusinessPay-Website',
     resumeBlurb: 'B2B dynamic discounting accelerator',
@@ -264,8 +264,8 @@ export const COMMERCIAL_VENTURES = [
     category: 'Creator Economy',
     stage: 'ALPHA',
     problem: 'Brands face unreliable deliverable completion, while Indian UGC creators suffer from delayed payments and scope creep without legal protection.',
-    solution: 'Two-sided creator marketplace backed by an automated milestone escrow engine, verified media kit analytics, and automated deliverable sign-off workflows.',
-    stack: ['React TS', 'Vite', 'Express', 'PostgreSQL/SQLite', 'Escrow Milestone API', 'React Native Mobile'],
+    solution: 'Two-sided creator marketplace backed by a milestone escrow engine (payouts currently simulated, real payment gateway planned), verified media kit analytics, and automated deliverable sign-off workflows.',
+    stack: ['React TS', 'Vite', 'Express', 'SQLite', 'Escrow Milestone API', 'React Native Mobile (planned)'],
     access: 'Private Commercial IP',
     demoUrl: 'https://collab-tribe.github.io/CollabKaro-Website',
     resumeBlurb: 'creator escrow milestone marketplace',
@@ -278,11 +278,11 @@ export const COMMERCIAL_VENTURES = [
     category: 'PropTech & Managed Marketplace',
     stage: 'BETA',
     problem: 'Homeowners—especially remote/NRI property owners—face chaotic contractor coordination, opaque pricing markups, zero timeline accountability, and runaway budgets with no physical oversight.',
-    solution: 'End-to-end home project operating system featuring instant phase-wise estimators across 20 cities, paid on-site expert measurement visits, structural feasibility guards, and milestone escrow payments released strictly upon verified photo proof.',
-    stack: ['Next.js 15 (App Router)', 'Tailwind CSS v4', 'TypeScript', 'Vitest (265 Tests)', 'State Machine Engine'],
+    solution: 'End-to-end home project operating system featuring instant phase-wise estimators across 20 cities, paid on-site expert measurement visits, structural feasibility guards, and milestone payments logged to a ledger once verified photo proof is in, with a payment rail planned.',
+    stack: ['Next.js 15 (App Router)', 'Tailwind CSS v4', 'TypeScript', 'Vitest (265 Tests)', 'Inline Status Guards'],
     access: 'Private Commercial IP',
     demoUrl: 'https://habitat-tribe.github.io/Housy-Website/',
-    resumeBlurb: 'managed home construction & renovation OS with photo-verified milestone escrow',
+    resumeBlurb: 'managed home construction & renovation OS with photo-verified milestone ledger',
     surfaces: ['Homeowner Project Portal', 'Contractor CRM & Bid Panel', 'Structural Feasibility Advisor', 'Trust & Ops Admin']
   },
   {
@@ -293,7 +293,7 @@ export const COMMERCIAL_VENTURES = [
     stage: 'BETA',
     problem: 'Multi-event Indian weddings (3–5 days, 4–7 functions) suffer from spreadsheet collapse, <15% email open rates on Western sites, uninvited guest overruns, and family politics when relatives snoop uninvited functions.',
     solution: 'WhatsApp-native scoped digital invitation links resolving strictly to invited ceremonies with strict household attendee limits, 3 cultural luxury themes, and coordinator dashboards with real CSV import and plate headcount analytics.',
-    stack: ['Next.js 14 (App Router)', 'TypeScript', 'Tailwind CSS', 'Zod', 'Supabase / PostgreSQL', 'PapaParse'],
+    stack: ['Next.js 14 (App Router)', 'TypeScript', 'Tailwind CSS', 'Zod', 'node:sqlite', 'PapaParse'],
     access: 'Private Commercial IP',
     demoUrl: 'https://wedding-tribe.github.io/Hinged-Website/',
     resumeBlurb: 'WhatsApp-first multi-event wedding coordination OS with scoped RSVPs',
@@ -311,7 +311,7 @@ export const OPEN_SOURCE_TOOLS = [
     starsUrl: 'https://img.shields.io/github/stars/1997agarwal/SpecForge?style=social',
     repoUrl: 'https://github.com/1997agarwal/SpecForge',
     demoUrl: 'https://harshit.buzz/SpecForge',
-    stack: ['React 18', 'TypeScript', 'Node.js', 'Linear SDK', 'SQLite', 'Agentic Workflow'],
+    stack: ['React 18', 'TypeScript', 'Node.js', 'Linear API', 'JSON file store', 'Agentic Workflow'],
     highlights: ['1-Click PRD & Jira BDD Export', '3-Scenario Discovery Switcher', 'Autonomous 3-Agent Linear Sync'],
     license: 'MIT',
     resumeSummary: 'Productized 3-stage agent pipeline converting customer discovery calls into master PRDs, Gherkin BDD user stories, and Linear/GitHub tickets; features 1-click Markdown/Jira export & 3-scenario testing.'
@@ -321,14 +321,14 @@ export const OPEN_SOURCE_TOOLS = [
     name: 'ContextPrism',
     tagline: 'Enterprise Token FinOps Gateway & AST Context Pruner',
     category: 'AI FinOps & Compiler',
-    description: 'Enterprise Token FinOps Gateway and AST context pruner supporting dual-language (TypeScript & Python) compression. Features task-aware model routing, a zero-cost semantic cache ($0, 2ms), and an interactive Token FinOps ROI Calculator cutting LLM bills by up to 90%.',
+    description: 'Enterprise Token FinOps Gateway and AST context pruner supporting dual-language (TypeScript & Python) compression. Features task-aware model routing, a zero-cost semantic cache ($0, 2ms), and an interactive Token FinOps ROI Calculator cutting token counts by about 35% on its bundled samples (measured with its benchmark script).',
     starsUrl: 'https://img.shields.io/github/stars/1997agarwal/ContextPrism?style=social',
     repoUrl: 'https://github.com/1997agarwal/ContextPrism',
     demoUrl: 'https://harshit.buzz/ContextPrism',
     stack: ['Node.js', 'Express', 'TypeScript & Python', 'AST Parser', 'Token FinOps ROI Calculator'],
-    highlights: ['Dual-Language AST Pruning (-85%)', 'Token FinOps ROI Calculator', 'Zero-Cost Semantic Cache ($0)'],
+    highlights: ['Dual-Language AST Pruning (~35% measured)', 'Token FinOps ROI Calculator', 'Zero-Cost Semantic Cache ($0)'],
     license: 'MIT',
-    resumeSummary: 'Enterprise token FinOps gateway with dual-language (TS & Python) AST compression, zero-cost semantic caching, and real-time ROI calculator cutting LLM inference costs by up to 90%.'
+    resumeSummary: 'Enterprise token FinOps gateway with dual-language (TS & Python) AST compression, zero-cost semantic caching, and real-time ROI calculator, measured at about 35% token reduction on its bundled samples.'
   },
   {
     id: 'reverse-ui',
@@ -381,7 +381,7 @@ export const OPEN_SOURCE_TOOLS = [
     starsUrl: 'https://img.shields.io/github/stars/1997agarwal/RoastHub?style=social',
     repoUrl: 'https://github.com/1997agarwal/RoastHub',
     demoUrl: 'https://harshit.buzz/RoastHub/',
-    stack: ['React 18', 'TypeScript 5.8', 'Vite', 'Tailwind CSS', 'html2canvas-pro', 'Canvas Confetti'],
+    stack: ['React 18', 'TypeScript 5.8', 'Vite', 'Tailwind CSS', 'html-to-image', 'Canvas Confetti'],
     highlights: ['300+ Procedural Roast Heuristics ($0 Offline)', 'Thermal Receipt & VC Rejection Exporter', '1-Click X / LinkedIn / Reddit Sharing'],
     license: 'MIT',
     resumeSummary: 'Engineered viral client-side tech roaster with dual-engine comedy matrix (300+ offline heuristics + BYOK AI Turbo), commit forensics, and high-res thermal receipt PNG generation.'
