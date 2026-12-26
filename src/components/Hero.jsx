@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { personalInfo } from '../data/portfolioData';
 import { useSite } from '../context/SiteContext';
 
 const ROLES = ['a Product Manager', 'an AI builder', 'a Founder', 'an open-source author'];
@@ -17,7 +16,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <header className="relative overflow-hidden pt-24 pb-4 md:pt-32 md:pb-6">
+    <header className="relative overflow-hidden pt-28 pb-6 md:pt-36 md:pb-8">
       {/* Ambient background */}
       <div className="absolute inset-0 hero-grid pointer-events-none" />
       <div className="aurora-blob -top-32 -left-24 w-[34rem] h-[34rem] bg-brand-cyan/30" />
@@ -27,24 +26,6 @@ export default function Hero() {
       <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Who I am */}
         <div className="lg:col-span-6 text-center">
-          <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass text-sm font-medium text-slate-700 dark:text-slate-300 mb-6">
-            <span className="relative flex w-2 h-2">
-              <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping" />
-              <span className="relative inline-flex rounded-full w-2 h-2 bg-emerald-500" />
-            </span>
-            Open to senior PM or co-founder roles
-          </div>
-
-          <div className="hidden sm:flex items-center justify-center gap-4 mb-7">
-            <div className="p-[2px] rounded-full bg-gradient-to-tr from-brand-cyan to-brand-blue">
-              <img src="/avatar.webp" alt={personalInfo.name} className="w-14 h-14 rounded-full object-cover object-top bg-surface-card" />
-            </div>
-            <div className="text-left">
-              <div className="text-lg font-bold text-slate-900 dark:text-white leading-tight">{personalInfo.name}</div>
-              <div className="text-sm font-medium text-slate-600 dark:text-slate-400 mt-0.5">{personalInfo.status}</div>
-            </div>
-          </div>
-
           <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-4 leading-[1.05] lg:whitespace-nowrap">
             I build products that <span className="text-gradient">people actually use</span>.
           </h1>
