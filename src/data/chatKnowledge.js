@@ -55,14 +55,14 @@ export const KNOWLEDGE = [
     keywords: ['trippy', 'travel', 'solo', 'startup', 'consumer', 'matching'],
     suggested: true,
     answer:
-      'Trippy is my AI-powered solo travel network. It pairs travellers on overlapping dates using compatibility scoring, and gives hosts a CRM for direct bookings. It is in beta. I am pre-incorporation and have not published user numbers yet.',
+      'Trippy is my AI-powered solo travel network. It pairs travellers on overlapping dates using compatibility scoring, and gives hosts a CRM for direct bookings. It is in early release. I am pre-incorporation and have not published user numbers yet.',
   },
   {
     id: 'fixit',
     questions: ['What is FixIT?', 'Tell me about FixIT'],
     keywords: ['fixit', 'fix', 'feedback', 'bounty', 'escrow', 'bug', 'reports', 'saas'],
     answer:
-      'FixIT is a B2B platform that turns user feedback into fixes. It has auto-deduplication, a triage command centre with Linear and GitHub export, and a bounty escrow marketplace with a 75% solver, 10% reporter and 15% platform split. It is in beta, and I am fundraising at pre-seed. I am also looking for a co-founder.',
+      'FixIT is a B2B platform that turns user feedback into fixes. It has auto-deduplication, a triage command centre with Linear and GitHub export, and a bounty escrow marketplace with a 75% solver, 10% reporter and 15% platform split. It is in early release, and I am fundraising at pre-seed. I am also looking for a co-founder.',
   },
   {
     id: 'fundraising',

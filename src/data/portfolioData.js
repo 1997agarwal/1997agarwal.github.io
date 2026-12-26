@@ -35,7 +35,7 @@ export const QUICK_VIEW = {
     { value: '40K+', label: 'online sellers supported at Shiprocket' },
     { value: '50→30%', label: 'checkout drop-off after my redesign at Frendy' }
   ],
-  building: 'Founder of Trippy (Consumer AI) & FixIT (B2B SaaS), both in beta · 6 commercial platforms · 6 open-source AI tools (SpecForge, ContextPrism, ReverseUI) · Team hackathon: Owlditor (Stripe Billing verifier, Dec 2026)',
+  building: 'Founder of Trippy (Consumer AI) & FixIT (B2B SaaS), both in early release · 6 commercial platforms · 6 open-source AI tools (SpecForge, ContextPrism, ReverseUI) · Team hackathon: Owlditor (Stripe Billing verifier, Dec 2026)',
   topAwards: [
     'Tekion Recognition Award (2025)',
     'Tally All Star Award (H2, Mar 2024)',
@@ -55,8 +55,7 @@ export const TRIPPY_FOUNDER_SPOTLIGHT = {
   brandOrg: 'Nomad-Tribe',
   founderRole: 'Founder & Systems Architect',
   category: 'TravelTech AI & Social Network',
-  stage: 'BETA',
-  statusBadge: 'BETA',
+  stage: 'EARLY RELEASE',
   tagline: 'AI-Powered Solo Travel Network & Host Operating System',
   mission: 'Going solo does not mean going alone.',
   problem: 'Solo travelers face high emotional friction (loneliness, safety anxiety, and poor group chemistry), while community tour hosts, bike clubs, and hostels suffer from fragmented discovery, manual WhatsApp coordination, and high platform commissions.',
@@ -67,7 +66,7 @@ export const TRIPPY_FOUNDER_SPOTLIGHT = {
     { label: 'Zero-Commission Hosts', desc: 'Direct bookings, no platform fees' },
     { label: 'India-First Network', desc: 'Built for Indian routes, hostels and communities' }
   ],
-  resumeSummary: 'Conceptualized and architected Trippy, an AI-powered solo travel matching & tour host CRM platform. Formulated multi-attribute compatibility scoring, motorcycle live GPS telemetry, and hostel pre-arrival connect across decoupled production surfaces. Currently in beta, ahead of corporate entity incorporation and pre-seed fundraising.',
+  resumeSummary: 'Conceptualized and architected Trippy, an AI-powered solo travel matching & tour host CRM platform. Formulated multi-attribute compatibility scoring, motorcycle live GPS telemetry, and hostel pre-arrival connect across decoupled production surfaces. Currently in early release, ahead of corporate entity incorporation and pre-seed fundraising.',
   surfaces: [
     { name: 'Consumer Matchmaker', desc: 'Compatibility & vibe overlap scoring for solo travelers' },
     { name: 'Bike & Road Trip Hub', desc: 'Live GPS telemetry, waypoint logs & emergency SOS alerts' },
@@ -84,8 +83,7 @@ export const FIXIT_FOUNDER_SPOTLIGHT = {
   brandOrg: 'Technocrat-Tribe',
   founderRole: 'Founder & Systems Architect',
   category: 'B2B SaaS & Developer Reliability',
-  stage: 'BETA',
-  statusBadge: 'BETA',
+  stage: 'EARLY RELEASE',
   tagline: 'Feedback-to-Fix B2B SaaS Platform & Bounty Escrow Engine',
   mission: 'Report it once. See it fixed. Get paid for the fix.',
   problem: 'Users hit bugs and UX friction daily, venting in public app store reviews, X/Twitter, and Reddit instead of reporting them. Product teams receive noisy, non-reproducible complaints without telemetry, causing customer churn and star rating collapse. Meanwhile, external engineers and solvers have no mechanism to submit fixes and get compensated.',
@@ -96,7 +94,7 @@ export const FIXIT_FOUNDER_SPOTLIGHT = {
     { label: 'Bounty Escrow Marketplace', desc: '75% solver / 10% reporter / 15% platform split' },
     { label: 'Double-Entry Balanced Ledger', desc: 'Prepaid company balance with strict escrow holds' }
   ],
-  resumeSummary: 'Conceptualized and architected FixIT, a three-sided feedback-to-fix B2B SaaS platform connecting companies, reporters, and external solvers. Formulated token-cosine auto-deduplication, triage command center with priority scoring and Linear/GitHub export, and double-entry balanced escrow ledger engine with 75/10/15 revenue split. Built with React 19, Tailwind CSS v4, Express 5, and node:sqlite (76 automated tests passing). Currently in beta, ahead of pre-seed fundraising.',
+  resumeSummary: 'Conceptualized and architected FixIT, a three-sided feedback-to-fix B2B SaaS platform connecting companies, reporters, and external solvers. Formulated token-cosine auto-deduplication, triage command center with priority scoring and Linear/GitHub export, and double-entry balanced escrow ledger engine with 75/10/15 revenue split. Built with React 19, Tailwind CSS v4, Express 5, and node:sqlite (76 automated tests passing). Currently in early release, ahead of pre-seed fundraising.',
   surfaces: [
     { name: 'Triage Command Center', desc: 'Ranked issue queue, status notes & Linear/GitHub sync' },
     { name: 'Reporter Feedback Portal', desc: 'Structured bug filing, auto-dedup & embeddable widget.js' },
