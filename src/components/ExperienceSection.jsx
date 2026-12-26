@@ -16,8 +16,12 @@ function RoleCard({ exp, defaultOpen }) {
       <article className="glass rounded-2xl p-5 sm:p-7 hover:border-brand-cyan/30 transition-colors">
         <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">
           <div>
-            <h3 className="text-xl text-xl font-bold text-slate-900 dark:text-white leading-snug">
-              {exp.role} <span className="text-cyan-700 dark:text-brand-cyan">@ {exp.company}</span>
+            <h3 className="text-xl font-bold text-slate-900 dark:text-white leading-snug">
+              {exp.role} <span className="text-cyan-700 dark:text-brand-cyan">@ {exp.website ? (
+                <a href={exp.website} target="_blank" rel="noopener noreferrer" className="hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan rounded-sm">
+                  {exp.company}<span aria-hidden="true" className="ml-1 text-sm">↗</span><span className="sr-only"> (opens {exp.company} website in a new tab)</span>
+                </a>
+              ) : exp.company}</span>
             </h3>
             <p className="text-xs font-mono text-slate-600 dark:text-slate-400 mt-1">{exp.businessUnit}</p>
           </div>

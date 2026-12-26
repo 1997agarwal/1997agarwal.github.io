@@ -112,6 +112,7 @@ export const CORPORATE_EXPERIENCE = [
   {
     id: 'tekion',
     company: 'Tekion',
+    website: 'https://www.tekion.com',
     role: 'Product Manager',
     period: 'Jun 2024 – Present',
     duration: 'Current',
@@ -136,6 +137,7 @@ export const CORPORATE_EXPERIENCE = [
   {
     id: 'tally',
     company: 'Tally',
+    website: 'https://www.tallyeducation.com',
     role: 'Product Manager',
     period: 'Apr 2021 – Jun 2024',
     duration: '3 yrs 3 mos',
@@ -167,6 +169,7 @@ export const CORPORATE_EXPERIENCE = [
   {
     id: 'shiprocket',
     company: 'Shiprocket',
+    website: 'https://www.shiprocket.in',
     role: 'Associate Product Manager',
     period: 'Jun 2020 – Mar 2021',
     duration: '10 mos',
@@ -494,6 +497,7 @@ export const metrics = METRICS.map(m => ({
 
 export const experiences = CORPORATE_EXPERIENCE.map(c => ({
   company: c.company,
+  website: c.website || null,
   role: c.role,
   period: c.period,
   location: c.location,
