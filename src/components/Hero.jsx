@@ -35,7 +35,7 @@ export default function Hero() {
             <span key={roleIndex} className="animate-fadeUp inline-block font-bold text-cyan-700 dark:text-brand-cyan">
               {ROLES[roleIndex]}
             </span>
-            {' '}working across enterprise fintech, AI and startups.
+            {' '}working across travel, enterprise fintech, AI and startups.
           </p>
 
           <p className="text-base text-slate-600 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">
