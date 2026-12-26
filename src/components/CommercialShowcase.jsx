@@ -38,7 +38,7 @@ export default function CommercialShowcase() {
     <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-24">
       <header className="mb-14 max-w-3xl">
         <p className="text-xs font-mono uppercase tracking-widest text-blue-700 dark:text-brand-blue mb-3">Commercial projects</p>
-        <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.05] mb-5">
+        <h1 className="text-3xl sm:text-4xl   font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.05] mb-5">
           Six platforms, built end to end.
         </h1>
         <p className="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">

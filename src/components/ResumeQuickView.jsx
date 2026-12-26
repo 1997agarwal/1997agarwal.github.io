@@ -14,7 +14,7 @@ export default function ResumeQuickView({ onShowFull }) {
         <div className="text-xs text-slate-600 sm:text-right space-y-0.5">
           <div>{personalInfo.location.split('•')[0].trim()}</div>
           <a href={`mailto:${personalInfo.email}`} className="text-cyan-700 font-semibold hover:underline block">{personalInfo.email}</a>
-          <div className="font-mono text-[11px]">
+          <div className="font-mono text-xs">
             <a href="https://harshit.buzz" target="_blank" rel="noreferrer" className="text-cyan-700 hover:underline">harshit.buzz</a>
             {' · '}
             <a href={personalInfo.links.linkedin} target="_blank" rel="noreferrer" className="text-cyan-700 hover:underline">linkedin</a>
@@ -31,7 +31,7 @@ export default function ResumeQuickView({ onShowFull }) {
         {QUICK_VIEW.stats.map((s) => (
           <div key={s.label} className="rounded-xl bg-slate-50 border border-slate-200 px-3 py-3">
             <dd className="text-2xl font-extrabold text-slate-950 leading-none">{s.value}</dd>
-            <dt className="text-[11px] text-slate-500 mt-1.5 leading-tight">{s.label}</dt>
+            <dt className="text-xs text-slate-500 mt-1.5 leading-tight">{s.label}</dt>
           </div>
         ))}
       </dl>
@@ -46,7 +46,7 @@ export default function ResumeQuickView({ onShowFull }) {
             <li key={e.company} className="grid grid-cols-1 sm:grid-cols-[11rem_1fr] gap-x-4 gap-y-0.5">
               <div>
                 <div className="text-sm font-bold text-slate-950">{e.company}</div>
-                <div className="text-[11px] text-slate-500 font-mono">{e.period}</div>
+                <div className="text-xs text-slate-500 font-mono">{e.period}</div>
               </div>
               <div>
                 <div className="text-xs font-semibold text-cyan-800">{e.role}</div>

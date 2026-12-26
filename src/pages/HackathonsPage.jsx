@@ -17,7 +17,7 @@ export default function HackathonsPage() {
           <p className="text-xs font-mono uppercase tracking-widest text-violet-600 dark:text-violet-400 mb-3">
             Hackathons &amp; team projects
           </p>
-          <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.05] mb-5">
+          <h1 className="text-3xl sm:text-4xl   font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.05] mb-5">
             Built in teams, shipped fast.
           </h1>
           <p className="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
@@ -29,14 +29,14 @@ export default function HackathonsPage() {
           {HACKATHON_PROJECTS.map((p) => (
             <article key={p.id} className="glass rounded-3xl p-8 sm:p-10 border border-surface-border">
               <div className="flex flex-wrap items-center gap-2 mb-5">
-                <span className="text-[11px] font-mono px-2.5 py-0.5 rounded-full border border-violet-500/30 bg-violet-500/10 text-violet-700 dark:text-violet-300">
+                <span className="text-xs font-mono px-2.5 py-0.5 rounded-full border border-violet-500/30 bg-violet-500/10 text-violet-700 dark:text-violet-300">
                   Team Hackathon Build
                 </span>
-                <span className="text-[11px] font-mono text-slate-600 dark:text-slate-400">{p.event}</span>
-                <span className="text-[11px] font-mono text-slate-600 dark:text-slate-400">· {p.category}</span>
+                <span className="text-xs font-mono text-slate-600 dark:text-slate-400">{p.event}</span>
+                <span className="text-xs font-mono text-slate-600 dark:text-slate-400">· {p.category}</span>
               </div>
 
-              <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-900 dark:text-white mb-2">
+              <h2 className="text-2xl sm:text-3xl   font-black tracking-tight text-slate-900 dark:text-white mb-2">
                 {p.name}
               </h2>
               <p className="text-base font-semibold text-violet-600 dark:text-violet-400 mb-2">{p.tagline}</p>
@@ -62,7 +62,7 @@ export default function HackathonsPage() {
                   {p.stack.map((tech) => (
                     <span
                       key={tech}
-                      className="text-[11px] font-mono px-2.5 py-1 rounded-lg bg-slate-900/5 dark:bg-white/5 text-slate-700 dark:text-slate-300"
+                      className="text-xs font-mono px-2.5 py-1 rounded-lg bg-slate-900/5 dark:bg-white/5 text-slate-700 dark:text-slate-300"
                     >
                       {tech}
                     </span>

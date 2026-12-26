@@ -95,7 +95,7 @@ export default function ContactModal({ isOpen, onClose, defaultSubject = '' }) {
           <div className="text-xs font-mono text-cyan-700 dark:text-brand-cyan uppercase tracking-wider mb-1">
             Initiate Direct Discussion
           </div>
-          <h3 className="text-2xl font-bold text-slate-900 dark:text-white">
+          <h3 className="text-xl font-bold text-slate-900 dark:text-white">
             Connect with Harshit Agarwal
           </h3>
           <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">

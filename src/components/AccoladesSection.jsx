@@ -58,7 +58,7 @@ export default function AccoladesSection() {
                 <div key={idx} className="p-3.5 rounded-lg bg-surface-dark/70 border border-surface-border hover:border-brand-cyan/30 transition-all">
                   <div className="flex items-start justify-between gap-2">
                     <h4 className="text-sm font-bold text-slate-900 dark:text-white leading-snug">{edu.degree}</h4>
-                    <span className="text-[11px] font-mono text-slate-600 dark:text-slate-400 shrink-0">{edu.period}</span>
+                    <span className="text-xs font-mono text-slate-600 dark:text-slate-400 shrink-0">{edu.period}</span>
                   </div>
                   <div className="text-xs text-cyan-700 dark:text-brand-cyan font-mono mt-0.5">{edu.institution}</div>
                   {edu.desc && <p className="text-xs text-slate-600 dark:text-slate-400 mt-1.5 leading-relaxed">{edu.desc}</p>}
@@ -82,11 +82,11 @@ export default function AccoladesSection() {
                     <div className="text-xs font-bold text-slate-900 dark:text-white leading-snug">{cert.name}</div>
                     <div className="text-xs text-slate-600 dark:text-slate-400 mt-0.5">
                       {cert.issuer}
-                      {cert.credentialId && <span className="text-slate-500 font-mono text-[11px]"> · ID: {cert.credentialId}</span>}
+                      {cert.credentialId && <span className="text-slate-500 font-mono text-xs"> · ID: {cert.credentialId}</span>}
                     </div>
                   </div>
                   {cert.year && (
-                    <span className="text-[11px] font-mono text-emerald-700 dark:text-emerald-400/90 shrink-0 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20">
+                    <span className="text-xs font-mono text-emerald-700 dark:text-emerald-400/90 shrink-0 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20">
                       {cert.year}
                     </span>
                   )}

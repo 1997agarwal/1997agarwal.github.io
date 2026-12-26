@@ -91,7 +91,7 @@ export default function ChartsSection() {
   return (
     <section aria-labelledby="charts-heading" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <p className="text-xs font-mono uppercase tracking-widest text-cyan-700 dark:text-brand-cyan mb-3">The numbers</p>
-      <h2 id="charts-heading" className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-12 max-w-2xl">
+      <h2 id="charts-heading" className="text-2xl sm:text-3xl   font-extrabold tracking-tight text-slate-900 dark:text-white mb-12 max-w-2xl">
         Outcomes, charted.
       </h2>
 
@@ -229,7 +229,7 @@ function ShippedDetail({ selected }) {
 function Heading({ label, count, color }) {
   return (
     <div className="flex items-baseline justify-between mb-3">
-      <span className="text-[11px] font-mono uppercase tracking-wider text-slate-600 dark:text-slate-400">{label}</span>
+      <span className="text-xs font-mono uppercase tracking-wider text-slate-600 dark:text-slate-400">{label}</span>
       <span className={`text-sm font-extrabold font-mono ${color}`}>{count}</span>
     </div>
   );

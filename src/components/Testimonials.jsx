@@ -8,7 +8,7 @@ export default function Testimonials() {
   return (
     <section aria-labelledby="testimonials-heading" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <p className="text-xs font-mono uppercase tracking-widest text-cyan-700 dark:text-brand-cyan mb-3">Recommendations</p>
-      <h2 id="testimonials-heading" className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-10">
+      <h2 id="testimonials-heading" className="text-2xl sm:text-3xl   font-extrabold tracking-tight text-slate-900 dark:text-white mb-10">
         What colleagues say
       </h2>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-5">

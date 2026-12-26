@@ -18,7 +18,7 @@ export default function StartupsPage() {
         <BackLink />
         <header className="mt-8 mb-12 max-w-2xl">
           <p className="text-xs font-mono uppercase tracking-widest text-cyan-700 dark:text-brand-cyan mb-3">Startups I founded</p>
-          <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight mb-4">
+          <h1 className="text-3xl sm:text-4xl   font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight mb-4">
             Two products in early release, with beta rollout next.
           </h1>
           <p className="text-slate-600 dark:text-slate-400">A consumer AI travel network and a B2B feedback-to-fix platform.</p>
@@ -31,7 +31,7 @@ export default function StartupsPage() {
                 <span className="text-[10px] font-mono px-2 py-0.5 rounded border border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-400">● {s.stage}</span>
                 <span className="text-[10px] font-mono text-slate-600 dark:text-slate-400">{s.category}</span>
               </div>
-              <h2 className="text-4xl font-black tracking-tight text-slate-900 dark:text-white mb-2">{s.name}</h2>
+              <h2 className="text-2xl sm:text-3xl  font-black tracking-tight text-slate-900 dark:text-white mb-2">{s.name}</h2>
               <p className={`text-sm font-semibold mb-4 ${accent}`}>{s.tagline}</p>
               <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed flex-grow mb-6">{s.mission}</p>
               <span className="text-sm font-semibold text-slate-900 dark:text-white group-hover:text-cyan-700 dark:group-hover:text-brand-cyan transition-colors">

@@ -20,7 +20,7 @@ export default function GoDeeper() {
   return (
     <section aria-labelledby="credentials-heading" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <p className="text-xs font-mono uppercase tracking-widest text-cyan-700 dark:text-brand-cyan mb-3">Credentials</p>
-      <h2 id="credentials-heading" className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-10 max-w-2xl">
+      <h2 id="credentials-heading" className="text-2xl sm:text-3xl   font-extrabold tracking-tight text-slate-900 dark:text-white mb-10 max-w-2xl">
         Credentials and recognition.
       </h2>
 

@@ -49,7 +49,7 @@ export default function Lanes() {
     <section aria-labelledby="lanes-heading" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 md:space-y-16">
       <div className="text-center max-w-2xl mx-auto mb-16">
         <p className="text-xs font-mono uppercase tracking-widest text-cyan-700 dark:text-brand-cyan mb-3">What I've built</p>
-        <h2 id="lanes-heading" className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
+        <h2 id="lanes-heading" className="text-2xl sm:text-3xl   font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
           Five arenas, one builder.
         </h2>
       </div>
@@ -71,7 +71,7 @@ export default function Lanes() {
               <Link to="/experience" className="group block">
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4">
                   <span className="text-base font-bold text-slate-900 dark:text-white group-hover:text-cyan-700 dark:group-hover:text-brand-cyan transition-colors">{c.company}</span>
-                  <span className="text-[11px] font-mono text-slate-600 dark:text-slate-400">{c.period}</span>
+                  <span className="text-xs font-mono text-slate-600 dark:text-slate-400">{c.period}</span>
                 </div>
                 <div className="text-xs text-slate-600 dark:text-slate-400 mb-1">{c.role}</div>
                 <div className="flex items-baseline gap-2">
@@ -156,7 +156,7 @@ function Rows({ rows, hover }) {
           <Link to={r.to} className="group flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6 py-4">
             <div className="sm:w-56 flex-shrink-0">
               <div className={`text-lg font-bold text-slate-900 dark:text-white transition-colors ${hover}`}>{r.title}</div>
-              <div className="text-[11px] font-mono text-slate-600 dark:text-slate-400 mt-0.5">{r.meta}</div>
+              <div className="text-xs font-mono text-slate-600 dark:text-slate-400 mt-0.5">{r.meta}</div>
             </div>
             <p className="flex-grow text-sm text-slate-600 dark:text-slate-400 leading-relaxed line-clamp-2">{r.line}</p>
             <span className="hidden sm:inline text-cyan-700 dark:text-brand-cyan transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
@@ -184,7 +184,7 @@ function Arena({ id, number, eyebrow, title, desc, cta, accent, children }) {
       <div className="lg:col-span-5 lg:sticky lg:top-28">
         <div aria-hidden="true" className={`text-5xl font-black font-mono leading-none mb-4 opacity-60 ${accent}`}>{number}</div>
         <p className={`text-xs font-mono uppercase tracking-widest mb-3 ${accent}`}>{eyebrow}</p>
-        <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight mb-4">{title}</h3>
+        <h3 className="text-xl text-xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight mb-4">{title}</h3>
         <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed">{desc}</p>
       </div>
       {/* The action sits under the content, so both columns end at about the same height */}

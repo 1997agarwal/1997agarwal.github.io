@@ -42,7 +42,7 @@ export default function OpenSourcePage() {
         <BackLink />
         <header className="mt-8 mb-14 max-w-3xl">
           <p className="text-xs font-mono uppercase tracking-widest text-emerald-700 dark:text-emerald-400 mb-3">Open-source projects</p>
-          <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.05] mb-5">
+          <h1 className="text-3xl sm:text-4xl   font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.05] mb-5">
             {OPEN_SOURCE_TOOLS.length} projects, all MIT licensed.
           </h1>
           <p className="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">

@@ -92,7 +92,7 @@ export default function ProfileChat() {
           <div className="flex items-center justify-between px-4 py-3 border-b border-surface-border">
             <div>
               <div className="text-sm font-bold text-slate-900 dark:text-white">Ask about Harshit</div>
-              <div className="text-[11px] font-mono text-slate-600 dark:text-slate-400">Answers come from this site only</div>
+              <div className="text-xs font-mono text-slate-600 dark:text-slate-400">Answers come from this site only</div>
             </div>
             <button
               type="button"
@@ -128,7 +128,7 @@ export default function ProfileChat() {
                 key={c}
                 type="button"
                 onClick={() => ask(c)}
-                className="text-[11px] px-2.5 py-1 rounded-full border border-surface-border text-slate-700 dark:text-slate-300 hover:border-cyan-600 dark:hover:border-brand-cyan"
+                className="text-xs px-2.5 py-1 rounded-full border border-surface-border text-slate-700 dark:text-slate-300 hover:border-cyan-600 dark:hover:border-brand-cyan"
               >
                 {c}
               </button>

@@ -132,7 +132,7 @@ export default function ProjectScroller({ items, onRequest }) {
                       <span className={`text-xs font-mono ${on ? a.text : ''}`}>{String(i + 1).padStart(2, '0')}</span>
                       <span className={`text-base ${on ? 'font-bold' : 'font-medium'}`}>{it.name}</span>
                     </span>
-                    <span className="block pl-7 text-[11px] font-mono text-slate-600 dark:text-slate-400 truncate">{it.category}</span>
+                    <span className="block pl-7 text-xs font-mono text-slate-600 dark:text-slate-400 truncate">{it.category}</span>
                   </button>
                 </li>
               );
@@ -155,8 +155,8 @@ export default function ProjectScroller({ items, onRequest }) {
                 {it.license && <span className="text-slate-600 dark:text-slate-400">{it.license} licensed</span>}
               </div>
 
-              <h2 className="text-5xl sm:text-6xl font-black tracking-tight text-slate-900 dark:text-white mb-4 leading-[1.02]">{it.name}</h2>
-              <p className={`text-xl font-semibold leading-snug mb-8 ${a.text}`}>{it.tagline}</p>
+              <h2 className="text-3xl sm:text-4xl   font-black tracking-tight text-slate-900 dark:text-white mb-4 leading-[1.02]">{it.name}</h2>
+              <p className={`text-lg font-semibold leading-snug mb-8 ${a.text}`}>{it.tagline}</p>
 
               {it.audience && (
                 <p className="text-sm text-slate-600 dark:text-slate-400 mb-10">
@@ -166,18 +166,18 @@ export default function ProjectScroller({ items, onRequest }) {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-8 mb-12">
                 <div>
-                  <h3 className="text-[11px] font-mono uppercase tracking-wider text-rose-500 dark:text-rose-400 font-bold mb-2">The problem</h3>
+                  <h3 className="text-xs font-mono uppercase tracking-wider text-rose-500 dark:text-rose-400 font-bold mb-2">The problem</h3>
                   <p className="text-slate-700 dark:text-slate-300 leading-relaxed">{it.problem}</p>
                 </div>
                 <div>
-                  <h3 className="text-[11px] font-mono uppercase tracking-wider text-cyan-700 dark:text-brand-cyan font-bold mb-2">How it works</h3>
+                  <h3 className="text-xs font-mono uppercase tracking-wider text-cyan-700 dark:text-brand-cyan font-bold mb-2">How it works</h3>
                   <p className="text-slate-700 dark:text-slate-300 leading-relaxed">{it.solution}</p>
                 </div>
               </div>
 
               {it.description && (
                 <div className="mb-12">
-                  <h3 className="text-[11px] font-mono uppercase tracking-wider text-slate-600 dark:text-slate-400 font-bold mb-2">Overview</h3>
+                  <h3 className="text-xs font-mono uppercase tracking-wider text-slate-600 dark:text-slate-400 font-bold mb-2">Overview</h3>
                   <p className="text-slate-700 dark:text-slate-300 leading-relaxed">{it.description}</p>
                 </div>
               )}

@@ -12,13 +12,13 @@ export default function ProgressPairs({ items }) {
           </div>
           <div className="space-y-1.5">
             <div className="flex items-center gap-3">
-              <span className="w-14 text-[11px] font-mono text-slate-600 dark:text-slate-400">{it.fromLabel}</span>
+              <span className="w-14 text-xs font-mono text-slate-600 dark:text-slate-400">{it.fromLabel}</span>
               <div className="flex-grow h-3 rounded-full bg-black/5 dark:bg-white/10 overflow-hidden">
                 <div className="h-full rounded-full bg-slate-400/60 dark:bg-slate-500/60" style={{ width: `${it.from}%` }} />
               </div>
             </div>
             <div className="flex items-center gap-3">
-              <span className={`w-14 text-[11px] font-mono font-bold ${it.toTone}`}>{it.toLabel}</span>
+              <span className={`w-14 text-xs font-mono font-bold ${it.toTone}`}>{it.toLabel}</span>
               <div className="flex-grow h-3 rounded-full bg-black/5 dark:bg-white/10 overflow-hidden">
                 <div className={`h-full rounded-full bg-gradient-to-r ${it.toGradient}`} style={{ width: `${it.to}%` }} />
               </div>

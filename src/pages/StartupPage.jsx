@@ -158,10 +158,10 @@ export default function StartupPage({ active }) {
             </span>
           </div>
 
-          <h1 className="text-6xl sm:text-7xl lg:text-8xl font-black tracking-tighter text-slate-900 dark:text-white mb-4">
+          <h1 className="text-4xl sm:text-5xl    font-black tracking-tighter text-slate-900 dark:text-white mb-4">
             {t.name}
           </h1>
-          <p className={`text-xl sm:text-2xl font-semibold mb-6 ${theme.text}`}>{t.tagline}</p>
+          <p className={`text-lg sm:text-2xl font-semibold mb-6 ${theme.text}`}>{t.tagline}</p>
 
           <blockquote className="border-l-4 border-amber-500 dark:border-amber-400/80 pl-4 py-1 italic text-lg text-slate-800 dark:text-slate-200 max-w-2xl mb-8">
             "{t.mission}"
@@ -304,7 +304,7 @@ function Audience({ audience, t, theme }) {
   return (
     <>
       <div className="max-w-3xl">
-        <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-3">{audience.title}</h2>
+        <h2 className="text-2xl sm:text-3xl   font-extrabold tracking-tight text-slate-900 dark:text-white mb-3">{audience.title}</h2>
         <p className="text-slate-600 dark:text-slate-400 leading-relaxed">{audience.intro}</p>
       </div>
 
@@ -353,7 +353,7 @@ function Tech({ t, theme }) {
   return (
     <>
       <div>
-        <h2 className="text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-4">Engineering stack</h2>
+        <h2 className="text-2xl sm:text-3xl  font-extrabold tracking-tight text-slate-900 dark:text-white mb-4">Engineering stack</h2>
         <div className="flex flex-wrap gap-2">
           {t.techStack.map((tech) => (
             <span key={tech} className={`text-sm px-3 py-1.5 rounded-lg border font-mono ${theme.chip}`}>{tech}</span>
@@ -385,7 +385,7 @@ function Investors({ t, theme, cfg, openContact }) {
   return (
     <>
       <div className="max-w-3xl">
-        <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-3">Investors & partners</h2>
+        <h2 className="text-2xl sm:text-3xl   font-extrabold tracking-tight text-slate-900 dark:text-white mb-3">Investors & partners</h2>
         <p className="text-slate-700 dark:text-slate-300 leading-relaxed">{cfg.investors.intro}</p>
       </div>
 

@@ -141,7 +141,7 @@ export default function ResumeModal({ isOpen, onClose, initialTab = 'quick' }) {
                       {personalInfo.email}
                     </a>
                   </div>
-                  <div className="font-mono text-[11px] text-indigo-600 space-x-1.5">
+                  <div className="font-mono text-xs text-indigo-600 space-x-1.5">
                     <a href="https://harshit.buzz" target="_blank" rel="noreferrer" className="hover:underline">harshit.buzz</a> •
                     <a href={personalInfo.links.linkedin} target="_blank" rel="noreferrer" className="hover:underline">linkedin</a> •
                     <a href={personalInfo.links.github} target="_blank" rel="noreferrer" className="hover:underline">github</a>
@@ -170,7 +170,7 @@ export default function ResumeModal({ isOpen, onClose, initialTab = 'quick' }) {
                 
                 {/* Category 1: Product Management & Strategy */}
                 <div>
-                  <span className="font-bold text-slate-950 uppercase tracking-wide text-[11px] block mb-1.5">
+                  <span className="font-bold text-slate-950 uppercase tracking-wide text-xs block mb-1.5">
                     Product Management & Strategy
                   </span>
                   <div className="flex flex-wrap gap-1.5 print:gap-x-1 print:gap-y-0">
@@ -179,7 +179,7 @@ export default function ResumeModal({ isOpen, onClose, initialTab = 'quick' }) {
                       'Product-Led Growth (PLG)', 'PDLC', 'Problem Solving', 'Go-To-Market (GTM)',
                       'Pricing Strategy', 'Digital Marketing', 'Customer Discovery', 'PRDs'
                     ].map((s, i) => (
-                      <span key={i} className="print:p-0 print:border-0 print:bg-transparent print:after:content-[','] print:last:after:content-[''] px-2 py-0.5 rounded bg-indigo-50 border border-indigo-200 text-indigo-900 font-medium text-[11px]">
+                      <span key={i} className="print:p-0 print:border-0 print:bg-transparent print:after:content-[','] print:last:after:content-[''] px-2 py-0.5 rounded bg-indigo-50 border border-indigo-200 text-indigo-900 font-medium text-xs">
                         {s}
                       </span>
                     ))}
@@ -188,7 +188,7 @@ export default function ResumeModal({ isOpen, onClose, initialTab = 'quick' }) {
 
                 {/* Category 2: AI & Emerging Tech */}
                 <div>
-                  <span className="font-bold text-slate-950 uppercase tracking-wide text-[11px] block mb-1.5">
+                  <span className="font-bold text-slate-950 uppercase tracking-wide text-xs block mb-1.5">
                     AI & Emerging Tech
                   </span>
                   <div className="flex flex-wrap gap-1.5 print:gap-x-1 print:gap-y-0">
@@ -196,7 +196,7 @@ export default function ResumeModal({ isOpen, onClose, initialTab = 'quick' }) {
                       'Generative AI', 'Agentic AI', 'LLM Prompt Scoping', 'AI Evals & Benchmarking',
                       'AI Intents & Workflows', 'AI Assistant Chatbots', 'AI Collections Scoring', 'AGI Exploration'
                     ].map((s, i) => (
-                      <span key={i} className="print:p-0 print:border-0 print:bg-transparent print:after:content-[','] print:last:after:content-[''] px-2 py-0.5 rounded bg-cyan-50 border border-cyan-200 text-cyan-900 font-medium text-[11px]">
+                      <span key={i} className="print:p-0 print:border-0 print:bg-transparent print:after:content-[','] print:last:after:content-[''] px-2 py-0.5 rounded bg-cyan-50 border border-cyan-200 text-cyan-900 font-medium text-xs">
                         {s}
                       </span>
                     ))}
@@ -205,7 +205,7 @@ export default function ResumeModal({ isOpen, onClose, initialTab = 'quick' }) {
 
                 {/* Category 3: Design, Analytics & Tooling */}
                 <div>
-                  <span className="font-bold text-slate-950 uppercase tracking-wide text-[11px] block mb-1.5">
+                  <span className="font-bold text-slate-950 uppercase tracking-wide text-xs block mb-1.5">
                     Design, Analytics & Tooling
                   </span>
                   <div className="flex flex-wrap gap-1.5 print:gap-x-1 print:gap-y-0">
@@ -213,7 +213,7 @@ export default function ResumeModal({ isOpen, onClose, initialTab = 'quick' }) {
                       'Wireframing', 'Figma', 'UI/UX Design', 'Product Analytics', 'Data Analysis',
                       'SQL Queries', 'API Scoping', 'Postman', 'Agile / Scrum', 'n8n Automation', 'Lovable'
                     ].map((s, i) => (
-                      <span key={i} className="print:p-0 print:border-0 print:bg-transparent print:after:content-[','] print:last:after:content-[''] px-2 py-0.5 rounded bg-slate-100 border border-slate-300 text-slate-800 font-medium text-[11px]">
+                      <span key={i} className="print:p-0 print:border-0 print:bg-transparent print:after:content-[','] print:last:after:content-[''] px-2 py-0.5 rounded bg-slate-100 border border-slate-300 text-slate-800 font-medium text-xs">
                         {s}
                       </span>
                     ))}
@@ -264,7 +264,7 @@ export default function ResumeModal({ isOpen, onClose, initialTab = 'quick' }) {
               <div className="space-y-2 text-xs text-slate-700">
                 <div>
                   <span className="font-bold text-slate-950">Open-Source Developer Infrastructure</span>
-                  <span className="text-slate-500 font-mono text-[11px]"> (github.com/1997agarwal)</span>:
+                  <span className="text-slate-500 font-mono text-xs"> (github.com/1997agarwal)</span>:
                   <div className="mt-1 space-y-1">
                     {openSourceTools.map((tool) => (
                       <div key={tool.id}>• <strong>{tool.name}:</strong> <span className="print:hidden">{tool.resumeSummary}</span><span className="hidden print:inline">{tool.resumeSummary.split(';')[0].replace(/\.$/, '')}.</span></div>

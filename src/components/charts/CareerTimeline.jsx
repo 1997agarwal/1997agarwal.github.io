@@ -16,14 +16,14 @@ export default function CareerTimeline({ roles }) {
           <div key={r.company} className="relative flex items-center gap-4 py-2.5">
             <div className="w-32 sm:w-40 flex-shrink-0">
               <div className="text-sm font-bold text-slate-900 dark:text-white leading-tight">{r.company}</div>
-              <div className="text-[11px] font-mono text-slate-600 dark:text-slate-400">{r.period}</div>
+              <div className="text-xs font-mono text-slate-600 dark:text-slate-400">{r.period}</div>
             </div>
             <div className="relative flex-grow h-8 rounded-lg bg-black/[0.03] dark:bg-white/[0.03]">
               <div
                 className={`absolute top-1 bottom-1 rounded-md bg-gradient-to-r ${r.gradient} shadow-md shadow-black/10 flex items-center px-2.5 overflow-hidden`}
                 style={{ left: `${pct(r.start)}%`, width: `${pct(r.end) - pct(r.start)}%` }}
               >
-                <span className="text-[11px] font-semibold text-slate-950 truncate">{r.role}</span>
+                <span className="text-xs font-semibold text-slate-950 truncate">{r.role}</span>
               </div>
             </div>
           </div>

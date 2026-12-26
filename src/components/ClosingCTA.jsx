@@ -8,7 +8,7 @@ export default function ClosingCTA() {
   return (
     <section aria-labelledby="closing-heading" className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <p className="text-xs font-mono uppercase tracking-widest text-cyan-700 dark:text-brand-cyan mb-3">Next step</p>
-      <h2 id="closing-heading" className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-4">
+      <h2 id="closing-heading" className="text-2xl sm:text-3xl   font-extrabold tracking-tight text-slate-900 dark:text-white mb-4">
         Let's talk product, startups or AI.
       </h2>
       <p className="text-slate-600 dark:text-slate-400 mb-8">Tell me what you're building or hiring for.</p>
