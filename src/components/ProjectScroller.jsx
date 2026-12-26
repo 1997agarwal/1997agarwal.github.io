@@ -9,7 +9,7 @@ const ACCENTS = [
   { text: 'text-violet-600 dark:text-violet-300', bar: 'bg-violet-500', btn: 'bg-violet-400 hover:bg-violet-300' },
   { text: 'text-amber-700 dark:text-amber-300', bar: 'bg-amber-400', btn: 'bg-amber-400 hover:bg-amber-300' },
   { text: 'text-emerald-700 dark:text-emerald-300', bar: 'bg-emerald-400', btn: 'bg-emerald-400 hover:bg-emerald-300' },
-  { text: 'text-rose-600 dark:text-rose-300', bar: 'bg-rose-400', btn: 'bg-rose-400 hover:bg-rose-300' },
+  { text: 'text-rose-700 dark:text-rose-300', bar: 'bg-rose-400', btn: 'bg-rose-400 hover:bg-rose-300' },
 ];
 
 const STAGE_TONE = {
@@ -100,7 +100,7 @@ export default function ProjectScroller({ items, onRequest }) {
       </nav>
 
       {/* Desktop: sticky index that follows the reader */}
-      <aside className="hidden lg:block lg:col-span-4">
+      <nav aria-label="Project list" className="hidden lg:block lg:col-span-4">
         <nav aria-label="Projects" className="sticky top-28">
           <div className="mb-6 p-4 rounded-2xl glass">
             <div className="text-[10px] font-mono uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1.5">
@@ -139,7 +139,7 @@ export default function ProjectScroller({ items, onRequest }) {
             })}
           </ol>
         </nav>
-      </aside>
+      </nav>
 
       {/* The read */}
       <div className="lg:col-span-8 space-y-24">
@@ -166,7 +166,7 @@ export default function ProjectScroller({ items, onRequest }) {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-8 mb-12">
                 <div>
-                  <h3 className="text-xs font-mono uppercase tracking-wider text-rose-500 dark:text-rose-400 font-bold mb-2">The problem</h3>
+                  <h3 className="text-xs font-mono uppercase tracking-wider text-rose-700 dark:text-rose-400 font-bold mb-2">The problem</h3>
                   <p className="text-slate-700 dark:text-slate-300 leading-relaxed">{it.problem}</p>
                 </div>
                 <div>

@@ -33,7 +33,7 @@ export default function AccoladesSection() {
                   <div className="text-xs text-cyan-700 dark:text-brand-cyan mt-0.5 font-medium">{acc.issuer}</div>
                   <div className="text-xs text-slate-600 dark:text-slate-400 mt-1 leading-relaxed">{acc.detail}</div>
                 </div>
-                <span className="shrink-0 text-xs font-mono px-2.5 py-1 rounded bg-amber-500/10 text-amber-700 dark:text-amber-400 border border-amber-500/20 whitespace-nowrap">
+                <span className="shrink-0 text-xs font-mono px-2.5 py-1 rounded bg-amber-500/10 text-amber-800 dark:text-amber-400 border border-amber-500/20 whitespace-nowrap">
                   {acc.year}
                 </span>
               </div>
@@ -82,7 +82,7 @@ export default function AccoladesSection() {
                     <div className="text-xs font-bold text-slate-900 dark:text-white leading-snug">{cert.name}</div>
                     <div className="text-xs text-slate-600 dark:text-slate-400 mt-0.5">
                       {cert.issuer}
-                      {cert.credentialId && <span className="text-slate-500 font-mono text-xs"> · ID: {cert.credentialId}</span>}
+                      {cert.credentialId && <span className="text-slate-600 dark:text-slate-400 font-mono text-xs"> · ID: {cert.credentialId}</span>}
                     </div>
                   </div>
                   {cert.year && (

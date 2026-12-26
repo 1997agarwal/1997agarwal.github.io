@@ -17,7 +17,7 @@ const CONFIG = {
       chip: 'bg-teal-500/10 text-teal-700 dark:text-teal-300 border-teal-500/30',
       glow: 'bg-teal-400/25',
       button: 'bg-gradient-to-r from-teal-400 to-brand-cyan hover:from-teal-300 hover:to-cyan-300',
-      active: 'bg-teal-500/15 text-teal-700 dark:text-teal-200 border-teal-500/40',
+      active: 'bg-teal-500/15 text-teal-800 dark:text-teal-200 border-teal-500/40',
     },
     audiences: [
       {
@@ -61,7 +61,7 @@ const CONFIG = {
       chip: 'bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border-cyan-500/30',
       glow: 'bg-cyan-400/25',
       button: 'bg-gradient-to-r from-brand-cyan to-blue-500 hover:from-cyan-300 hover:to-blue-400',
-      active: 'bg-cyan-500/15 text-cyan-700 dark:text-cyan-200 border-cyan-500/40',
+      active: 'bg-cyan-500/15 text-cyan-800 dark:text-cyan-200 border-cyan-500/40',
     },
     audiences: [
       {
@@ -252,7 +252,7 @@ function Overview({ t, theme, onPick, audiences }) {
     <>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
         <div className="p-6 rounded-2xl glass">
-          <span className="font-mono text-rose-500 dark:text-rose-400 uppercase tracking-wider block text-xs font-bold mb-3">
+          <span className="font-mono text-rose-700 dark:text-rose-400 uppercase tracking-wider block text-xs font-bold mb-3">
             Market friction & founder thesis
           </span>
           <p className="text-slate-700 dark:text-slate-300 leading-relaxed">{t.problem}</p>

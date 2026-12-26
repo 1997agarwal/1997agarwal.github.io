@@ -182,7 +182,7 @@ function Arena({ id, number, eyebrow, title, desc, cta, accent, children }) {
   return (
     <div id={id} className="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
       <div className="lg:col-span-5 lg:sticky lg:top-28">
-        <div aria-hidden="true" className={`text-5xl font-black font-mono leading-none mb-4 opacity-60 ${accent}`}>{number}</div>
+        <div aria-hidden="true" className={`text-5xl font-black font-mono leading-none mb-4 ${accent}`}>{number}</div>
         <p className={`text-xs font-mono uppercase tracking-widest mb-3 ${accent}`}>{eyebrow}</p>
         <h3 className="text-xl text-xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight mb-4">{title}</h3>
         <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed">{desc}</p>
