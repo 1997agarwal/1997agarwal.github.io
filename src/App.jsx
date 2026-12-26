@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useCallback, Suspense, lazy } from 'react';
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, useLocation } from 'react-router-dom';
+import PageAmbient from './components/PageAmbient';
 import Lenis from 'lenis';
 import 'lenis/dist/lenis.css';
 
@@ -31,6 +32,9 @@ export default function App() {
   const [isResumeOpen, setIsResumeOpen] = useState(false);
   const [walkthroughSubject, setWalkthroughSubject] = useState('');
   const [resumeTab, setResumeTab] = useState('quick');
+  const { pathname } = useLocation();
+  // Home, Trippy and FixIT have their own hero treatment, so the shared background is for the other pages.
+  const showAmbient = !['/', '/trippy', '/fixit'].includes(pathname);
 
   // Initialize Lenis inertial smooth scroll
   useEffect(() => {
@@ -117,6 +121,7 @@ export default function App() {
         />
 
         <main className="flex-grow relative z-10">
+          {showAmbient && <PageAmbient />}
           <Suspense fallback={null}>
           <Routes>
             <Route path="/" element={<Home />} />

@@ -13,7 +13,7 @@ function RoleCard({ exp, defaultOpen }) {
         <span className="w-2 h-2 rounded-full bg-brand-cyan" />
       </span>
 
-      <article className="bg-surface-card border border-surface-border rounded-2xl p-5 sm:p-7 hover:border-brand-cyan/30 transition-colors shadow-sm">
+      <article className="glass rounded-2xl p-5 sm:p-7 hover:border-brand-cyan/30 transition-colors">
         <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">
           <div>
             <h3 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white leading-snug">

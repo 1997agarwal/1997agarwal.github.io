@@ -15,7 +15,7 @@ export default function CaseStudiesArchive() {
   const categories = ['ALL', ...new Set(caseStudies.map(c => c.category))];
 
   return (
-    <section id="casestudies" className="py-20 bg-surface-dark/50 border-t border-surface-border">
+    <section id="casestudies" className="pt-10 pb-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <SectionHeader

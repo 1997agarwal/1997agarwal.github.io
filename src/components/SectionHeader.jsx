@@ -9,7 +9,7 @@ const ACCENTS = {
 
 export default function SectionHeader({ eyebrow, title, subtitle, accent = 'cyan' }) {
   return (
-    <div className="text-center max-w-3xl mx-auto mb-12">
+    <div className="text-center max-w-3xl mx-auto mb-8 md:mb-10">
       <div className={`inline-flex items-center px-3 py-1 rounded-full border text-xs font-mono mb-4 ${ACCENTS[accent]}`}>
         {eyebrow}
       </div>
