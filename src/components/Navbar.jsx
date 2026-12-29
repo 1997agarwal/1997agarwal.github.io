@@ -4,8 +4,7 @@ import { personalInfo } from '../data/portfolioData';
 
 const NAV_LINKS = [
   { name: 'Experience', to: '/experience', match: ['/experience'] },
-  { name: 'Trippy', to: '/trippy', match: ['/trippy'] },
-  { name: 'FixIT', to: '/fixit', match: ['/fixit'] },
+  { name: 'Startups', to: '/startups', match: ['/startups', '/trippy', '/fixit', '/usefolio'] },
   { name: 'Commercial Projects', to: '/ventures', match: ['/ventures'] },
   { name: 'Open Source', to: '/open-source', match: ['/open-source'] },
   { name: 'Case Studies', to: '/case-studies', match: ['/case-studies'] },
@@ -14,12 +13,12 @@ const NAV_LINKS = [
 
 // Mobile menu groups the same links: what to look at, and the background pages.
 const MOBILE_GROUPS = [
-  { label: 'Work', links: NAV_LINKS.slice(0, 5) },
-  { label: 'More', links: NAV_LINKS.slice(5) },
+  { label: 'Work', links: NAV_LINKS.slice(0, 4) },
+  { label: 'More', links: NAV_LINKS.slice(4) },
 ];
 
-// Desktop shows the five core sections; Case Studies and About are in the mobile menu and footer.
-const DESKTOP_LINKS = NAV_LINKS.slice(0, 5);
+// Desktop shows the four core sections; Case Studies and About are in the mobile menu and footer.
+const DESKTOP_LINKS = NAV_LINKS.slice(0, 4);
 
 const isActive = (pathname, match) =>
   match.some((m) => pathname === m || pathname.startsWith(`${m}/`));

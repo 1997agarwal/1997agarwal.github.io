@@ -35,7 +35,7 @@ export const QUICK_VIEW = {
     { value: '40K+', label: 'online sellers supported at Shiprocket' },
     { value: '50→30%', label: 'checkout drop-off after my redesign at Frendy' }
   ],
-  building: 'Founder of Trippy (Consumer AI) & FixIT (B2B SaaS), both in early release · 6 commercial platforms · 6 open-source AI tools (SpecForge, ContextPrism, ReverseUI) · Team hackathon: Owlditor (Stripe Billing verifier, Dec 2026)',
+  building: 'Founder of Trippy (Consumer AI) & FixIT (B2B SaaS) · Usefolio (MIT open-source FinEd, live) · 6 commercial platforms · 6 open-source AI tools (SpecForge, ContextPrism, ReverseUI) · Team hackathon: Owlditor (Dec 2026)',
   topAwards: [
     'Tekion Recognition Award (2025)',
     'Tally All Star Award (H2, Mar 2024)',
@@ -55,6 +55,7 @@ export const TRIPPY_FOUNDER_SPOTLIGHT = {
   brandOrg: 'Nomad-Tribe',
   founderRole: 'Founder & Systems Architect',
   category: 'TravelTech AI & Social Network',
+  model: 'Company · Private',
   stage: 'EARLY RELEASE',
   tagline: 'AI-Powered Solo Travel Network & Host Operating System',
   mission: 'Going solo does not mean going alone.',
@@ -83,6 +84,7 @@ export const FIXIT_FOUNDER_SPOTLIGHT = {
   brandOrg: 'Technocrat-Tribe',
   founderRole: 'Founder & Systems Architect',
   category: 'B2B SaaS & Developer Reliability',
+  model: 'Company · Private',
   stage: 'EARLY RELEASE',
   tagline: 'Feedback-to-Fix B2B SaaS Platform & Bounty Escrow Engine',
   mission: 'Report it once. See it fixed. Get paid for the fix.',
@@ -104,6 +106,37 @@ export const FIXIT_FOUNDER_SPOTLIGHT = {
   ],
   techStack: ['React 19 SPA', 'Tailwind CSS v4', 'Express 5 API', 'node:sqlite (76 Tests)', 'TypeScript Strict'],
   liveUrl: 'https://technocrat-tribe.github.io/FixIT-Website/'
+};
+
+export const USEFOLIO_FOUNDER_SPOTLIGHT = {
+  name: 'Usefolio',
+  brandOrg: '1997agarwal',
+  founderRole: 'Creator & Product Architect',
+  category: 'Consumer FinEd & Markets',
+  model: 'Open Source · MIT',
+  license: 'MIT',
+  stage: 'LIVE',
+  tagline: 'Start from everyday brands you use in India and understand the listed companies behind them',
+  mission: "Know who's behind what you use.",
+  problem: 'Beginner investors hit a wall of candlesticks, jargon, and screeners full of unfamiliar tickers. Traditional finance tools push ratings and tips instead of plain-English business literacy grounded in products people already buy every day.',
+  solution: 'Educational-only, MIT-licensed web app turning 56 everyday Indian brands (mapped across 89 listed companies) into plain-English business stories. Tracks PPAC fuel pump prices across 32 states/UTs plus gold/silver/crude estimates, pairs 5 interactive Decode lessons with honest metric caveats, and includes audited segment splits, ownership/pledging checks, and local-first study tools — with zero buy/sell advice.',
+  pillars: [
+    { label: 'Everyday-First Discovery', desc: 'Tick products from your routine to uncover 56 brands across 89 NSE companies' },
+    { label: 'Plain-English Decoding', desc: '5 interactive lessons with period labels and caveats wherever ratios mislead' },
+    { label: 'Automated Daily Data', desc: 'Weekday GitHub Actions pipeline fetching Yahoo Finance, PPAC fuel & NSE data' },
+    { label: 'Educational & Local-First', desc: 'Guest-ready via localStorage; zero rankings, scores, or investment advice' }
+  ],
+  resumeSummary: 'Built and open-sourced Usefolio (MIT), a viral-focused consumer FinEd app mapping 56 everyday Indian brands across 89 listed companies with plain-English business stories, PPAC fuel prices (32 states/UTs), 5 interactive Decode lessons, audited segment splits (11 companies), and ownership/pledging checks (13 companies). Powered by React 18, TypeScript, Vite 6, Python/yfinance GitHub Actions automation, and optional Supabase auth.',
+  surfaces: [
+    { name: 'Your Day & Routine Builder', desc: 'No-signup onboarding mapping morning-to-night products to listed companies' },
+    { name: 'Prices Around You', desc: 'Official PPAC petrol/diesel prices (32 states/UTs) plus gold, silver & crude estimates' },
+    { name: 'Company Story & Decode', desc: '1M/6M/12M charts, 5 interactive lessons, side-by-side compare & caveat flags' },
+    { name: 'Business & Ownership Checks', desc: 'Audited segment splits (11), shareholding & pledge checks (13), bank/insurer checks' },
+    { name: 'Personal Study Tools', desc: 'Private reflection checks, notes, and non-scored tags stored locally' }
+  ],
+  techStack: ['React 18 SPA', 'TypeScript', 'Vite 6', 'Python / yfinance Pipeline', 'GitHub Actions', 'Supabase (optional)', 'MIT License'],
+  liveUrl: 'https://harshit.buzz/Usefolio/',
+  repoUrl: 'https://github.com/1997agarwal/Usefolio'
 };
 
 export const CORPORATE_EXPERIENCE = [

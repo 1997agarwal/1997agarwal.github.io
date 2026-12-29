@@ -10,6 +10,7 @@ import {
   certifications,
   TRIPPY_FOUNDER_SPOTLIGHT,
   FIXIT_FOUNDER_SPOTLIGHT,
+  USEFOLIO_FOUNDER_SPOTLIGHT,
   HACKATHON_PROJECTS,
 } from '../data/portfolioData';
 
@@ -274,10 +275,11 @@ export default function ResumeModal({ isOpen, onClose, initialTab = 'quick' }) {
 
                 <div className="pt-1 space-y-1.5">
                   <div>
-                    <span className="font-bold text-slate-950">Founder & Systems Architect — Trippy (Consumer AI) & FixIT (B2B SaaS)</span>:
+                    <span className="font-bold text-slate-950">Founder &amp; Systems Architect — Trippy, FixIT &amp; Usefolio</span>:
                     <div className="text-slate-700 leading-snug space-y-1 mt-1">
                       <div>• <strong>Trippy</strong> ({stripProtocol(TRIPPY_FOUNDER_SPOTLIGHT.liveUrl)}): {TRIPPY_FOUNDER_SPOTLIGHT.resumeSummary}</div>
                       <div>• <strong>FixIT</strong> ({stripProtocol(FIXIT_FOUNDER_SPOTLIGHT.liveUrl)}): {FIXIT_FOUNDER_SPOTLIGHT.resumeSummary}</div>
+                      <div>• <strong>Usefolio</strong> (MIT Open Source · {stripProtocol(USEFOLIO_FOUNDER_SPOTLIGHT.liveUrl)}): {USEFOLIO_FOUNDER_SPOTLIGHT.resumeSummary}</div>
                     </div>
                   </div>
 

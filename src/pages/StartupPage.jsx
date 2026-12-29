@@ -2,7 +2,7 @@ import React from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import BackLink from '../components/BackLink';
 import NotFound from './NotFound';
-import { TRIPPY_FOUNDER_SPOTLIGHT, FIXIT_FOUNDER_SPOTLIGHT } from '../data/portfolioData';
+import { TRIPPY_FOUNDER_SPOTLIGHT, FIXIT_FOUNDER_SPOTLIGHT, USEFOLIO_FOUNDER_SPOTLIGHT } from '../data/portfolioData';
 import { useSite } from '../context/SiteContext';
 import { usePageMeta } from '../components/PageMeta';
 
@@ -106,6 +106,43 @@ const CONFIG = {
       ],
     },
   },
+  usefolio: {
+    data: USEFOLIO_FOUNDER_SPOTLIGHT,
+    tabLabel: 'Open source & contributors',
+    theme: {
+      text: 'text-emerald-700 dark:text-emerald-300',
+      chip: 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/30',
+      glow: 'bg-emerald-400/25',
+      button: 'bg-gradient-to-r from-emerald-400 to-teal-400 hover:from-emerald-300 hover:to-teal-300',
+      active: 'bg-emerald-500/15 text-emerald-800 dark:text-emerald-200 border-emerald-500/40',
+    },
+    audiences: [
+      {
+        id: 'learners',
+        label: 'For learners',
+        title: 'Everyday brands to plain-English business literacy',
+        intro: 'No sign-up, no candlesticks, no buy/sell calls — start with products you already use and build genuine understanding.',
+        surfaces: ['Your Day & Routine Builder', 'Company Story & Decode', 'Personal Study Tools'],
+        pillars: ['Everyday-First Discovery', 'Plain-English Decoding'],
+      },
+      {
+        id: 'data',
+        label: 'Market data',
+        title: 'Honest, automated public market & commodity data',
+        intro: 'Refreshed automatically every weekday via GitHub Actions with explicit caveats wherever numbers can mislead.',
+        surfaces: ['Prices Around You', 'Business & Ownership Checks'],
+        pillars: ['Automated Daily Data', 'Educational & Local-First'],
+      },
+    ],
+    investors: {
+      intro:
+        'Usefolio is 100% open-source (MIT) and built for broad consumer adoption in India. Educational only — not investment advice. Looking to connect with:',
+      points: [
+        ['Open-Source Contributors:', 'Brand/filing researchers, frontend designers, and Python data engineers helping expand beyond 56 brands.'],
+        ['FinEd Communities & Creators:', 'Educators, newsletters, and student communities who want a clean, jargon-free learning tool to share.'],
+      ],
+    },
+  },
 };
 
 
@@ -124,7 +161,7 @@ export default function StartupPage({ active }) {
     { id: 'overview', label: 'Overview' },
     ...cfg.audiences.map((a) => ({ id: a.id, label: a.label })),
     { id: 'tech', label: 'Under the hood' },
-    { id: 'investors', label: 'Investors & partners' },
+    { id: 'investors', label: cfg.tabLabel || 'Investors & partners' },
   ];
 
   const requested = params.get('tab');
@@ -150,6 +187,15 @@ export default function StartupPage({ active }) {
 
           <div className="flex flex-wrap items-center gap-2 mt-8 mb-6">
             <span className={`text-xs font-mono font-bold px-2.5 py-1 rounded-md border ${theme.chip}`}>{t.category}</span>
+            {t.model && (
+              <span className={`text-xs font-mono font-semibold px-2.5 py-1 rounded-md border ${
+                t.license
+                  ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
+                  : 'border-surface-border bg-surface-card text-slate-700 dark:text-slate-300'
+              }`}>
+                {t.model}
+              </span>
+            )}
             <span className="text-xs font-mono px-2.5 py-1 rounded-md border border-surface-border bg-surface-card text-slate-600 dark:text-slate-300">
               {t.stage}
             </span>
@@ -174,6 +220,16 @@ export default function StartupPage({ active }) {
               >
                 <span>▶ {launchLabel}</span>
                 <span aria-hidden="true">↗</span>
+              </a>
+            )}
+            {t.repoUrl && (
+              <a
+                href={t.repoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-6 py-3.5 rounded-xl glass text-slate-900 dark:text-white font-semibold text-sm hover:-translate-y-0.5 transition-all"
+              >
+                View on GitHub ↗
               </a>
             )}
             <button

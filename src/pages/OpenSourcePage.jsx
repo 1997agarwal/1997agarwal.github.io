@@ -1,4 +1,5 @@
 import React, { useMemo } from 'react';
+import { Link } from 'react-router-dom';
 import BackLink from '../components/BackLink';
 import ProjectScroller from '../components/ProjectScroller';
 import { OPEN_SOURCE_TOOLS } from '../data/portfolioData';
@@ -50,6 +51,13 @@ export default function OpenSourcePage() {
           </p>
         </header>
         <ProjectScroller items={items} />
+        <p className="mt-14 pt-8 border-t border-surface-border text-sm text-slate-600 dark:text-slate-400">
+          Also MIT open-source:{' '}
+          <Link to="/usefolio" className="font-semibold text-emerald-700 dark:text-emerald-400 hover:underline">
+            Usefolio →
+          </Link>{' '}
+          (featured under Startups as a standalone consumer FinEd product).
+        </p>
       </div>
     </div>
   );

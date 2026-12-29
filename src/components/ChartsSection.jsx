@@ -4,7 +4,7 @@ import ProgressPairs from './charts/ProgressPairs';
 import UpliftBars from './charts/UpliftBars';
 import CareerTimeline from './charts/CareerTimeline';
 import Donut from './charts/Donut';
-import { COMMERCIAL_VENTURES, OPEN_SOURCE_TOOLS, HACKATHON_PROJECTS, TRIPPY_FOUNDER_SPOTLIGHT, FIXIT_FOUNDER_SPOTLIGHT, CORPORATE_EXPERIENCE } from '../data/portfolioData';
+import { COMMERCIAL_VENTURES, OPEN_SOURCE_TOOLS, HACKATHON_PROJECTS, TRIPPY_FOUNDER_SPOTLIGHT, FIXIT_FOUNDER_SPOTLIGHT, USEFOLIO_FOUNDER_SPOTLIGHT, CORPORATE_EXPERIENCE } from '../data/portfolioData';
 
 // Numbers from the resume data, drawn as charts. Values are taken directly from the
 // impact lines in portfolioData.js (Tally, Frendy, Shiprocket, Tekion).
@@ -78,7 +78,7 @@ const CAREER = [
 
 const MIX = [
   { id: 'companies', label: 'Companies', value: CORPORATE_EXPERIENCE.length, color: '#8b5cf6' },
-  { id: 'startups', label: 'Startups', value: 2, color: '#f59e0b' },
+  { id: 'startups', label: 'Startups', value: 3, color: '#f59e0b' },
   { id: 'commercial', label: 'Commercial platforms', value: COMMERCIAL_VENTURES.length, color: '#3b82f6' },
   { id: 'open-source', label: 'Open-source tools', value: OPEN_SOURCE_TOOLS.length, color: '#10b981' },
   { id: 'hackathons', label: 'Hackathon builds', value: HACKATHON_PROJECTS.length, color: '#ec4899' },
@@ -197,12 +197,12 @@ function ShippedDetail({ selected }) {
   if (selected === 'startups') {
     return (
       <div>
-        <Heading label="Startups" count={2} color="text-amber-700 dark:text-amber-400" />
+        <Heading label="Startups" count={3} color="text-amber-700 dark:text-amber-400" />
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-          {[TRIPPY_FOUNDER_SPOTLIGHT, FIXIT_FOUNDER_SPOTLIGHT].map((s) => (
+          {[TRIPPY_FOUNDER_SPOTLIGHT, FIXIT_FOUNDER_SPOTLIGHT, USEFOLIO_FOUNDER_SPOTLIGHT].map((s) => (
             <Box
               key={s.name}
-              to={s.name === 'Trippy' ? '/trippy' : '/fixit'}
+              to={`/${s.name.toLowerCase()}`}
               hover="group-hover:text-amber-600 dark:group-hover:text-amber-400"
               name={s.name}
               chipTone="text-emerald-700 dark:text-emerald-400"

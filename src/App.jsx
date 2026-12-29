@@ -130,6 +130,7 @@ export default function App() {
             <Route path="/startups" element={<StartupsPage />} />
             <Route path="/trippy" element={<StartupPage active="trippy" />} />
             <Route path="/fixit" element={<StartupPage active="fixit" />} />
+            <Route path="/usefolio" element={<StartupPage active="usefolio" />} />
             <Route path="/ventures" element={<VenturesPage />} />
             <Route path="/ventures/:projectId" element={<ProjectRedirect base="/ventures" items={COMMERCIAL_VENTURES} />} />
             <Route path="/open-source" element={<OpenSourcePage />} />

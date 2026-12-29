@@ -4,6 +4,7 @@ import {
   CORPORATE_EXPERIENCE,
   TRIPPY_FOUNDER_SPOTLIGHT,
   FIXIT_FOUNDER_SPOTLIGHT,
+  USEFOLIO_FOUNDER_SPOTLIGHT,
   COMMERCIAL_VENTURES,
   OPEN_SOURCE_TOOLS,
   HACKATHON_PROJECTS,
@@ -16,12 +17,12 @@ const KPI_INDEX = { tekion: 1, tally: 1, shiprocket: 0, frendy: 1 };
 const kpi = (c) => c.impact[KPI_INDEX[c.id] ?? 0];
 
 export default function Lanes() {
-  const startupRows = [TRIPPY_FOUNDER_SPOTLIGHT, FIXIT_FOUNDER_SPOTLIGHT].map((s) => ({
+  const startupRows = [TRIPPY_FOUNDER_SPOTLIGHT, FIXIT_FOUNDER_SPOTLIGHT, USEFOLIO_FOUNDER_SPOTLIGHT].map((s) => ({
     key: s.name,
     title: s.name,
-    meta: `${s.category} · ${s.stage}`,
+    meta: `${s.category} · ${s.license ? 'Open Source · MIT' : s.stage}`,
     line: s.tagline,
-    to: s.name === 'Trippy' ? '/trippy' : '/fixit',
+    to: `/${s.name.toLowerCase()}`,
   }));
   const commercialRows = COMMERCIAL_VENTURES.map((v) => ({
     key: v.id,
@@ -89,9 +90,9 @@ export default function Lanes() {
         id="startups"
         number="02"
         eyebrow="Startups I founded"
-        title="From idea to live beta, founder-led"
-        desc="A consumer AI travel network and a B2B feedback-to-fix platform. Both are in early release."
-        cta={{ to: '/startups', label: 'Explore both startups' }}
+        title="From idea to live release, founder-led"
+        desc="Two private company bets (Trippy, FixIT) and one MIT open-source consumer product (Usefolio)."
+        cta={{ to: '/startups', label: 'Explore all 3 startups' }}
         accent="text-amber-700 dark:text-amber-300"
       >
         <Rows rows={startupRows} hover="group-hover:text-amber-600 dark:group-hover:text-amber-300" />
