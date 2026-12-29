@@ -187,7 +187,7 @@ function ShippedDetail({ selected }) {
         <Heading label="Companies I have worked at" count={CORPORATE_EXPERIENCE.length} color="text-violet-600 dark:text-violet-400" />
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
           {CORPORATE_EXPERIENCE.map((c) => (
-            <Box key={c.id} to="/experience" hover="group-hover:text-violet-600 dark:group-hover:text-violet-400" name={c.company} />
+            <Box key={c.id} to="/work-experience" hover="group-hover:text-violet-600 dark:group-hover:text-violet-400" name={c.company} />
           ))}
         </div>
       </div>

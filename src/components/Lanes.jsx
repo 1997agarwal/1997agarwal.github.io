@@ -66,14 +66,14 @@ export default function Lanes() {
         eyebrow="Work experience"
         title="Products I shipped inside growing companies"
         desc="My full-time roles building real products inside established companies — fintech, edtech, logistics, and commerce."
-        cta={{ to: '/experience', label: 'Full work experience' }}
+        cta={{ to: '/work-experience', label: 'Full work experience' }}
         accent="text-cyan-700 dark:text-brand-cyan"
       >
         <ol className="relative border-l border-surface-border ml-2 space-y-6">
           {CORPORATE_EXPERIENCE.map((c) => (
             <li key={c.id} className="pl-6 relative">
               <span className="absolute -left-[5px] top-2 w-2.5 h-2.5 rounded-full bg-brand-cyan" />
-              <Link to="/experience" className="group block">
+              <Link to="/work-experience" className="group block">
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4">
                   <span className="text-base font-bold text-slate-900 dark:text-white group-hover:text-cyan-700 dark:group-hover:text-brand-cyan transition-colors">{c.company}</span>
                   <span className="text-xs font-mono text-slate-600 dark:text-slate-400">{c.period}</span>

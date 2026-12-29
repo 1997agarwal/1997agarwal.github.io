@@ -126,7 +126,8 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
-            <Route path="/experience" element={<Experience />} />
+            <Route path="/work-experience" element={<Experience />} />
+            <Route path="/experience" element={<Navigate to="/work-experience" replace />} />
             <Route path="/startups" element={<StartupsPage />} />
             <Route path="/startups/trippy" element={<StartupPage active="trippy" />} />
             <Route path="/startups/fixit" element={<StartupPage active="fixit" />} />

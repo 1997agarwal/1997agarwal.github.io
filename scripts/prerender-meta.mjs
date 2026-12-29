@@ -21,7 +21,7 @@ const DEFAULT_DESC =
 const pages = [
   { path: '/', title: null, desc: null },
   { path: '/about', title: 'About', desc: 'Profile, at-a-glance metrics, awards, education and certifications for Harshit Agarwal.' },
-  { path: '/experience', title: 'Work Experience', desc: 'Full-time product roles at Tekion, Tally, Shiprocket and Frendy, with outcomes and skills.' },
+  { path: '/work-experience', title: 'Work Experience', desc: 'Full-time product roles at Tekion, Tally, Shiprocket and Frendy, with outcomes and skills.' },
   { path: '/startups', title: 'Startups', desc: 'Trippy (Consumer AI travel), FixIT (B2B feedback-to-fix), and Usefolio (MIT open-source consumer FinEd).' },
   { path: '/startups/trippy', title: TRIPPY_FOUNDER_SPOTLIGHT.name, desc: TRIPPY_FOUNDER_SPOTLIGHT.tagline },
   { path: '/startups/fixit', title: FIXIT_FOUNDER_SPOTLIGHT.name, desc: FIXIT_FOUNDER_SPOTLIGHT.tagline },
@@ -89,6 +89,7 @@ console.log(`Wrote share pages for ${pages.length} routes into dist/`);
 
 // Legacy root startup URLs redirect cleanly to /startups/<slug> so existing links never break.
 const redirects = [
+  { from: '/experience', to: '/work-experience', title: 'Work Experience', desc: 'Full-time product roles at Tekion, Tally, Shiprocket and Frendy, with outcomes and skills.' },
   { from: '/trippy', to: '/startups/trippy', title: TRIPPY_FOUNDER_SPOTLIGHT.name, desc: TRIPPY_FOUNDER_SPOTLIGHT.tagline },
   { from: '/fixit', to: '/startups/fixit', title: FIXIT_FOUNDER_SPOTLIGHT.name, desc: FIXIT_FOUNDER_SPOTLIGHT.tagline },
   { from: '/usefolio', to: '/startups/usefolio', title: USEFOLIO_FOUNDER_SPOTLIGHT.name, desc: USEFOLIO_FOUNDER_SPOTLIGHT.tagline },

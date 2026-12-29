@@ -458,7 +458,7 @@ function Investors({ t, theme, cfg, openContact }) {
         >
           Connect with the founder →
         </button>
-        <Link to="/experience" className="px-6 py-3 rounded-xl glass text-slate-900 dark:text-white font-semibold text-sm">
+        <Link to="/work-experience" className="px-6 py-3 rounded-xl glass text-slate-900 dark:text-white font-semibold text-sm">
           Founder background
         </Link>
       </div>

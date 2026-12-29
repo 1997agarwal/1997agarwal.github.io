@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { personalInfo } from '../data/portfolioData';
 
 const NAV_LINKS = [
-  { name: 'Work Experience', to: '/experience', match: ['/experience'] },
+  { name: 'Work Experience', to: '/work-experience', match: ['/work-experience'] },
   { name: 'Startups', to: '/startups', match: ['/startups'] },
   { name: 'Product Builds', to: '/product-builds', match: ['/product-builds'] },
   { name: 'Open Source', to: '/open-source', match: ['/open-source'] },

@@ -39,7 +39,7 @@ export default function Footer({ onOpenContact }) {
 
           {/* Nav Links */}
           <div className="flex flex-wrap justify-center gap-6 font-mono text-xs">
-            <Link to="/experience" className="hover:text-cyan-700 dark:hover:text-brand-cyan transition-colors">Work Experience</Link>
+            <Link to="/work-experience" className="hover:text-cyan-700 dark:hover:text-brand-cyan transition-colors">Work Experience</Link>
             <Link to="/startups" className="hover:text-cyan-700 dark:hover:text-brand-cyan transition-colors">Startups</Link>
             <Link to="/product-builds" className="hover:text-cyan-700 dark:hover:text-brand-cyan transition-colors">Product Builds</Link>
             <Link to="/open-source" className="hover:text-cyan-700 dark:hover:text-brand-cyan transition-colors">Open Source</Link>
