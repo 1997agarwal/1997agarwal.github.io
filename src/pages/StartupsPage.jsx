@@ -9,9 +9,9 @@ import {
 import { usePageMeta } from '../components/PageMeta';
 
 const STARTUPS = [
-  { s: TRIPPY_FOUNDER_SPOTLIGHT, to: '/startups/trippy', accent: 'text-teal-700 dark:text-teal-300', ring: 'hover:border-teal-400/60' },
-  { s: FIXIT_FOUNDER_SPOTLIGHT, to: '/startups/fixit', accent: 'text-cyan-700 dark:text-cyan-300', ring: 'hover:border-cyan-400/60' },
-  { s: USEFOLIO_FOUNDER_SPOTLIGHT, to: '/startups/usefolio', accent: 'text-emerald-700 dark:text-emerald-300', ring: 'hover:border-emerald-400/60' },
+  { s: TRIPPY_FOUNDER_SPOTLIGHT, to: '/startups/trippy' },
+  { s: FIXIT_FOUNDER_SPOTLIGHT, to: '/startups/fixit' },
+  { s: USEFOLIO_FOUNDER_SPOTLIGHT, to: '/startups/usefolio' },
 ];
 
 export default function StartupsPage() {
@@ -39,23 +39,19 @@ export default function StartupsPage() {
         </header>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-          {STARTUPS.map(({ s, to, accent, ring }) => (
-            <Link key={s.name} to={to} className={`lift-card group glass rounded-3xl p-7 flex flex-col border border-transparent ${ring}`}>
+          {STARTUPS.map(({ s, to }) => (
+            <Link key={s.name} to={to} className="lift-card group glass rounded-3xl p-7 flex flex-col border border-transparent hover:border-cyan-400/60">
               <div className="flex flex-wrap items-center gap-1.5 mb-5">
                 <span className="text-[10px] font-mono px-2 py-0.5 rounded border border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-400">● {s.stage}</span>
                 {s.model && (
-                  <span className={`text-[10px] font-mono px-2 py-0.5 rounded border ${
-                    s.license
-                      ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
-                      : 'border-surface-border bg-surface-card text-slate-600 dark:text-slate-300'
-                  }`}>
+                  <span className="text-[10px] font-mono px-2 py-0.5 rounded border border-surface-border bg-surface-card text-slate-600 dark:text-slate-300">
                     {s.model}
                   </span>
                 )}
               </div>
               <div className="text-[11px] font-mono text-slate-500 dark:text-slate-400 mb-1.5">{s.category}</div>
               <h2 className="text-2xl sm:text-3xl font-black tracking-tight text-slate-900 dark:text-white mb-2">{s.name}</h2>
-              <p className={`text-sm font-semibold mb-4 ${accent}`}>{s.tagline}</p>
+              <p className="text-sm font-semibold mb-4 text-cyan-700 dark:text-brand-cyan">{s.tagline}</p>
               <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed flex-grow mb-6">{s.mission}</p>
               <span className="text-sm font-semibold text-slate-900 dark:text-white group-hover:text-cyan-700 dark:group-hover:text-brand-cyan transition-colors">
                 Open {s.name} <span className="inline-block transition-transform group-hover:translate-x-1">→</span>

@@ -45,7 +45,7 @@ export const QUICK_VIEW = {
 
 export const METRICS = [
   { label: 'Awards & Honors', value: '7', suffix: 'Accolades', desc: 'Tekion, 4 at Tally, NITI Aayog & Techfest IIT Bombay' },
-  { label: 'Commercial Blueprints', value: '6', suffix: 'Platforms', desc: 'StartupOS, DupeScout, BusinessPay, CollabKaro, Housy, Hinged' },
+  { label: 'Product Builds', value: '6', suffix: 'Platforms', desc: 'StartupOS, DupeScout, BusinessPay, CollabKaro, Housy, Hinged' },
   { label: 'Open Source AI DevTools', value: '6', suffix: 'Public Tools', desc: 'SpecForge, ContextPrism, TicTacCourt, BrainGym, RoastHub, ReverseUI' },
   { label: 'LinkedIn Community', value: '15K+', suffix: 'Followers', desc: 'Followers on LinkedIn' },
 ];
@@ -116,7 +116,7 @@ export const USEFOLIO_FOUNDER_SPOTLIGHT = {
   model: 'Open Source · MIT',
   license: 'MIT',
   stage: 'LIVE',
-  tagline: 'Start from everyday brands you use in India and understand the listed companies behind them',
+  tagline: 'Everyday Indian Brands to Listed Companies, in Plain English',
   mission: "Know who's behind what you use.",
   problem: 'Beginner investors hit a wall of candlesticks, jargon, and screeners full of unfamiliar tickers. Traditional finance tools push ratings and tips instead of plain-English business literacy grounded in products people already buy every day.',
   solution: 'Educational-only, MIT-licensed web app turning 56 everyday Indian brands (mapped across 89 listed companies) into plain-English business stories. Tracks PPAC fuel pump prices across 32 states/UTs plus gold/silver/crude estimates, pairs 5 interactive Decode lessons with honest metric caveats, and includes audited segment splits, ownership/pledging checks, and local-first study tools — with zero buy/sell advice.',

@@ -14,9 +14,12 @@ export default function HackathonsPage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <BackLink />
         <header className="mt-8 mb-14 max-w-3xl">
-          <p className="text-xs font-mono uppercase tracking-widest text-violet-600 dark:text-violet-400 mb-3">
-            Hackathons &amp; team projects
-          </p>
+          <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-violet-600 dark:text-violet-400 mb-3">
+            <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            <span>Hackathons &amp; team projects</span>
+          </div>
           <h1 className="text-3xl sm:text-4xl   font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.05] mb-5">
             Built in teams, shipped fast.
           </h1>

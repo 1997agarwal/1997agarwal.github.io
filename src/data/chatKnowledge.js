@@ -74,15 +74,15 @@ export const KNOWLEDGE = [
   {
     id: 'projects',
     questions: ['What projects have you built?', 'What have you built?', 'Tell me about your projects'],
-    keywords: ['projects', 'built', 'build', 'portfolio', 'platforms', 'products', 'commercial', 'ventures'],
+    keywords: ['projects', 'built', 'build', 'portfolio', 'platforms', 'products', 'commercial', 'ventures', 'usefolio'],
     suggested: true,
     answer:
-      'I have built six commercial platforms, which are private IP at alpha or beta stage: StartupOS, DupeScout, BusinessPay, CollabKaro, Housy and Hinged. I also have two startups (Trippy and FixIT), six open-source AI tools, and a team hackathon build, Owlditor. Each project page has the stack and status.',
+      'I have built six private product builds at alpha or beta stage: StartupOS, DupeScout, BusinessPay, CollabKaro, Housy and Hinged. I also have three startups (Trippy, FixIT and Usefolio), six open-source AI tools, and a team hackathon build, Owlditor. Each project page has the stack and status.',
   },
   {
     id: 'opensource',
     questions: ['What open-source work do you have?', 'Do you have GitHub projects?'],
-    keywords: ['open', 'source', 'github', 'repo', 'specforge', 'contextprism', 'reverseui', 'tictactcourt', 'braingym', 'roasthub', 'mit'],
+    keywords: ['open', 'source', 'github', 'repo', 'specforge', 'contextprism', 'reverseui', 'tictaccourt', 'braingym', 'roasthub', 'mit'],
     answer:
       'I have six MIT-licensed open-source projects: SpecForge (discovery calls to PRDs and tickets), ContextPrism (token and cost control for LLMs), ReverseUI (turns HTML and CSS into React components), TicTacCourt, BrainGym and RoastHub. Repositories are on GitHub under 1997agarwal.',
   },
@@ -105,7 +105,7 @@ export const KNOWLEDGE = [
     questions: ['How much experience do you have?', 'How many years of experience?'],
     keywords: ['experience', 'years', 'year', 'career', 'history', 'timeline'],
     answer:
-      'I have seven-plus years of experience, from Frendy (2019) through Shiprocket, Tally and Tekion to today. You can see the full timeline on the Experience page.',
+      'I have seven-plus years of experience, from Frendy (2019) through Shiprocket, Tally and Tekion to today. You can see the full timeline on the Work Experience page.',
   },
   {
     id: 'location',

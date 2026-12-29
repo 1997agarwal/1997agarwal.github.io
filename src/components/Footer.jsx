@@ -33,7 +33,7 @@ export default function Footer({ onOpenContact }) {
               Harshit Agarwal
             </div>
             <p className="text-slate-600 dark:text-slate-400 max-w-sm">
-              Product Manager · Founder · AI Builder. Building Trippy & FixIT.
+              Product Manager · Founder · AI Builder. Building Trippy, FixIT &amp; Usefolio.
             </p>
           </div>
 

@@ -44,7 +44,7 @@ export default function Hero() {
 
           <p className="text-base text-slate-600 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">
             Seven years taking ideas from zero to live: payments at Tekion, a learning platform for 500K+ students at Tally,
-            and two startups of my own.
+            and three startups of my own.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-3 mt-6">

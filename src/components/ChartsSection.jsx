@@ -79,7 +79,7 @@ const CAREER = [
 const MIX = [
   { id: 'companies', label: 'Companies', value: CORPORATE_EXPERIENCE.length, color: '#8b5cf6' },
   { id: 'startups', label: 'Startups', value: 3, color: '#f59e0b' },
-  { id: 'commercial', label: 'Commercial platforms', value: COMMERCIAL_VENTURES.length, color: '#3b82f6' },
+  { id: 'commercial', label: 'Product builds', value: COMMERCIAL_VENTURES.length, color: '#3b82f6' },
   { id: 'open-source', label: 'Open-source tools', value: OPEN_SOURCE_TOOLS.length, color: '#10b981' },
   { id: 'hackathons', label: 'Hackathon builds', value: HACKATHON_PROJECTS.length, color: '#ec4899' },
 ];
@@ -213,10 +213,10 @@ function ShippedDetail({ selected }) {
     );
   }
 
-  // Commercial platforms: one set of clickable names
+  // Product builds: one set of clickable names
   return (
     <div>
-      <Heading label="Commercial platforms" count={COMMERCIAL_VENTURES.length} color="text-blue-600 dark:text-blue-400" />
+      <Heading label="Product builds" count={COMMERCIAL_VENTURES.length} color="text-blue-600 dark:text-blue-400" />
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
         {COMMERCIAL_VENTURES.map((v) => (
           <Box key={v.id} to={`/product-builds/${v.id}`} hover="group-hover:text-blue-600 dark:group-hover:text-blue-400" name={v.name} />
