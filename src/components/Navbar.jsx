@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { personalInfo } from '../data/portfolioData';
 
@@ -7,8 +7,9 @@ const NAV_LINKS = [
   { name: 'Startups', to: '/startups', match: ['/startups'] },
   { name: 'Product Builds', to: '/product-builds', match: ['/product-builds'] },
   { name: 'Open Source', to: '/open-source', match: ['/open-source'] },
-  { name: 'Case Studies', to: '/case-studies', match: ['/case-studies'] },
-  { name: 'About', to: '/about', match: ['/about'] },
+  { name: 'Hackathons', to: '/hackathons', match: ['/hackathons'], desc: 'Team builds & demo deck' },
+  { name: 'Case Studies', to: '/case-studies', match: ['/case-studies'], desc: 'PRDs & product docs' },
+  { name: 'About', to: '/about', match: ['/about'], desc: 'Bio, awards & credentials' },
 ];
 
 // Mobile menu groups the same links: what to look at, and the background pages.
@@ -17,8 +18,9 @@ const MOBILE_GROUPS = [
   { label: 'More', links: NAV_LINKS.slice(4) },
 ];
 
-// Desktop shows the four core sections; Case Studies and About are in the mobile menu and footer.
+// Desktop shows the four core sections inline; Hackathons, Case Studies and About live inside More ▾.
 const DESKTOP_LINKS = NAV_LINKS.slice(0, 4);
+const MORE_LINKS = NAV_LINKS.slice(4);
 
 const isActive = (pathname, match) =>
   match.some((m) => pathname === m || pathname.startsWith(`${m}/`));
@@ -26,7 +28,10 @@ const isActive = (pathname, match) =>
 export default function Navbar({ onOpenContact, onOpenResume }) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [moreOpen, setMoreOpen] = useState(false);
+  const moreRef = useRef(null);
   const { pathname } = useLocation();
+  const isMoreActive = MORE_LINKS.some((link) => isActive(pathname, link.match));
   const [theme, setTheme] = useState(() => {
     if (typeof window !== 'undefined') {
       return document.documentElement.classList.contains('dark') ? 'dark' : 'light';
@@ -52,10 +57,30 @@ export default function Navbar({ onOpenContact, onOpenResume }) {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // Close the mobile menu whenever the route changes
+  // Close menus whenever the route changes
   useEffect(() => {
     setMobileMenuOpen(false);
+    setMoreOpen(false);
   }, [pathname]);
+
+  // Close More dropdown on outside click or Escape
+  useEffect(() => {
+    if (!moreOpen) return;
+    const handleOutside = (e) => {
+      if (moreRef.current && !moreRef.current.contains(e.target)) {
+        setMoreOpen(false);
+      }
+    };
+    const handleKey = (e) => {
+      if (e.key === 'Escape') setMoreOpen(false);
+    };
+    document.addEventListener('mousedown', handleOutside);
+    document.addEventListener('keydown', handleKey);
+    return () => {
+      document.removeEventListener('mousedown', handleOutside);
+      document.removeEventListener('keydown', handleKey);
+    };
+  }, [moreOpen]);
 
   const linkClass = (link, mobile) => {
     const active = isActive(pathname, link.match);
@@ -110,6 +135,64 @@ export default function Navbar({ onOpenContact, onOpenResume }) {
               {link.name}
             </Link>
           ))}
+          <div
+            ref={moreRef}
+            className="relative"
+            onMouseEnter={() => setMoreOpen(true)}
+            onMouseLeave={() => setMoreOpen(false)}
+          >
+            <button
+              type="button"
+              onClick={() => setMoreOpen((open) => !open)}
+              aria-haspopup="menu"
+              aria-expanded={moreOpen}
+              className={`text-xs lg:text-sm font-medium px-3 py-1 rounded-full transition-all inline-flex items-center gap-1 whitespace-nowrap ${
+                isMoreActive || moreOpen
+                  ? 'text-slate-950 dark:text-white bg-black/10 dark:bg-white/10 font-semibold'
+                  : 'text-slate-600 dark:text-slate-300 hover:text-slate-950 dark:hover:text-white hover:bg-black/5 dark:hover:bg-white/10'
+              }`}
+            >
+              <span>More</span>
+              <svg
+                className={`w-3.5 h-3.5 transition-transform duration-200 ${moreOpen ? 'rotate-180' : ''}`}
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                strokeWidth={2}
+                aria-hidden="true"
+              >
+                <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            {moreOpen && (
+              <div
+                role="menu"
+                className="absolute right-0 top-full pt-2.5 w-56 z-50"
+              >
+                <div className="rounded-2xl bg-[#F5F5F7]/95 dark:bg-[#0B0F17]/95 backdrop-blur-xl border border-black/10 dark:border-white/10 shadow-xl shadow-black/10 dark:shadow-black/50 p-1.5">
+                  {MORE_LINKS.map((link) => {
+                    const active = isActive(pathname, link.match);
+                    return (
+                      <Link
+                        key={link.name}
+                        to={link.to}
+                        role="menuitem"
+                        aria-current={active ? 'page' : undefined}
+                        className={`block rounded-xl px-3 py-2 transition-colors ${
+                          active
+                            ? 'bg-black/10 dark:bg-white/10 text-slate-950 dark:text-white'
+                            : 'text-slate-700 dark:text-slate-200 hover:bg-black/5 dark:hover:bg-white/10 hover:text-slate-950 dark:hover:text-white'
+                        }`}
+                      >
+                        <span className="block text-sm font-semibold leading-tight">{link.name}</span>
+                        <span className="block text-xs text-slate-500 dark:text-slate-400 mt-0.5">{link.desc}</span>
+                      </Link>
+                    );
+                  })}
+                </div>
+              </div>
+            )}
+          </div>
           <button
             onClick={onOpenResume}
             className="text-xs lg:text-sm font-semibold text-cyan-700 dark:text-brand-cyan hover:text-cyan-700 dark:hover:text-cyan-400 px-3 py-1 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-all flex items-center gap-1"

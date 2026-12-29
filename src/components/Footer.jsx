@@ -43,6 +43,7 @@ export default function Footer({ onOpenContact }) {
             <Link to="/startups" className="hover:text-cyan-700 dark:hover:text-brand-cyan transition-colors">Startups</Link>
             <Link to="/product-builds" className="hover:text-cyan-700 dark:hover:text-brand-cyan transition-colors">Product Builds</Link>
             <Link to="/open-source" className="hover:text-cyan-700 dark:hover:text-brand-cyan transition-colors">Open Source</Link>
+            <Link to="/hackathons" className="hover:text-cyan-700 dark:hover:text-brand-cyan transition-colors">Hackathons</Link>
             <Link to="/case-studies" className="hover:text-cyan-700 dark:hover:text-brand-cyan transition-colors">Case Studies</Link>
             <Link to="/about" className="hover:text-cyan-700 dark:hover:text-brand-cyan transition-colors">About</Link>
             <button onClick={onOpenContact} className="text-cyan-700 dark:text-brand-cyan hover:underline">Contact</button>
