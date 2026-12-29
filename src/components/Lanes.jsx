@@ -20,28 +20,32 @@ export default function Lanes() {
   const startupRows = [TRIPPY_FOUNDER_SPOTLIGHT, FIXIT_FOUNDER_SPOTLIGHT, USEFOLIO_FOUNDER_SPOTLIGHT].map((s) => ({
     key: s.name,
     title: s.name,
-    meta: `${s.category} · ${s.license ? 'Open Source · MIT' : s.stage}`,
+    meta: s.category,
+    badge: s.license ? `${s.stage} · Open Source (MIT)` : s.stage,
     line: s.tagline,
     to: `/${s.name.toLowerCase()}`,
   }));
   const commercialRows = COMMERCIAL_VENTURES.map((v) => ({
     key: v.id,
     title: v.name,
-    meta: `${v.category} · ${v.stage}`,
+    meta: v.category,
+    badge: v.stage,
     line: v.tagline,
     to: `/ventures/${v.id}`,
   }));
   const ossRows = OPEN_SOURCE_TOOLS.map((t) => ({
     key: t.id,
     title: t.name,
-    meta: `${t.category} · ${t.license || 'MIT'}`,
+    meta: t.category,
+    badge: t.license || 'MIT',
     line: t.tagline,
     to: `/open-source/${t.id}`,
   }));
   const hackathonRows = HACKATHON_PROJECTS.map((p) => ({
     key: p.id,
     title: p.name,
-    meta: `${p.category} · Team Build`,
+    meta: p.category,
+    badge: 'Team Build',
     line: p.tagline,
     to: '/hackathons',
   }));
@@ -155,12 +159,15 @@ function Rows({ rows, hover }) {
       {rows.map((r, i) => (
         <li key={r.key} className={i >= PHONE_LIMIT && !showAll ? 'hidden sm:block' : ''}>
           <Link to={r.to} className="group flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6 py-4">
-            <div className="sm:w-56 flex-shrink-0">
+            <div className="sm:w-60 flex-shrink-0">
               <div className={`text-lg font-bold text-slate-900 dark:text-white transition-colors ${hover}`}>{r.title}</div>
               <div className="text-xs font-mono text-slate-600 dark:text-slate-400 mt-0.5">{r.meta}</div>
+              {r.badge && (
+                <div className="text-[11px] font-mono text-slate-500 dark:text-slate-400 mt-0.5 tracking-wide">{r.badge}</div>
+              )}
             </div>
             <p className="flex-grow text-sm text-slate-600 dark:text-slate-400 leading-relaxed line-clamp-2">{r.line}</p>
-            <span className="hidden sm:inline text-cyan-700 dark:text-brand-cyan transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
+            <span className="hidden sm:inline flex-shrink-0 text-cyan-700 dark:text-brand-cyan transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
           </Link>
         </li>
       ))}
