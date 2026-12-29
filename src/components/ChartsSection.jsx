@@ -65,7 +65,7 @@ const PRICING = [
 const TESTS = [
   { label: 'Housy', value: 265, display: '265', tone: 'text-cyan-700 dark:text-brand-cyan', gradient: 'from-brand-cyan to-brand-blue' },
   { label: 'FixIT', value: 76, display: '76', tone: 'text-cyan-700 dark:text-cyan-300', gradient: 'from-cyan-400 to-blue-400' },
-  { label: 'ReverseUI', value: 24, display: '24', tone: 'text-emerald-700 dark:text-emerald-400', gradient: 'from-emerald-400 to-teal-400' },
+  { label: 'Usefolio', value: 47, display: '47', tone: 'text-emerald-700 dark:text-emerald-400', gradient: 'from-emerald-400 to-teal-400' },
 ];
 
 const CAREER = [
