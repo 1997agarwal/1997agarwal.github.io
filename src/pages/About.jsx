@@ -18,6 +18,12 @@ export default function About() {
 
         {/* Profile (moved here from the landing hero) */}
         <section className="mt-8 mb-12">
+          <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-cyan-700 dark:text-brand-cyan mb-4">
+            <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+            </svg>
+            <span>About</span>
+          </div>
           <div className="p-6 sm:p-8 rounded-2xl bg-surface-card border border-surface-border shadow-sm">
             <div className="flex items-center gap-4 mb-5">
               <img

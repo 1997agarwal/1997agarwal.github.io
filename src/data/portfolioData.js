@@ -8,7 +8,7 @@ export const TESTIMONIALS = [];
 export const PERSONAL_INFO = {
   name: 'Harshit Agarwal',
   role: 'Product Manager · Founder · AI Builder',
-  tagline: '7+ years building enterprise fintech, SaaS & AI products. Product Manager @ Tekion Corp, former product lead @ Tally Education & Shiprocket, and founder of Trippy & FixIT.',
+  tagline: '7+ years building enterprise fintech, SaaS & AI products. Product Manager @ Tekion Corp, former product lead @ Tally Education & Shiprocket, and founder of Trippy, FixIT & Usefolio.',
   location: 'Bengaluru, Karnataka, India • Global Remote',
   email: 'hello@harshit.buzz',
   website: 'https://harshit.buzz',
@@ -28,7 +28,7 @@ export const PERSONAL_INFO = {
 // Content for the 7-second recruiter Quick View in the resume modal
 export const QUICK_VIEW = {
   headline: 'Product Manager · Founder · AI Builder · 7+ years',
-  summary: '7+ years building software for businesses: payments and collections for car dealerships at Tekion, a learning platform for 500K+ students at Tally, and my startups Trippy (Consumer AI) & FixIT (B2B SaaS). I also build AI tools.',
+  summary: '7+ years building software for businesses: payments and collections for car dealerships at Tekion, a learning platform for 500K+ students at Tally, and my startups Trippy (Consumer AI), FixIT (B2B SaaS) & Usefolio (open-source FinEd). I also build AI tools.',
   stats: [
     { value: '500K+', label: 'students on the learning platform I launched at Tally' },
     { value: '$1.5–2M', label: 'projected yearly revenue from Tekion\'s new payments product' },
@@ -505,7 +505,7 @@ export const personalInfo = {
   title: PERSONAL_INFO.role,
   summary: PERSONAL_INFO.tagline,
   bio: "The best product managers don't just manage the backlog — they understand the system, prototype the future, and ship value.",
-  status: "Product Manager @ Tekion • Founder @ Trippy & FixIT",
+  status: "Product Manager @ Tekion • Founder @ Trippy, FixIT & Usefolio",
   location: PERSONAL_INFO.location,
   education: "Duke University (Postgraduate Certification in Product Management) • B.Tech (ECE)",
   email: PERSONAL_INFO.email,

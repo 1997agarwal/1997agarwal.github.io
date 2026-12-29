@@ -25,7 +25,7 @@ const VenturesPage = lazy(() => import('./pages/VenturesPage'));
 const OpenSourcePage = lazy(() => import('./pages/OpenSourcePage'));
 const HackathonsPage = lazy(() => import('./pages/HackathonsPage'));
 const CaseStudiesPage = lazy(() => import('./pages/CaseStudiesPage'));
-const NotFound = lazy(() => import('./pages/NotFound'));
+import NotFound from './pages/NotFound';
 
 export default function App() {
   const [isContactOpen, setIsContactOpen] = useState(false);
