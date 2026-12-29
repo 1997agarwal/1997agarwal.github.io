@@ -167,7 +167,7 @@ export default function Navbar({ onOpenContact, onOpenResume }) {
             {moreOpen && (
               <div
                 role="menu"
-                className="absolute right-0 top-full pt-2.5 w-56 z-50"
+                className="absolute right-0 top-full pt-2.5 w-60 z-50"
               >
                 <div className="rounded-2xl bg-[#F5F5F7]/95 dark:bg-[#0B0F17]/95 backdrop-blur-xl border border-black/10 dark:border-white/10 shadow-xl shadow-black/10 dark:shadow-black/50 p-1.5">
                   {MORE_LINKS.map((link) => {
@@ -189,17 +189,23 @@ export default function Navbar({ onOpenContact, onOpenResume }) {
                       </Link>
                     );
                   })}
+                  <div className="my-1.5 border-t border-black/10 dark:border-white/10" />
+                  <button
+                    type="button"
+                    role="menuitem"
+                    onClick={() => { setMoreOpen(false); onOpenResume(); }}
+                    className="w-full text-left rounded-xl px-3 py-2 transition-colors hover:bg-black/5 dark:hover:bg-white/10 flex items-center justify-between gap-2"
+                  >
+                    <span>
+                      <span className="block text-sm font-semibold text-cyan-700 dark:text-brand-cyan leading-tight">Resume</span>
+                      <span className="block text-xs text-slate-500 dark:text-slate-400 mt-0.5">Quick view &amp; full resume</span>
+                    </span>
+                    <span className="text-[11px] font-mono px-1.5 py-0.5 rounded bg-brand-cyan/20 border border-brand-cyan/40 text-cyan-800 dark:text-brand-cyan">PDF</span>
+                  </button>
                 </div>
               </div>
             )}
           </div>
-          <button
-            onClick={onOpenResume}
-            className="text-xs lg:text-sm font-semibold text-cyan-700 dark:text-brand-cyan hover:text-cyan-700 dark:hover:text-cyan-400 px-3 py-1 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-all flex items-center gap-1"
-          >
-            <span>Resume</span>
-            <span className="text-xs px-1.5 py-px rounded bg-brand-cyan/20 border border-brand-cyan/40 text-cyan-800 dark:text-brand-cyan">PDF</span>
-          </button>
         </div>
 
         {/* Action Buttons */}
