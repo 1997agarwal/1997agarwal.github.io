@@ -21,15 +21,15 @@ const DEFAULT_DESC =
 const pages = [
   { path: '/', title: null, desc: null },
   { path: '/about', title: 'About', desc: 'Profile, at-a-glance metrics, awards, education and certifications for Harshit Agarwal.' },
-  { path: '/experience', title: 'Experience', desc: 'Product roles at Tekion, Tally, Shiprocket and Frendy, with outcomes and skills.' },
+  { path: '/experience', title: 'Work Experience', desc: 'Full-time product roles at Tekion, Tally, Shiprocket and Frendy, with outcomes and skills.' },
   { path: '/startups', title: 'Startups', desc: 'Trippy (Consumer AI travel), FixIT (B2B feedback-to-fix), and Usefolio (MIT open-source consumer FinEd).' },
   { path: '/trippy', title: TRIPPY_FOUNDER_SPOTLIGHT.name, desc: TRIPPY_FOUNDER_SPOTLIGHT.tagline },
   { path: '/fixit', title: FIXIT_FOUNDER_SPOTLIGHT.name, desc: FIXIT_FOUNDER_SPOTLIGHT.tagline },
   { path: '/usefolio', title: USEFOLIO_FOUNDER_SPOTLIGHT.name, desc: USEFOLIO_FOUNDER_SPOTLIGHT.tagline },
-  { path: '/ventures', title: 'Commercial Projects', desc: 'Six commercial platforms built end to end, from problem definition to working product.' },
+  { path: '/ventures', title: 'Product Builds', desc: 'Six private full-stack platforms built end to end, from problem definition to working product.' },
   {
     path: '/open-source',
-    title: 'Open-Source Projects',
+    title: 'Open Source',
     desc: `${OPEN_SOURCE_TOOLS.length} MIT-licensed open-source projects: agentic dev tools, LLM cost control and playful AI experiments.`,
   },
   {

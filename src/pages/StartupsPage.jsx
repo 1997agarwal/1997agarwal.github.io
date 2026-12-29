@@ -24,12 +24,17 @@ export default function StartupsPage() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <BackLink />
         <header className="mt-8 mb-12 max-w-2xl">
-          <p className="text-xs font-mono uppercase tracking-widest text-cyan-700 dark:text-brand-cyan mb-3">Startups I founded</p>
+          <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-cyan-700 dark:text-brand-cyan mb-3">
+            <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+            <span>Startups I founded</span>
+          </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight mb-4">
             Three flagship products.
           </h1>
           <p className="text-slate-600 dark:text-slate-400">
-            Two private company bets in early release (Trippy &amp; FixIT) and one live MIT open-source consumer product (Usefolio).
+            Zero-to-one products I lead as founder — two private company bets built to incorporate (Trippy &amp; FixIT) and one live MIT open-source consumer product (Usefolio).
           </p>
         </header>
 

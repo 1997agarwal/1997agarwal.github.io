@@ -92,9 +92,9 @@ export default function ExperienceSection() {
   return (
     <section id="experience" className="py-8 md:py-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <SectionHeader
-        eyebrow="Career Timeline"
+        eyebrow="Work Experience"
         title="7+ Years Delivering Enterprise & Consumer Scale"
-        subtitle="From high-frequency B2B payment rails at Tekion to 500K+ learners at Tally and logistics automation at Shiprocket."
+        subtitle="Full-time product roles across B2B payments at Tekion, 500K+ learners at Tally, logistics at Shiprocket, and checkout at Frendy."
       />
 
       <ol>

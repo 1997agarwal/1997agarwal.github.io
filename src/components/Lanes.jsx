@@ -63,10 +63,10 @@ export default function Lanes() {
       <Arena
         id="experience"
         number="01"
-        eyebrow="Corporate experience"
+        eyebrow="Work experience"
         title="Products I shipped inside growing companies"
         desc="Product roles from fintech to edtech to logistics, each with measurable outcomes."
-        cta={{ to: '/experience', label: 'Full experience' }}
+        cta={{ to: '/experience', label: 'Full work experience' }}
         accent="text-cyan-700 dark:text-brand-cyan"
       >
         <ol className="relative border-l border-surface-border ml-2 space-y-6">
@@ -106,10 +106,10 @@ export default function Lanes() {
       <Arena
         id="platforms"
         number="03"
-        eyebrow="Commercial projects"
+        eyebrow="Product builds"
         title={`${COMMERCIAL_VENTURES.length} platforms built end to end`}
         desc="Problem framing, architecture and working product for each platform. Private IP, with walkthroughs on request."
-        cta={{ to: '/ventures', label: `All ${COMMERCIAL_VENTURES.length} platforms` }}
+        cta={{ to: '/ventures', label: `All ${COMMERCIAL_VENTURES.length} product builds` }}
         accent="text-blue-700 dark:text-brand-blue"
       >
         <Rows rows={commercialRows} hover="group-hover:text-blue-700 dark:group-hover:text-brand-blue" />
@@ -119,7 +119,7 @@ export default function Lanes() {
       <Arena
         id="open-source"
         number="04"
-        eyebrow="Open-source projects"
+        eyebrow="Open source"
         title={`${OPEN_SOURCE_TOOLS.length} open-source projects, MIT licensed`}
         desc="Agentic dev tools, LLM cost control, and interactive AI experiments. Free to read, run and fork."
         cta={{ to: '/open-source', label: `All ${OPEN_SOURCE_TOOLS.length} projects` }}

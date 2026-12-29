@@ -9,7 +9,7 @@ import { usePageMeta } from '../components/PageMeta';
 // Open-source projects: the same reader as commercial projects, fed with the open-source data.
 export default function OpenSourcePage() {
   usePageMeta({
-    title: 'Open-Source Projects',
+    title: 'Open Source',
     description: `${OPEN_SOURCE_TOOLS.length} MIT-licensed open-source projects: agentic dev tools, LLM cost control and playful AI experiments.`,
   });
 
@@ -42,12 +42,17 @@ export default function OpenSourcePage() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <BackLink />
         <header className="mt-8 mb-14 max-w-3xl">
-          <p className="text-xs font-mono uppercase tracking-widest text-emerald-700 dark:text-emerald-400 mb-3">Open-source projects</p>
-          <h1 className="text-3xl sm:text-4xl   font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.05] mb-5">
+          <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-emerald-700 dark:text-emerald-400 mb-3">
+            <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+            </svg>
+            <span>Open source</span>
+          </div>
+          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.05] mb-5">
             {OPEN_SOURCE_TOOLS.length} projects, all MIT licensed.
           </h1>
           <p className="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
-            Agentic dev tools, LLM cost control, and interactive AI experiments. Scroll to read each one, or pick a name from the list.
+            Free, MIT-licensed developer tools, AI workflows, and interactive experiments — inspect the code, run locally, or fork.
           </p>
         </header>
         <ProjectScroller items={items} />
