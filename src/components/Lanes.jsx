@@ -65,7 +65,7 @@ export default function Lanes() {
         number="01"
         eyebrow="Work experience"
         title="Products I shipped inside growing companies"
-        desc="Product roles from fintech to edtech to logistics, each with measurable outcomes."
+        desc="My full-time roles building real products inside established companies — fintech, edtech, logistics, and commerce."
         cta={{ to: '/experience', label: 'Full work experience' }}
         accent="text-cyan-700 dark:text-brand-cyan"
       >
@@ -95,7 +95,7 @@ export default function Lanes() {
         number="02"
         eyebrow="Startups I founded"
         title="From idea to live release, founder-led"
-        desc="Two private company bets (Trippy, FixIT) and one MIT open-source consumer product (Usefolio)."
+        desc="Products I'm building from scratch as founder — two aimed at becoming independent companies (Trippy, FixIT) and one free, open-source app (Usefolio)."
         cta={{ to: '/startups', label: 'Explore all 3 startups' }}
         accent="text-amber-700 dark:text-amber-300"
       >
@@ -108,7 +108,7 @@ export default function Lanes() {
         number="03"
         eyebrow="Product builds"
         title={`${COMMERCIAL_VENTURES.length} platforms built end to end`}
-        desc="Problem framing, architecture and working product for each platform. Private IP, with walkthroughs on request."
+        desc="Working platforms I built independently to test real business ideas. The code is private — happy to walk you through any of them."
         cta={{ to: '/ventures', label: `All ${COMMERCIAL_VENTURES.length} product builds` }}
         accent="text-blue-700 dark:text-brand-blue"
       >
@@ -121,7 +121,7 @@ export default function Lanes() {
         number="04"
         eyebrow="Open source"
         title={`${OPEN_SOURCE_TOOLS.length} open-source projects, MIT licensed`}
-        desc="Agentic dev tools, LLM cost control, and interactive AI experiments. Free to read, run and fork."
+        desc="Free AI tools, developer utilities, and experiments whose code is public for anyone to try, use, or build on."
         cta={{ to: '/open-source', label: `All ${OPEN_SOURCE_TOOLS.length} projects` }}
         accent="text-emerald-700 dark:text-emerald-400"
       >
@@ -134,7 +134,7 @@ export default function Lanes() {
         number="05"
         eyebrow="Hackathons & team projects"
         title="Built in teams, shipped fast"
-        desc="Joint projects co-built with collaborators under hackathon constraints, linked straight to the shared repository with full credit."
+        desc="Projects I built with teammates during short, high-speed hackathons — linked directly to the shared project and demo deck."
         cta={{
           to: '/hackathons',
           label: HACKATHON_PROJECTS.length === 1 ? 'Explore team build' : `All ${HACKATHON_PROJECTS.length} team builds`,

@@ -94,7 +94,7 @@ export default function ExperienceSection() {
       <SectionHeader
         eyebrow="Work Experience"
         title="7+ Years Delivering Enterprise & Consumer Scale"
-        subtitle="Full-time product roles across B2B payments at Tekion, 500K+ learners at Tally, logistics at Shiprocket, and checkout at Frendy."
+        subtitle="Full-time product roles where I owned strategy, launches, and measurable growth across payments, education, logistics, and commerce."
       />
 
       <ol>

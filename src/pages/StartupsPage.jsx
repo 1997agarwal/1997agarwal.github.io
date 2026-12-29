@@ -34,7 +34,7 @@ export default function StartupsPage() {
             Three flagship products.
           </h1>
           <p className="text-slate-600 dark:text-slate-400">
-            Zero-to-one products I lead as founder — two private company bets built to incorporate (Trippy &amp; FixIT) and one live MIT open-source consumer product (Usefolio).
+            Products I created from scratch and lead myself: Trippy and FixIT are private early-stage companies, while Usefolio is a live, free app anyone can inspect and use.
           </p>
         </header>
 

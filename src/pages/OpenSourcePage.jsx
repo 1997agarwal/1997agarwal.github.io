@@ -52,7 +52,7 @@ export default function OpenSourcePage() {
             {OPEN_SOURCE_TOOLS.length} projects, all MIT licensed.
           </h1>
           <p className="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
-            Free, MIT-licensed developer tools, AI workflows, and interactive experiments — inspect the code, run locally, or fork.
+            Free tools and AI experiments I built in the open — try them live in your browser, inspect the code, or copy and adapt them for your own work (MIT license).
           </p>
         </header>
         <ProjectScroller items={items} />

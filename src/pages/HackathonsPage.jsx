@@ -21,7 +21,7 @@ export default function HackathonsPage() {
             Built in teams, shipped fast.
           </h1>
           <p className="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
-            Joint projects built with collaborators under tight hackathon deadlines — linked directly to the shared repository with transparent attribution.
+            Team projects built with collaborators under tight hackathon deadlines — linked directly to the shared repository and demo deck.
           </p>
         </header>
 

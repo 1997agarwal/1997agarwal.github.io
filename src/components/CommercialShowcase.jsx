@@ -47,7 +47,7 @@ export default function CommercialShowcase() {
           Six platforms, built end to end.
         </h1>
         <p className="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
-          Private, full-stack platforms designed from scratch to solve real B2B and consumer problems — {betaCount} in beta, the rest in alpha. Walkthroughs available on request.
+          End-to-end apps I designed and built on my own to solve real business and consumer problems — {betaCount} in beta, the rest in early alpha. Code is private; live walkthroughs available on request.
         </p>
       </header>
       <ProjectScroller items={items} onRequest={(name) => openContact(`${name} walkthrough`)} />
