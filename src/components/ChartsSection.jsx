@@ -202,7 +202,7 @@ function ShippedDetail({ selected }) {
           {[TRIPPY_FOUNDER_SPOTLIGHT, FIXIT_FOUNDER_SPOTLIGHT, USEFOLIO_FOUNDER_SPOTLIGHT].map((s) => (
             <Box
               key={s.name}
-              to={`/${s.name.toLowerCase()}`}
+              to={`/startups/${s.name.toLowerCase()}`}
               hover="group-hover:text-amber-600 dark:group-hover:text-amber-400"
               name={s.name}
               chipTone="text-emerald-700 dark:text-emerald-400"

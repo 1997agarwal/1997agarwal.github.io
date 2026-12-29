@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback, Suspense, lazy } from 'react';
-import { Routes, Route, useLocation } from 'react-router-dom';
+import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import PageAmbient from './components/PageAmbient';
 import Lenis from 'lenis';
 import 'lenis/dist/lenis.css';
@@ -34,7 +34,7 @@ export default function App() {
   const [resumeTab, setResumeTab] = useState('quick');
   const { pathname } = useLocation();
   // Home, Trippy and FixIT have their own hero treatment, so the shared background is for the other pages.
-  const showAmbient = !['/', '/trippy', '/fixit'].includes(pathname);
+  const showAmbient = !['/', '/startups/trippy', '/startups/fixit', '/trippy', '/fixit'].includes(pathname);
 
   // Initialize Lenis inertial smooth scroll
   useEffect(() => {
@@ -128,9 +128,12 @@ export default function App() {
             <Route path="/about" element={<About />} />
             <Route path="/experience" element={<Experience />} />
             <Route path="/startups" element={<StartupsPage />} />
-            <Route path="/trippy" element={<StartupPage active="trippy" />} />
-            <Route path="/fixit" element={<StartupPage active="fixit" />} />
-            <Route path="/usefolio" element={<StartupPage active="usefolio" />} />
+            <Route path="/startups/trippy" element={<StartupPage active="trippy" />} />
+            <Route path="/startups/fixit" element={<StartupPage active="fixit" />} />
+            <Route path="/startups/usefolio" element={<StartupPage active="usefolio" />} />
+            <Route path="/trippy" element={<Navigate to="/startups/trippy" replace />} />
+            <Route path="/fixit" element={<Navigate to="/startups/fixit" replace />} />
+            <Route path="/usefolio" element={<Navigate to="/startups/usefolio" replace />} />
             <Route path="/ventures" element={<VenturesPage />} />
             <Route path="/ventures/:projectId" element={<ProjectRedirect base="/ventures" items={COMMERCIAL_VENTURES} />} />
             <Route path="/open-source" element={<OpenSourcePage />} />

@@ -23,7 +23,7 @@ export default function Lanes() {
     meta: s.category,
     badge: s.license ? `${s.stage} · Open Source (MIT)` : s.stage,
     line: s.tagline,
-    to: `/${s.name.toLowerCase()}`,
+    to: `/startups/${s.name.toLowerCase()}`,
   }));
   const commercialRows = COMMERCIAL_VENTURES.map((v) => ({
     key: v.id,

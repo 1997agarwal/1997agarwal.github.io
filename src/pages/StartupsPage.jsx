@@ -9,9 +9,9 @@ import {
 import { usePageMeta } from '../components/PageMeta';
 
 const STARTUPS = [
-  { s: TRIPPY_FOUNDER_SPOTLIGHT, to: '/trippy', accent: 'text-teal-700 dark:text-teal-300', ring: 'hover:border-teal-400/60' },
-  { s: FIXIT_FOUNDER_SPOTLIGHT, to: '/fixit', accent: 'text-cyan-700 dark:text-cyan-300', ring: 'hover:border-cyan-400/60' },
-  { s: USEFOLIO_FOUNDER_SPOTLIGHT, to: '/usefolio', accent: 'text-emerald-700 dark:text-emerald-300', ring: 'hover:border-emerald-400/60' },
+  { s: TRIPPY_FOUNDER_SPOTLIGHT, to: '/startups/trippy', accent: 'text-teal-700 dark:text-teal-300', ring: 'hover:border-teal-400/60' },
+  { s: FIXIT_FOUNDER_SPOTLIGHT, to: '/startups/fixit', accent: 'text-cyan-700 dark:text-cyan-300', ring: 'hover:border-cyan-400/60' },
+  { s: USEFOLIO_FOUNDER_SPOTLIGHT, to: '/startups/usefolio', accent: 'text-emerald-700 dark:text-emerald-300', ring: 'hover:border-emerald-400/60' },
 ];
 
 export default function StartupsPage() {
