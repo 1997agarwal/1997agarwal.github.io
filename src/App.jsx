@@ -134,8 +134,10 @@ export default function App() {
             <Route path="/trippy" element={<Navigate to="/startups/trippy" replace />} />
             <Route path="/fixit" element={<Navigate to="/startups/fixit" replace />} />
             <Route path="/usefolio" element={<Navigate to="/startups/usefolio" replace />} />
-            <Route path="/ventures" element={<VenturesPage />} />
-            <Route path="/ventures/:projectId" element={<ProjectRedirect base="/ventures" items={COMMERCIAL_VENTURES} />} />
+            <Route path="/product-builds" element={<VenturesPage />} />
+            <Route path="/product-builds/:projectId" element={<ProjectRedirect base="/product-builds" items={COMMERCIAL_VENTURES} />} />
+            <Route path="/ventures" element={<Navigate to="/product-builds" replace />} />
+            <Route path="/ventures/:projectId" element={<ProjectRedirect base="/product-builds" items={COMMERCIAL_VENTURES} />} />
             <Route path="/open-source" element={<OpenSourcePage />} />
             <Route path="/open-source/:projectId" element={<ProjectRedirect base="/open-source" items={OPEN_SOURCE_TOOLS} />} />
             <Route path="/hackathons" element={<HackathonsPage />} />

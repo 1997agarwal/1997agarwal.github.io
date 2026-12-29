@@ -31,7 +31,7 @@ export default function Lanes() {
     meta: v.category,
     badge: v.stage,
     line: v.tagline,
-    to: `/ventures/${v.id}`,
+    to: `/product-builds/${v.id}`,
   }));
   const ossRows = OPEN_SOURCE_TOOLS.map((t) => ({
     key: t.id,
@@ -109,7 +109,7 @@ export default function Lanes() {
         eyebrow="Product builds"
         title={`${COMMERCIAL_VENTURES.length} platforms built end to end`}
         desc="Working platforms I built independently to test real business ideas. The code is private — happy to walk you through any of them."
-        cta={{ to: '/ventures', label: `All ${COMMERCIAL_VENTURES.length} product builds` }}
+        cta={{ to: '/product-builds', label: `All ${COMMERCIAL_VENTURES.length} product builds` }}
         accent="text-blue-700 dark:text-brand-blue"
       >
         <Rows rows={commercialRows} hover="group-hover:text-blue-700 dark:group-hover:text-brand-blue" />

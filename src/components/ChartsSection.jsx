@@ -219,7 +219,7 @@ function ShippedDetail({ selected }) {
       <Heading label="Commercial platforms" count={COMMERCIAL_VENTURES.length} color="text-blue-600 dark:text-blue-400" />
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
         {COMMERCIAL_VENTURES.map((v) => (
-          <Box key={v.id} to={`/ventures/${v.id}`} hover="group-hover:text-blue-600 dark:group-hover:text-blue-400" name={v.name} />
+          <Box key={v.id} to={`/product-builds/${v.id}`} hover="group-hover:text-blue-600 dark:group-hover:text-blue-400" name={v.name} />
         ))}
       </div>
     </div>

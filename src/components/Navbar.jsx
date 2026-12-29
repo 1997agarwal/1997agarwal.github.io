@@ -5,7 +5,7 @@ import { personalInfo } from '../data/portfolioData';
 const NAV_LINKS = [
   { name: 'Work Experience', to: '/experience', match: ['/experience'] },
   { name: 'Startups', to: '/startups', match: ['/startups'] },
-  { name: 'Product Builds', to: '/ventures', match: ['/ventures'] },
+  { name: 'Product Builds', to: '/product-builds', match: ['/product-builds'] },
   { name: 'Open Source', to: '/open-source', match: ['/open-source'] },
   { name: 'Case Studies', to: '/case-studies', match: ['/case-studies'] },
   { name: 'About', to: '/about', match: ['/about'] },

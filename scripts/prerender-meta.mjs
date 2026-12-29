@@ -26,7 +26,7 @@ const pages = [
   { path: '/startups/trippy', title: TRIPPY_FOUNDER_SPOTLIGHT.name, desc: TRIPPY_FOUNDER_SPOTLIGHT.tagline },
   { path: '/startups/fixit', title: FIXIT_FOUNDER_SPOTLIGHT.name, desc: FIXIT_FOUNDER_SPOTLIGHT.tagline },
   { path: '/startups/usefolio', title: USEFOLIO_FOUNDER_SPOTLIGHT.name, desc: USEFOLIO_FOUNDER_SPOTLIGHT.tagline },
-  { path: '/ventures', title: 'Product Builds', desc: 'Six private full-stack platforms built end to end, from problem definition to working product.' },
+  { path: '/product-builds', title: 'Product Builds', desc: 'Six private full-stack platforms built end to end, from problem definition to working product.' },
   {
     path: '/open-source',
     title: 'Open Source',
@@ -38,7 +38,7 @@ const pages = [
     desc: 'Joint hackathon builds and team collaborations, linked straight to their shared repositories with full collaborator credit.',
   },
   { path: '/case-studies', title: 'Case Studies & PRDs', desc: 'Product documents: market research, analytics, MVP specs and unit economics.' },
-  ...COMMERCIAL_VENTURES.map((v) => ({ path: `/ventures/${v.id}`, title: v.name, desc: v.tagline })),
+  ...COMMERCIAL_VENTURES.map((v) => ({ path: `/product-builds/${v.id}`, title: v.name, desc: v.tagline })),
   ...OPEN_SOURCE_TOOLS.map((t) => ({ path: `/open-source/${t.id}`, title: t.name, desc: t.tagline })),
 ];
 
@@ -92,6 +92,8 @@ const redirects = [
   { from: '/trippy', to: '/startups/trippy', title: TRIPPY_FOUNDER_SPOTLIGHT.name, desc: TRIPPY_FOUNDER_SPOTLIGHT.tagline },
   { from: '/fixit', to: '/startups/fixit', title: FIXIT_FOUNDER_SPOTLIGHT.name, desc: FIXIT_FOUNDER_SPOTLIGHT.tagline },
   { from: '/usefolio', to: '/startups/usefolio', title: USEFOLIO_FOUNDER_SPOTLIGHT.name, desc: USEFOLIO_FOUNDER_SPOTLIGHT.tagline },
+  { from: '/ventures', to: '/product-builds', title: 'Product Builds', desc: 'Six private full-stack platforms built end to end, from problem definition to working product.' },
+  ...COMMERCIAL_VENTURES.map((v) => ({ from: `/ventures/${v.id}`, to: `/product-builds#${v.id}`, title: v.name, desc: v.tagline })),
 ];
 
 for (const r of redirects) {
@@ -112,7 +114,7 @@ for (const r of redirects) {
     <meta name="twitter:image" content="${SHARE_IMAGE}" />
     <link rel="canonical" href="${esc(targetUrl)}" />
     <meta http-equiv="refresh" content="0; url=${esc(r.to)}" />
-    <script>location.replace(${JSON.stringify(r.to)} + location.search + location.hash);</script>
+    <script>location.replace(${JSON.stringify(r.to)} + location.search + (${JSON.stringify(r.to.includes('#'))} ? '' : location.hash));</script>
   </head>
   <body>
     <p>Redirecting to <a href="${esc(r.to)}">${esc(targetUrl)}</a>…</p>
