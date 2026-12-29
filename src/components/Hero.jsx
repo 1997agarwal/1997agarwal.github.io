@@ -16,7 +16,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <header className="relative overflow-hidden pt-32 pb-8 md:pt-40 md:pb-10">
+    <header className="relative overflow-hidden pt-24 pb-8 md:pt-28 md:pb-10">
       {/* Ambient background */}
       <div className="absolute inset-0 hero-grid pointer-events-none" />
       <div className="aurora-blob -top-32 -left-24 w-[34rem] h-[34rem] bg-brand-cyan/30" />
@@ -26,8 +26,8 @@ export default function Hero() {
       <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Who I am */}
         <div className="lg:col-span-6 text-center">
-          <p className="text-sm sm:text-base font-medium text-slate-600 dark:text-slate-400 tracking-wide mb-4">
-            Hey there <span aria-hidden="true">👋</span> I'm <span className="text-slate-900 dark:text-white font-semibold">Harshit</span>
+          <p className="text-xl sm:text-2xl md:text-3xl font-semibold text-slate-700 dark:text-slate-200 tracking-tight mb-3">
+            Hey there <span aria-hidden="true">👋</span> I'm <span className="text-slate-900 dark:text-white font-bold">Harshit</span>
           </p>
 
           <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-4 leading-[1.05] lg:whitespace-nowrap">
