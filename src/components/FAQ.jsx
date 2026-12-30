@@ -9,7 +9,7 @@ const QUESTIONS = [
   },
   {
     q: 'Why hire a PM who also founds startups?',
-    a: 'I have shipped inside large companies, at Tekion and Tally, and I have also built two products end to end myself, Trippy and FixIT. I have seen the full loop from discovery to launch, not just one part of it.',
+    a: 'I have shipped inside large companies, at Tekion and Tally, and I have also built three flagship products end to end myself — Trippy, FixIT and Usefolio. I have seen the full loop from discovery to launch, not just one part of it.',
   },
   {
     q: 'What is your most measurable result?',

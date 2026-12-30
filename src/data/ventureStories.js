@@ -28,14 +28,14 @@ export const VENTURE_STORIES = {
     problemDetail:
       'Brands cannot count on deliverables arriving on time. Creators, especially smaller ones, wait for payment and absorb scope creep, with no contract protection on either side.',
     solutionDetail:
-      'CollabKaro structures each collaboration as escrow-backed milestones. Payment is held and released as each deliverable is signed off. Creators keep a verified media kit, and an escrow admin console shows both sides where every milestone stands.',
+      'CollabKaro structures each collaboration around committed milestone payments tied to deliverable sign-offs. Creators keep a verified media kit, and a milestone admin console shows both sides where every deliverable and payout stands.',
   },
   housy: {
     audience: 'Homeowners running a build or renovation, especially remote and NRI owners who cannot be on site.',
     problemDetail:
       'Contractor coordination is chaotic, pricing hides markups, timelines have no one accountable, and budgets run over with nobody physically checking the work. Owners who live far away have the least visibility of all.',
     solutionDetail:
-      'Housy runs the whole project as one system. Phase-wise estimates are instant across 20 cities, expert measurement visits happen on site, a structural feasibility advisor flags problems early, and milestone payments are released only against verified photo proof.',
+      'Housy runs the whole project as one system. Phase-wise estimates are instant across 20 cities, expert measurement visits happen on site, a structural feasibility advisor flags problems early, and milestone payments are logged to a ledger against verified photo proof (payment rail planned).',
   },
   hinged: {
     audience: 'Families planning multi-event Indian weddings, and the coordinators who run them.',

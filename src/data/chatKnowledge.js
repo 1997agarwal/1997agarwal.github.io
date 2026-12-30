@@ -10,7 +10,7 @@ export const KNOWLEDGE = [
     keywords: ['harshit', 'agarwal', 'background', 'summary', 'intro', 'introduce'],
     suggested: true,
     answer:
-      'I am Harshit Agarwal, a Product Manager at Tekion, and founder of Trippy and FixIT. I have seven-plus years building B2B fintech, EdTech and AI products, from zero to live. I am based in Bengaluru and open to global remote roles.',
+      'I am Harshit Agarwal, a Product Manager at Tekion, and founder of Trippy, FixIT and Usefolio. I have seven-plus years building B2B fintech, EdTech and AI products, from zero to live. I am based in Bengaluru and open to global remote roles.',
   },
   {
     id: 'roles',
@@ -82,9 +82,9 @@ export const KNOWLEDGE = [
   {
     id: 'opensource',
     questions: ['What open-source work do you have?', 'Do you have GitHub projects?'],
-    keywords: ['open', 'source', 'github', 'repo', 'specforge', 'contextprism', 'reverseui', 'tictaccourt', 'braingym', 'roasthub', 'mit'],
+    keywords: ['open', 'source', 'github', 'repo', 'specforge', 'contextprism', 'reverseui', 'tictaccourt', 'braingym', 'roasthub', 'usefolio', 'mit'],
     answer:
-      'I have six MIT-licensed open-source projects: SpecForge (discovery calls to PRDs and tickets), ContextPrism (token and cost control for LLMs), ReverseUI (turns HTML and CSS into React components), TicTacCourt, BrainGym and RoastHub. Repositories are on GitHub under 1997agarwal.',
+      'I have seven MIT-licensed open-source projects on GitHub under 1997agarwal: Usefolio (everyday Indian brands to listed companies, live at usefolio.harshit.buzz) plus six AI & dev tools — SpecForge, ContextPrism, ReverseUI, TicTacCourt, BrainGym and RoastHub.',
   },
   {
     id: 'education',
@@ -118,7 +118,7 @@ export const KNOWLEDGE = [
     questions: ['What hackathons have you done?', 'Tell me about Owlditor'],
     keywords: ['hackathon', 'owlditor', 'stripe', 'team', 'abhishek'],
     answer:
-      'Owlditor was a team build for the Stripe "Make it Count" Hackathon (December 2026), co-built with Abhishek Yadav. It turns signed B2B order forms into Stripe billing, with a buyer portal and usage ingest. The project is listed on the Open Source page.',
+      'Owlditor was a team build for the Stripe "Make it Count" Hackathon (December 2026), co-built with Abhishek Yadav. It turns signed B2B order forms into Stripe billing, with a buyer portal and usage ingest. You can find it on the Hackathons page (/hackathons).',
   },
   {
     id: 'resume',

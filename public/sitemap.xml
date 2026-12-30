@@ -1,14 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://harshit.buzz/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://harshit.buzz/about</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://harshit.buzz/work-experience</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://harshit.buzz/startups</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://harshit.buzz/startups/trippy</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://harshit.buzz/startups/fixit</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://harshit.buzz/startups/usefolio</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://harshit.buzz/product-builds</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://harshit.buzz/open-source</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://harshit.buzz/case-studies</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://harshit.buzz/hackathons</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://harshit.buzz/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/about</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/work-experience</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/startups</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/startups/trippy</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/startups/fixit</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/startups/usefolio</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/product-builds</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/open-source</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/case-studies</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/hackathons</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/product-builds/startup-os</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/product-builds/dupe-scout</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/product-builds/business-pay</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/product-builds/collab-karo</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/product-builds/housy</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/product-builds/hinged</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/open-source/spec-forge</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/open-source/context-prism</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/open-source/reverse-ui</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/open-source/tictac-court</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/open-source/brain-gym</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://harshit.buzz/open-source/roast-hub</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>

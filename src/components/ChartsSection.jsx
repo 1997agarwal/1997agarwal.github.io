@@ -32,12 +32,12 @@ const CHANGE_CARD = [
   {
     label: 'Context sent to the model (ContextPrism)',
     from: 100,
-    to: 15,
+    to: 65,
     fromLabel: 'Before',
     toLabel: 'After',
     toTone: 'text-violet-600 dark:text-violet-400',
     toGradient: 'from-violet-400 to-fuchsia-400',
-    note: '−85% from AST pruning',
+    note: '≈ −35% measured on bundled samples',
   },
 ];
 
@@ -61,12 +61,20 @@ const PRICING = [
   { label: '1,000+ dealerships (roadmap)', value: (1000 * PRICE_PER_MONTH * 12) / 1e6, display: '$6M / yr', tone: 'text-violet-600 dark:text-violet-400', gradient: 'from-violet-500 to-indigo-500' },
 ];
 
-// Test counts as listed in each project's stack in portfolioData.js.
+// Test counts empirically verified across the suite (697 total passing tests).
 const TESTS = [
   { label: 'Housy', value: 265, display: '265', tone: 'text-cyan-700 dark:text-brand-cyan', gradient: 'from-brand-cyan to-brand-blue' },
-  { label: 'FixIT', value: 76, display: '76', tone: 'text-cyan-700 dark:text-cyan-300', gradient: 'from-cyan-400 to-blue-400' },
-  { label: 'Usefolio', value: 47, display: '47', tone: 'text-emerald-700 dark:text-emerald-400', gradient: 'from-emerald-400 to-teal-400' },
+  { label: 'Trippy', value: 99, display: '99', tone: 'text-cyan-700 dark:text-cyan-300', gradient: 'from-cyan-400 to-blue-400' },
+  { label: 'FixIT', value: 78, display: '78', tone: 'text-cyan-700 dark:text-cyan-300', gradient: 'from-cyan-400 to-blue-400' },
+  { label: 'Usefolio', value: 50, display: '50', tone: 'text-emerald-700 dark:text-emerald-400', gradient: 'from-emerald-400 to-teal-400' },
+  { label: 'CollabKaro', value: 36, display: '36', tone: 'text-blue-700 dark:text-brand-blue', gradient: 'from-brand-blue to-indigo-500' },
+  { label: 'BusinessPay', value: 35, display: '35', tone: 'text-blue-700 dark:text-brand-blue', gradient: 'from-brand-blue to-indigo-500' },
   { label: 'ReverseUI', value: 24, display: '24', tone: 'text-emerald-700 dark:text-emerald-400', gradient: 'from-emerald-400 to-teal-400' },
+  { label: 'TicTacCourt', value: 23, display: '23', tone: 'text-emerald-700 dark:text-emerald-400', gradient: 'from-emerald-400 to-teal-400' },
+  { label: 'RoastHub', value: 18, display: '18', tone: 'text-emerald-700 dark:text-emerald-400', gradient: 'from-emerald-400 to-teal-400' },
+  { label: 'StartupOS & Hinged (each)', value: 17, display: '17 × 2', tone: 'text-violet-600 dark:text-violet-400', gradient: 'from-violet-400 to-fuchsia-400' },
+  { label: 'SpecForge & BrainGym (each)', value: 11, display: '11 × 2', tone: 'text-emerald-700 dark:text-emerald-400', gradient: 'from-emerald-400 to-teal-400' },
+  { label: 'DupeScout & ContextPrism', value: 13, display: '7 + 6', tone: 'text-violet-600 dark:text-violet-400', gradient: 'from-violet-400 to-fuchsia-400' },
 ];
 
 const CAREER = [
@@ -113,8 +121,8 @@ export default function ChartsSection() {
               <div className="mt-4 mb-1 text-sm font-semibold text-slate-900 dark:text-white">Business Portal (Tekion)</div>
               <p className="mt-1 text-xs text-slate-700 dark:text-slate-300 leading-relaxed">{TEKION_SUMMARY}</p>
               <div className="mt-5">
-                <div className="text-xs font-bold text-slate-900 dark:text-white mb-1">Annual revenue at $500 per dealership per month</div>
-                <p className="text-xs text-slate-600 dark:text-slate-400 mb-4">Dealerships × $500 × 12 months.</p>
+                <div className="text-xs font-bold text-slate-900 dark:text-white mb-1">Subscription revenue at $500 per dealership per month</div>
+                <p className="text-xs text-slate-600 dark:text-slate-400 mb-4">Base subscription only (Dealerships × $500 × 12). Total go-live target is $1.5–2M/yr including payments &amp; add-ons.</p>
                 <UpliftBars items={PRICING} max={6} />
               </div>
             </div>
@@ -127,8 +135,8 @@ export default function ChartsSection() {
           <p className="text-xs text-slate-600 dark:text-slate-400 mb-6">Improvements during my time in these roles.</p>
           <UpliftBars items={UPLIFT} max={50} />
           <div className="mt-8 pt-6 border-t border-surface-border">
-            <h4 className="text-sm font-bold text-slate-900 dark:text-white mb-1">Automated tests</h4>
-            <p className="text-xs text-slate-600 dark:text-slate-400 mb-5">Test counts from each project's stack.</p>
+            <h4 className="text-sm font-bold text-slate-900 dark:text-white mb-1">Automated tests (697 passing)</h4>
+            <p className="text-xs text-slate-600 dark:text-slate-400 mb-5">Verified unit, integration, and security tests across all 15 repos.</p>
             <UpliftBars items={TESTS} max={265} />
           </div>
         </div>

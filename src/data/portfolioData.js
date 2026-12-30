@@ -96,7 +96,7 @@ export const FIXIT_FOUNDER_SPOTLIGHT = {
     { label: 'Bounty Escrow Marketplace', desc: '75% solver / 10% reporter / 15% platform split' },
     { label: 'Double-Entry Balanced Ledger', desc: 'Prepaid company balance with strict escrow holds' }
   ],
-  resumeSummary: 'Conceptualized and architected FixIT, a three-sided feedback-to-fix B2B SaaS platform connecting companies, reporters, and external solvers. Formulated token-cosine auto-deduplication, triage command center with priority scoring and Linear/GitHub export, and double-entry balanced escrow ledger engine with 75/10/15 revenue split. Built with React 19, Tailwind CSS v4, Express 5, and node:sqlite (76 automated tests passing). Currently in early release, ahead of pre-seed fundraising.',
+  resumeSummary: 'Conceptualized and architected FixIT, a three-sided feedback-to-fix B2B SaaS platform connecting companies, reporters, and external solvers. Formulated token-cosine auto-deduplication, triage command center with priority scoring and Linear/GitHub export, and double-entry balanced escrow ledger engine with 75/10/15 revenue split. Built with React 19, Tailwind CSS v4, Express 5, and node:sqlite (78 automated tests passing). Currently in early release, ahead of pre-seed fundraising.',
   surfaces: [
     { name: 'Triage Command Center', desc: 'Ranked issue queue, status notes & Linear/GitHub sync' },
     { name: 'Reporter Feedback Portal', desc: 'Structured bug filing, auto-dedup & embeddable widget.js' },
@@ -104,7 +104,7 @@ export const FIXIT_FOUNDER_SPOTLIGHT = {
     { name: 'Customer Support Desk', desc: 'Private customer conversations, overdue flags & reply templates' },
     { name: 'Fixit Ops & Ledger Console', desc: 'KYC identity reviews, double-entry ledger & dispute resolution' }
   ],
-  techStack: ['React 19 SPA', 'Tailwind CSS v4', 'Express 5 API', 'node:sqlite (76 Tests)', 'TypeScript Strict'],
+  techStack: ['React 19 SPA', 'Tailwind CSS v4', 'Express 5 API', 'node:sqlite (78 Tests)', 'TypeScript Strict'],
   liveUrl: 'https://technocrat-tribe.github.io/FixIT-Website/'
 };
 
@@ -134,7 +134,7 @@ export const USEFOLIO_FOUNDER_SPOTLIGHT = {
     { name: 'Business & Ownership Checks', desc: 'Audited segment splits (11), shareholding & pledge checks (13), bank/insurer checks' },
     { name: 'Personal Study Tools', desc: 'Private reflection checks, notes, and non-scored tags stored locally' }
   ],
-  techStack: ['React 18 SPA', 'TypeScript', 'Vite 6', 'Python / yfinance Pipeline', 'GitHub Actions', 'Supabase (optional)', 'MIT License'],
+  techStack: ['React 18 SPA', 'TypeScript', 'Vite 6', 'Python / yfinance Pipeline', 'GitHub Actions', 'Supabase (optional)', '50 Tests', 'MIT License'],
   liveUrl: 'https://usefolio.harshit.buzz',
   repoUrl: 'https://github.com/1997agarwal/Usefolio'
 };
@@ -291,16 +291,16 @@ export const COMMERCIAL_VENTURES = [
   {
     id: 'collab-karo',
     name: 'CollabKaro',
-    tagline: 'India-First Creator Marketplace & Escrow Milestone Operating System',
+    tagline: 'India-First Creator Marketplace & Milestone Payment Operating System',
     category: 'Creator Economy',
     stage: 'ALPHA',
-    problem: 'Brands face unreliable deliverable completion, while Indian UGC creators suffer from delayed payments and scope creep without legal protection.',
-    solution: 'Two-sided creator marketplace backed by a milestone escrow engine (payouts currently simulated, real payment gateway planned), verified media kit analytics, and automated deliverable sign-off workflows.',
-    stack: ['React TS', 'Vite', 'Express', 'SQLite', 'Escrow Milestone API', 'React Native Mobile (planned)'],
+    problem: 'Brands face unreliable deliverable completion, while Indian UGC creators suffer from delayed payments and scope creep without structured milestone protection.',
+    solution: 'Two-sided creator marketplace backed by committed milestone payments (payment rail planned), verified media kit analytics, and automated deliverable sign-off workflows.',
+    stack: ['React TS', 'Vite', 'Express', 'SQLite', 'Milestone Payment API', 'React Native Mobile (planned)'],
     access: 'Private Commercial IP',
     demoUrl: 'https://collab-tribe.github.io/CollabKaro-Website',
-    resumeBlurb: 'creator escrow milestone marketplace',
-    surfaces: ['Brand & Agency Portal', 'Creator Media Kit Hub', 'Escrow Admin Console', 'Mobile App']
+    resumeBlurb: 'creator milestone payment marketplace',
+    surfaces: ['Brand & Agency Portal', 'Creator Media Kit Hub', 'Milestone Admin Console', 'Mobile App']
   },
   {
     id: 'housy',

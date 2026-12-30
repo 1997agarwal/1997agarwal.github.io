@@ -18,9 +18,9 @@ const stripProtocol = (url) => (url ? url.replace(/^https?:\/\//, '').replace(/\
 const featuredAwards = accolades.filter((a) => a.featured);
 
 const PDF_BY_TAB = {
-  quick: { href: './Harshit-Agarwal-Resume-1-Page.pdf', label: 'Download 1-Page PDF' },
+  quick: { href: '/Harshit-Agarwal-Resume-1-Page.pdf', label: 'Download 1-Page PDF' },
   // Labels match the tabs above, so the download always names the view on screen.
-  full: { href: './Harshit-Agarwal-Resume-Full.pdf', label: 'Download Full PDF' },
+  full: { href: '/Harshit-Agarwal-Resume-Full.pdf', label: 'Download Full PDF' },
 };
 
 export default function ResumeModal({ isOpen, onClose, initialTab = 'quick' }) {

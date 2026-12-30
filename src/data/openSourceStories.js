@@ -13,7 +13,7 @@ export const OPEN_SOURCE_STORIES = {
     problemDetail:
       'LLM bills grow with every token sent, and much of the context an agent sends is code it does not need for the task at hand.',
     solutionDetail:
-      'An AST-based pruner compresses TypeScript and Python context, cutting it by about 85% in the reference runs. Task-aware model routing sends simpler work to cheaper models, and a semantic cache answers repeat queries at zero cost. An ROI calculator shows the saving.',
+      'An AST-based pruner compresses TypeScript and Python context, cutting token counts by about 35% on its bundled samples (measured with its benchmark script). Task-aware model routing sends simpler work to cheaper models, and a semantic cache answers repeat queries at zero cost. An ROI calculator shows the saving.',
   },
   'tictac-court': {
     audience: 'Anyone curious about LLM-driven game mechanics, playable in the browser.',
