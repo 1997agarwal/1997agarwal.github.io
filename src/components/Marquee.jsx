@@ -1,15 +1,22 @@
 import React from 'react';
-import { ventures, openSourceTools } from '../data/portfolioData';
+import {
+  TRIPPY_FOUNDER_SPOTLIGHT,
+  FIXIT_FOUNDER_SPOTLIGHT,
+  USEFOLIO_FOUNDER_SPOTLIGHT,
+  COMMERCIAL_VENTURES,
+  OPEN_SOURCE_TOOLS,
+  HACKATHON_PROJECTS,
+  CORPORATE_EXPERIENCE,
+} from '../data/portfolioData';
 
 const ITEMS = [
-  'Trippy',
-  'FixIT',
-  ...ventures.map((v) => v.name),
-  ...openSourceTools.map((t) => t.name),
-  'Tekion',
-  'Tally',
-  'Shiprocket',
-  'Frendy',
+  TRIPPY_FOUNDER_SPOTLIGHT.name,
+  FIXIT_FOUNDER_SPOTLIGHT.name,
+  USEFOLIO_FOUNDER_SPOTLIGHT.name,
+  ...COMMERCIAL_VENTURES.map((v) => v.name),
+  ...OPEN_SOURCE_TOOLS.map((t) => t.name),
+  ...HACKATHON_PROJECTS.map((h) => h.name),
+  ...CORPORATE_EXPERIENCE.map((c) => c.company),
 ];
 
 // Decorative ticker. The list is rendered twice so the loop is seamless.
