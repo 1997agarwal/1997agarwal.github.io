@@ -11,7 +11,7 @@ export default function Testimonials() {
       <h2 id="testimonials-heading" className="text-2xl sm:text-3xl   font-extrabold tracking-tight text-slate-900 dark:text-white mb-10">
         What colleagues say
       </h2>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
         {TESTIMONIALS.map((t) => (
           <figure key={t.name} className="glass rounded-2xl p-6 flex flex-col">
             <blockquote className="text-sm leading-relaxed text-slate-700 dark:text-slate-300 flex-grow">

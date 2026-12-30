@@ -1,9 +1,42 @@
 // src/data/portfolioData.js
 // Single Source of Truth for Harshit Agarwal's Executive Portfolio
 
-// LinkedIn recommendations, quoted verbatim. Add entries here; the homepage section appears once this list is not empty.
+// LinkedIn recommendations (Status: VISIBLE), quoted verbatim.
 // Shape: { quote, name, title, company, relationship? }
-export const TESTIMONIALS = [];
+export const TESTIMONIALS = [
+  {
+    quote:
+      'I was a student mentor for Harshit Agarwal for the Product Management Certification Program with Duke ce & upGrad, He displayed commendable Product Management skills by quickly absorbing concepts to simultaneously implement them in his numerous Assignments & Industry Project , I am sure that he will make us all proud by growing to be a successful Product Leader in his career',
+    name: 'Sayli Mestry - Pednekar',
+    title: 'Analyst',
+    company: 'JPMorganChase',
+    relationship: 'LinkedIn · Feb 2021',
+  },
+  {
+    quote:
+      "He is Hard Working and Quick Lerners for sure. Harshit, being a great team member also a wonderful member. He just mixed with the team so quick as a person. As a profession, he knows about products well, he goes into the deep of Domains to come over the top of any product.  He is sincere, honest and a wonderful persona and professional to be in any one's team.  I really wish him a great future.",
+    name: 'Gowrav Vishwakarma ( गौरव विश्वकर्मा )',
+    title: 'Chief Technology Officer',
+    company: 'Ankpal',
+    relationship: 'LinkedIn · May 2020',
+  },
+  {
+    quote:
+      'Harshit is a wonderful colleague to work with, a quick learner and knows product management concepts well. He is a good team player, understands the requirements well enough and is meticulous in every task he performs. I have seen him hone his skills rapidly and with firm determination. Very few people I have worked with are as much committed to work and learning as Harshit has been. He is a rockstar product manager in the making and will surely go miles carrying the same enthusiasm forward and with the right team to work with.',
+    name: 'Parth Amin',
+    title: 'Senior Product Manager, Innovation',
+    company: 'Cognizant',
+    relationship: 'LinkedIn · May 2020',
+  },
+  {
+    quote:
+      'Harshit showed a lot of follow through and perservance in his role as our Channel Strategy and BD intern. He is a quick learner and eager to show results.',
+    name: 'Shiva Venkatraman',
+    title: 'CEO | Venture Building | LP | Scale up | Accelerator',
+    company: 'Varidus',
+    relationship: 'LinkedIn · Aug 2018',
+  },
+];
 
 export const PERSONAL_INFO = {
   name: 'Harshit Agarwal',

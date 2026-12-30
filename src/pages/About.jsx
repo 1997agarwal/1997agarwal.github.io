@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import BackLink from '../components/BackLink';
 import MetricsRibbon from '../components/MetricsRibbon';
 import AccoladesSection from '../components/AccoladesSection';
+import Testimonials from '../components/Testimonials';
 import { personalInfo, QUICK_VIEW } from '../data/portfolioData';
 import { useSite } from '../context/SiteContext';
 import { usePageMeta } from '../components/PageMeta';
@@ -116,6 +117,11 @@ export default function About() {
 
       {/* Awards, education & certifications (unchanged content) */}
       <AccoladesSection />
+
+      {/* LinkedIn recommendations */}
+      <div className="pb-24">
+        <Testimonials />
+      </div>
     </div>
   );
 }
