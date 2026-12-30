@@ -1,8 +1,8 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import Hero from '../components/Hero';
 import Marquee from '../components/Marquee';
 import Lanes from '../components/Lanes';
-import ChartsSection from '../components/ChartsSection';
+const ChartsSection = lazy(() => import('../components/ChartsSection'));
 import GoDeeper from '../components/GoDeeper';
 import ClosingCTA from '../components/ClosingCTA';
 import NumbersBand from '../components/NumbersBand';
@@ -25,7 +25,7 @@ export default function Home() {
       <div className="pt-10 md:pt-12 pb-10"><NumbersBand /></div>
       <Marquee />
       <Block><Lanes /></Block>
-      <Block><ChartsSection /></Block>
+      <Block><Suspense fallback={<div className="min-h-[420px]" aria-hidden="true" />}><ChartsSection /></Suspense></Block>
       <Block><GoDeeper /></Block>
       {TESTIMONIALS.length > 0 && <Block><Testimonials /></Block>}
       <Block><FAQ /></Block>
